@@ -109,7 +109,7 @@
 
     <div class="flex gap-2 pb-10 border-b border-gray-200 dark:border-neutral-800">
       <button @click="tab = 'research'" :class="tab === 'research' ? 'bg-black text-white dark:bg-white dark:text-black' : 'text-gray-500 dark:text-gray-400 hover:text-black dark:hover:text-white'" class="font-signika text-sm tracking-wide px-4 py-2 rounded-full transition duration-300">RESEARCH</button>
-      <button @click="tab = 'jobs'" :class="tab === 'jobs' ? 'bg-black text-white dark:bg-white dark:text-black' : 'text-gray-500 dark:text-gray-400 hover:text-black dark:hover:text-white'" class="font-signika text-sm tracking-wide px-4 py-2 rounded-full transition duration-300">JOBS</button>
+      <button @click="tab = 'work'" :class="tab === 'work' ? 'bg-black text-white dark:bg-white dark:text-black' : 'text-gray-500 dark:text-gray-400 hover:text-black dark:hover:text-white'" class="font-signika text-sm tracking-wide px-4 py-2 rounded-full transition duration-300">WORK</button>
       <button @click="tab = 'fun'" :class="tab === 'fun' ? 'bg-black text-white dark:bg-white dark:text-black' : 'text-gray-500 dark:text-gray-400 hover:text-black dark:hover:text-white'" class="font-signika text-sm tracking-wide px-4 py-2 rounded-full transition duration-300">FUN</button>
     </div>
 
@@ -122,10 +122,10 @@
           Spending summer 2026 in the EWR at the Minnesota DNR, working jointly with the SNA, CMRR, and NGW
           units in St. Paul. Bird surveying with the MBS, Osprey banding, bird surveys at AHATS, and checking
           kestrel nest boxes for a project on the American Kestrel, a species of greatest conservation need
-          here. I'm also helping track the causes of loon mortality in the state, including the link between
-          lead fishing tackle and loon deaths, and I got to represent the NGW at a Minnesota Loons FC game
-          spreading loon advocacy. On the data side: a database of Minnesota's protected species for MBS
-          staff, and one covering the state's Scientific and Natural Areas.
+          here. Also helping track the causes of loon mortality in the state, including the link between lead
+          fishing tackle and loon deaths, and I got to represent the NGW at a Minnesota Loons FC game spreading
+          loon advocacy. On the data side: a database of Minnesota's protected species for MBS staff, and one
+          covering the state's Scientific and Natural Areas.
         </p>
       </div>
 
@@ -133,8 +133,7 @@
         <p class="font-signika text-xs tracking-wide text-gray-500 dark:text-gray-400 mb-1">RESEARCH, PEABODY</p>
         <h2 class="text-2xl font-serif font-semibold mb-2">Tyrant-Flycatcher Wing Morphology</h2>
         <p class="font-serif text-lg leading-relaxed">
-          Studying wing shape and migratory behavior in the Tyrannidae with mentors Kristof Zyskowski and Eric
-          Gulson-Castillo and collaborator Chase Brownstein. <a href="ornithology.html" class="underline decoration-pine decoration-2 underline-offset-2 hover:text-pine dark:hover:text-pine-light">Full write-up on the Research page</a>.
+          <a href="ornithology.html" class="underline decoration-pine decoration-2 underline-offset-2 hover:text-pine dark:hover:text-pine-light">Full write-up on the Research page</a>.
         </p>
       </div>
 
@@ -142,25 +141,20 @@
         <p class="font-signika text-xs tracking-wide text-gray-500 dark:text-gray-400 mb-1">RESEARCH, IN PROGRESS</p>
         <h2 class="text-2xl font-serif font-semibold mb-2">Red-vented Bulbuls, part two</h2>
         <p class="font-serif text-lg leading-relaxed">
-          Our first paper (<a href="https://www.tandfonline.com/doi/abs/10.1080/15594491.2025.2533701" target="_blank" rel="noreferrer" class="underline decoration-pine decoration-2 underline-offset-2 hover:text-pine dark:hover:text-pine-light">Wilson Journal of Ornithology</a>, <a href="https://wilsonsociety.org/2026/01/06/guest-post-my-immersion-into-the-world-of-the-red-vented-bulbul/" target="_blank" rel="noreferrer" class="underline decoration-pine decoration-2 underline-offset-2 hover:text-pine dark:hover:text-pine-light">write-up here</a>) covered range expansion, density, and population size. Now working with Dr. Brooks on the ecological side: diet, reproductive biology, and interspecific interactions.
+          Working with Dr. Brooks on a second paper, this time on the ecological side: diet, reproductive
+          biology, interspecific interactions. <a href="ornithology.html" class="underline decoration-pine decoration-2 underline-offset-2 hover:text-pine dark:hover:text-pine-light">Part one is on the Research page</a>.
         </p>
       </div>
 
       <div class="border-l-2 border-pine dark:border-pine-light pl-6">
         <p class="font-signika text-xs tracking-wide text-gray-500 dark:text-gray-400 mb-1">LAUNCHING FALL 2026</p>
         <h2 class="text-2xl font-serif font-semibold mb-2">Nocturnal Flight Call Monitoring Network</h2>
-        <p class="font-serif text-lg leading-relaxed mb-4">
-          Co-launching an NFC monitoring program at Yale with Julien Amsellem and Owen Robertson, funded by a
-          $2K LEAP grant. From the proposal we wrote:
-        </p>
-        <blockquote class="border-l-2 border-gray-300 dark:border-neutral-700 pl-5 italic text-gray-700 dark:text-gray-300 mb-4">
-          "Window strikes are responsible for the deaths of over a billion birds in the United States every
-          year (Kornreich et al., 2024), but the circumstances surrounding window strikes are often obscure."
-        </blockquote>
         <p class="font-serif text-lg leading-relaxed">
-          The plan: around five Song Meter Mini microphones on campus rooftops during peak migration, audio
-          run through Nighthawk and Audacity, confirmed detections uploaded to eBird and the Macaulay Library.
-          It'll directly supplement the Yale Bird-Friendly Building Initiative's window strike database.
+          Co-launching an NFC monitoring program at Yale with Julien Amsellem and Owen Robertson, funded by a
+          $2K LEAP grant. The plan is around five Song Meter Mini microphones on campus rooftops during peak
+          migration, audio run through Nighthawk and Audacity, confirmed detections uploaded to eBird and the
+          Macaulay Library. It'll supplement the Yale Bird-Friendly Building Initiative's window strike
+          database.
         </p>
       </div>
 
@@ -175,7 +169,7 @@
 
     </div>
 
-    <div x-show="tab === 'jobs'" class="grid grid-cols-1 md:grid-cols-2 gap-5 py-10">
+    <div x-show="tab === 'work'" class="grid grid-cols-1 md:grid-cols-2 gap-5 py-10">
       <div class="p-5 border border-gray-200 dark:border-neutral-800 rounded-xl">
         <p class="font-signika text-xs tracking-wide text-gray-500 dark:text-gray-400 mb-1">POLICY DIRECTOR</p>
         <h3 class="text-lg font-serif font-semibold mb-1">YCC Sustainability Policy</h3>
@@ -240,7 +234,7 @@
         <p class="font-signika text-xs tracking-wide text-gray-500 dark:text-gray-400 mb-1">CONTENT</p>
         <h3 class="text-lg font-serif font-semibold mb-1">Outside with Justin</h3>
         <p class="font-serif text-base leading-relaxed">
-          Outdoor and conservation content on <a href="https://www.instagram.com/outsidewithjustin" target="_blank" rel="noreferrer" class="underline decoration-pine decoration-2 underline-offset-2 hover:text-pine dark:hover:text-pine-light">Instagram</a> and TikTok, covering birds, public lands, and field research.
+          Basically trying to become the next Steve Irwin on <a href="https://www.instagram.com/outsidewithjustin" target="_blank" rel="noreferrer" class="underline decoration-pine decoration-2 underline-offset-2 hover:text-pine dark:hover:text-pine-light">Instagram</a>, minus the crocodiles. Birds, public lands, and field research instead.
         </p>
       </div>
     </div>
@@ -248,7 +242,7 @@
   </div>
   </main>
 
-  <footer class="mt-10">
+  <footer class="mt-16">
     <div class="max-w-screen-xl py-16 mx-auto">
       <div class="grid grid-cols-1 gap-8 text-center mx-auto">
         <div>
