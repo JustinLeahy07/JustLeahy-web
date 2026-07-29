@@ -45,7 +45,7 @@
   class="dark:bg-black bg-white min-h-screen text-black dark:text-white px-5 md:px-20 opacity-0 animate-fade-in transition duration-500">
   <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-50 focus:bg-pine focus:text-white focus:px-4 focus:py-2 focus:rounded">Skip to content</a>
   <!-- Navbar -->
-   <header class="flex w-full overflow-hidden pt-10 pb-1 topBar">
+   <header class="flex w-full pt-10 pb-1 topBar">
     <!-- Navbar -->
     <nav id="nav" x-data="{ open: false }" role="navigation" class="w-full">
       <div class="container mx-auto flex flex-wrap items-center md:flex-no-wrap">
@@ -71,7 +71,7 @@
           </button>
         </div>
         <div id="menu"
-          class="w-full h-0 transition-all ease-out duration-500 md:transition-none md:w-auto md:flex-grow md:flex md:items-center ">
+          class="w-full max-h-0 overflow-y-auto transition-all ease-out duration-500 md:transition-none md:w-auto md:max-h-none md:overflow-visible md:flex-grow md:flex md:items-center ">
           <ul id="ulMenu"
             class="flex flex-col gap-3 md:gap-0 duration-300 ease-out md:space-x-5 sm:transition-none mt-5 md:flex-row md:items-center md:ml-auto md:mt-0 md:pt-0 md:border-0">
             <li class="group transition duration-300" id="portfolioBox">
@@ -80,11 +80,11 @@
               </a>
               <div id="portfolioDropdown">
 
-                <a href="landscape.html"  class="">LANDSCAPE
+                <a href="landscape.html" class="group">LANDSCAPE
                   <span
                     class="hidden md:block max-w-0 group-hover:max-w-full transition-all duration-500 h-0.5 bg-black dark:bg-white"></span>
                 </a>
-                <a href="wildlife.html" class="">WILDLIFE
+                <a href="wildlife.html" class="group">WILDLIFE
                   <span
                     class="hidden md:block max-w-0 group-hover:max-w-full transition-all duration-500 h-0.5 bg-black dark:bg-white"></span>
                 </a>
@@ -130,91 +130,74 @@
   <!-- Content -->
   <div class="container mx-auto max-w-4xl" x-data="{ tab: 'bulbuls' }">
     <h1 class="text-4xl md:text-5xl font-signika font-bold pt-10 pb-3">Research</h1>
+    <p class="text-gray-500 dark:text-gray-400 pb-6 font-serif text-lg">Finished papers, ongoing work, and what's coming next.</p>
 
     <div class="flex gap-2 pb-10 border-b border-gray-200 dark:border-neutral-800">
       <button @click="tab = 'bulbuls'" :class="tab === 'bulbuls' ? 'bg-black text-white dark:bg-white dark:text-black' : 'text-gray-500 dark:text-gray-400 hover:text-black dark:hover:text-white'" class="font-signika text-sm tracking-wide px-4 py-2 rounded-full transition duration-300">BULBULS</button>
       <button @click="tab = 'tyrannids'" :class="tab === 'tyrannids' ? 'bg-black text-white dark:bg-white dark:text-black' : 'text-gray-500 dark:text-gray-400 hover:text-black dark:hover:text-white'" class="font-signika text-sm tracking-wide px-4 py-2 rounded-full transition duration-300">TYRANNIDS</button>
+      <button @click="tab = 'ets'" :class="tab === 'ets' ? 'bg-black text-white dark:bg-white dark:text-black' : 'text-gray-500 dark:text-gray-400 hover:text-black dark:hover:text-white'" class="font-signika text-sm tracking-wide px-4 py-2 rounded-full transition duration-300">ETS</button>
       <button @click="tab = 'next'" :class="tab === 'next' ? 'bg-black text-white dark:bg-white dark:text-black' : 'text-gray-500 dark:text-gray-400 hover:text-black dark:hover:text-white'" class="font-signika text-sm tracking-wide px-4 py-2 rounded-full transition duration-300">WHAT'S NEXT</button>
     </div>
 
-    <div x-show="tab === 'bulbuls'" class="grid grid-cols-2 gap-14 md:gap-20">
-      <div class="col-span-2 md:col-span-1">
-        <div
-          class="bg-white dark:bg-neutral-900 p-5 pb-28 m-6 md:m-12 shadow-lg border border-gray-100 dark:border-neutral-800 hover:rotate-0 transition duration-500 -rotate-6 relative">
-          <img src="images/bulbul.jpg" alt=""
-            class="smooth-edges flex flex-col w-full aspect-square object-cover h-auto" />
-          <div class="absolute bottom-0 left-0 right-0 text-center">
-            <p class="text-gray-800 dark:text-slate-200 pb-7 h-full text-4xl font-nothingyoucoulddo">Red-vented Bulbul</p>
-          </div>
-        </div>
-
+    <div x-show="tab === 'bulbuls'" class="max-w-2xl mx-auto py-4">
+      <div class="mb-8 rounded-xl overflow-hidden border border-gray-200 dark:border-neutral-800">
+        <img src="images/bulbul.jpg" alt="Red-vented Bulbul" class="smooth-edges w-full aspect-[21/9] object-cover" />
       </div>
-<section class="font-normal text-center text-base md:text-start mx-3 col-span-2 md:col-span-1 my-auto">
-
-  <!-- Title (shows on all screen sizes) -->
-  <p class="text-4xl font-serif font-bold mb-2">Red-vented Bulbul</p>
-
-  <!-- Subtitle (shows on all screen sizes) -->
- <p>
-    Range expansion, density, and population estimates of an introduced species in Houston, Texas
-  </p>
-  <br>
-
-  <!-- Main paragraph -->
-  <p>
-    I conducted field research on the spatial distribution and population density of invasive Red-vented
-    Bulbuls in Houston Heights, completing 40 line-transect surveys across the study area. I later expanded
-    this work using citizen-science data from eBird and the Texas Invasive Birds Project to map the
-    population's range growth, from 589 km&sup2; before 2012 to over 4,600 km&sup2; by 2022.
- </p>
-<br>
-
-  <!-- Credibility line -->
-  <p>
-    Presented at Rice University's Biodiversity Symposium &middot; Co-authored manuscript published in the <a href="https://www.tandfonline.com/doi/abs/10.1080/15594491.2025.2533701" target="_blank" rel="noreferrer" class="underline decoration-pine decoration-2 underline-offset-2 hover:text-pine dark:hover:text-pine-light">Wilson Journal of Ornithology</a> &middot; <a href="https://wilsonsociety.org/2026/01/06/guest-post-my-immersion-into-the-world-of-the-red-vented-bulbul/" target="_blank" rel="noreferrer" class="underline decoration-pine decoration-2 underline-offset-2 hover:text-pine dark:hover:text-pine-light">Guest post for the Wilson Ornithological Society</a>
-  </p>
-  <p class="mt-3">
-    More on where this is headed on <a href="now.html" class="underline decoration-pine decoration-2 underline-offset-2 hover:text-pine dark:hover:text-pine-light">the Now page</a>.
-  </p>
-
-</section>
+      <div class="border-l-2 border-pine dark:border-pine-light pl-6">
+        <p class="font-signika text-xs tracking-wide text-gray-500 dark:text-gray-400 mb-1">FINISHED PAPER</p>
+        <h2 class="text-2xl font-serif font-semibold mb-2">Red-vented Bulbul</h2>
+        <p class="font-serif text-base text-gray-500 dark:text-gray-400 mb-4">Range expansion, density, and population estimates of an introduced species in Houston, Texas</p>
+        <p class="font-serif text-lg leading-relaxed mb-4">
+          I conducted field research on the spatial distribution and population density of invasive Red-vented
+          Bulbuls in Houston Heights, completing 40 line-transect surveys across the study area. I later
+          expanded this work using citizen-science data from eBird and the Texas Invasive Birds Project to map
+          the population's range growth, from 589 km&sup2; before 2012 to over 4,600 km&sup2; by 2022.
+        </p>
+        <p class="font-serif text-lg leading-relaxed mb-4">
+          Presented at Rice University's Biodiversity Symposium &middot; Co-authored manuscript published in the <a href="https://www.tandfonline.com/doi/abs/10.1080/15594491.2025.2533701" target="_blank" rel="noreferrer" class="underline decoration-pine decoration-2 underline-offset-2 hover:text-pine dark:hover:text-pine-light">Wilson Journal of Ornithology</a> &middot; <a href="https://wilsonsociety.org/2026/01/06/guest-post-my-immersion-into-the-world-of-the-red-vented-bulbul/" target="_blank" rel="noreferrer" class="underline decoration-pine decoration-2 underline-offset-2 hover:text-pine dark:hover:text-pine-light">Guest post for the Wilson Ornithological Society</a>
+        </p>
+        <p class="font-serif text-lg leading-relaxed">
+          More on where this is headed on <a href="now.html" class="underline decoration-pine decoration-2 underline-offset-2 hover:text-pine dark:hover:text-pine-light">the Now page</a>.
+        </p>
+      </div>
     </div>
 
-    <div x-show="tab === 'tyrannids'" class="grid grid-cols-2 gap-14 md:gap-20">
-      <div class="col-span-2 md:col-span-1 order-2 md:order-1">
-        <section class="font-normal text-center text-base md:text-start mx-3 my-auto">
-          <p class="text-4xl font-serif font-bold mb-2">Tyrant-Flycatcher Wing Morphology</p>
-          <p>
-            Wing shape and migratory behavior in the Tyrannidae, Peabody Museum
-          </p>
-          <br>
-          <p>
-            I measured 102 specimens across 64 species of tyrant-flycatchers in the Peabody's bird collection,
-            under mentors Kristof Zyskowski and Eric Gulson-Castillo and with collaborator Chase Brownstein.
-            The question was whether pointed wings in this family come from longer primary feathers or shorter
-            secondary feathers.
-          </p>
-          <br>
-          <p>
-            After controlling for body mass, primary length barely mattered, but secondary length had a strong
-            negative relationship with wing pointedness. So it looks like pointed wings in tyrant-flycatchers
-            come mostly from shortened secondaries, not elongated primaries, which matches a similar 2025
-            finding in Yellow Warblers by Pegan et al.
-          </p>
-          <p class="mt-3">
-            More on where this is headed on <a href="now.html" class="underline decoration-pine decoration-2 underline-offset-2 hover:text-pine dark:hover:text-pine-light">the Now page</a>.
-          </p>
-        </section>
+    <div x-show="tab === 'tyrannids'" class="max-w-2xl mx-auto py-4">
+      <div class="mb-8 rounded-xl overflow-hidden border border-gray-200 dark:border-neutral-800">
+        <img src="images/flycatcher.png" alt="A tyrant-flycatcher specimen" class="smooth-edges w-full aspect-[21/9] object-cover" />
       </div>
-      <div class="col-span-2 md:col-span-1 order-1 md:order-2">
-        <div
-          class="bg-white dark:bg-neutral-900 p-5 pb-28 m-6 md:m-12 shadow-lg border border-gray-100 dark:border-neutral-800 hover:rotate-0 transition duration-500 rotate-6 relative">
-          <img src="images/flycatcher.png" alt="A tyrant-flycatcher specimen"
-            class="smooth-edges flex flex-col w-full aspect-square object-cover h-auto" />
-          <div class="absolute bottom-0 left-0 right-0 text-center">
-            <p class="text-gray-800 dark:text-slate-200 pb-7 h-full text-4xl font-nothingyoucoulddo">Tyrannidae</p>
-          </div>
-        </div>
+      <div class="border-l-2 border-pine dark:border-pine-light pl-6">
+        <p class="font-signika text-xs tracking-wide text-gray-500 dark:text-gray-400 mb-1">ONGOING, PEABODY</p>
+        <h2 class="text-2xl font-serif font-semibold mb-2">Tyrant-Flycatcher Wing Morphology</h2>
+        <p class="font-serif text-base text-gray-500 dark:text-gray-400 mb-4">Wing shape and migratory behavior in the Tyrannidae</p>
+        <p class="font-serif text-lg leading-relaxed mb-4">
+          I measured 102 specimens across 64 species of tyrant-flycatchers in the Peabody's bird collection,
+          under mentors Kristof Zyskowski and Eric Gulson-Castillo and with collaborator Chase Brownstein. The
+          question was whether pointed wings in this family come from longer primary feathers or shorter
+          secondary feathers.
+        </p>
+        <p class="font-serif text-lg leading-relaxed mb-4">
+          After controlling for body mass, primary length barely mattered, but secondary length had a strong
+          negative relationship with wing pointedness. So it looks like pointed wings in tyrant-flycatchers come
+          mostly from shortened secondaries, not elongated primaries, which matches a similar 2025 finding in
+          Yellow Warblers by Pegan et al.
+        </p>
+        <p class="font-serif text-lg leading-relaxed">
+          More on where this is headed on <a href="now.html" class="underline decoration-pine decoration-2 underline-offset-2 hover:text-pine dark:hover:text-pine-light">the Now page</a>.
+        </p>
+      </div>
+    </div>
+
+    <div x-show="tab === 'ets'" class="max-w-2xl mx-auto py-4">
+      <div class="border-l-2 border-pine dark:border-pine-light pl-6">
+        <p class="font-signika text-xs tracking-wide text-gray-500 dark:text-gray-400 mb-1">YALE POLICY INSTITUTE</p>
+        <h2 class="text-2xl font-serif font-semibold mb-2">Emissions Trading Systems</h2>
+        <p class="font-serif text-base text-gray-500 dark:text-gray-400 mb-4">Comparative analysis</p>
+        <p class="font-serif text-lg leading-relaxed">
+          Researching the economic and political barriers to emissions trading systems in Africa and other
+          Global South regions, and building a comparative framework to assess how ETS programs play out
+          across different political and regulatory contexts.
+        </p>
       </div>
     </div>
 
@@ -241,6 +224,18 @@
           <p class="font-signika text-xs tracking-wide text-gray-500 dark:text-gray-400 mb-1">LEAP GRANT</p>
           <p class="font-serif text-lg leading-relaxed">
             Co-launching a nocturnal flight call monitoring network at Yale, backed by a <a href="https://law.yale.edu/yls-today/news/leap-announces-seven-student-grant-program-recipients-2026" target="_blank" rel="noreferrer" class="underline decoration-pine decoration-2 underline-offset-2 hover:text-pine dark:hover:text-pine-light">LEAP grant</a> with Julien Amsellem and Owen Robertson. Getting help confirming tricky identifications from researchers who run similar stations elsewhere in the country.
+          </p>
+        </div>
+
+        <div class="border-l-2 border-pine dark:border-pine-light pl-6">
+          <p class="font-signika text-xs tracking-wide text-gray-500 dark:text-gray-400 mb-1">EXPLORING</p>
+          <p class="font-serif text-lg leading-relaxed">
+            A project on bird-window collisions from the policy and implementation side: how similar bird-safe
+            window policies lead to different outcomes, and how specific differences in policy design or
+            implementation have led to different results across different cities and buildings. Cases like
+            Chicago's McCormick Place and the Javits Center in New York, where retrofits cut mortality by
+            80-95%, are part of what got me thinking about this. Talking it through with a researcher who
+            studies migration and bioacoustics and has been generous with contacts and direction.
           </p>
         </div>
 
