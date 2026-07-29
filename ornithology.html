@@ -15,6 +15,7 @@
   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Justin Leahy - Research</title>
+  <meta name="description" content="Ornithology research by Justin Leahy: Red-vented Bulbul range expansion and Tyrant-Flycatcher wing morphology." />
   <!-- Favicon -->
   <link rel="icon" href="images/cropped.jpg" type="image/x-icon">
   <link rel="stylesheet" href="output.css" />
@@ -41,7 +42,8 @@
 </head>
 
 <body
-  class="dark:bg-black bg-white h-screen text-black dark:text-white px-5 md:px-20 opacity-0 animate-fade-in transition duration-500">
+  class="dark:bg-black bg-white min-h-screen text-black dark:text-white px-5 md:px-20 opacity-0 animate-fade-in transition duration-500">
+  <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-50 focus:bg-pine focus:text-white focus:px-4 focus:py-2 focus:rounded">Skip to content</a>
   <!-- Navbar -->
    <header class="flex w-full overflow-hidden pt-10 pb-1 topBar">
     <!-- Navbar -->
@@ -111,8 +113,11 @@
                   class="hidden md:block max-w-0 group-hover:max-w-full transition-all duration-500 h-0.5 bg-black dark:bg-white"></span>
               </a>
             </li>
-            <li class="group transition duration-300 mt-2 pt-3 border-t border-gray-200 dark:border-neutral-800 md:mt-0 md:pt-0 md:border-t-0 md:ml-3">
-              <a href="contact.html" class="font-signika text-lg tap-highlight-transparent border border-black dark:border-white rounded-full px-4 py-1.5 inline-block hover:bg-black hover:text-white dark:hover:bg-white dark:hover:text-black transition duration-300">CONTACT</a>
+            <li class="group transition duration-300">
+              <a href="contact.html" class="font-signika text-2xl tap-highlight-transparent">CONTACT
+                <span
+                  class="hidden md:block max-w-0 group-hover:max-w-full transition-all duration-500 h-0.5 bg-black dark:bg-white"></span>
+              </a>
             </li>
           </ul>
         </div>
@@ -120,10 +125,19 @@
     </nav>
   </header>
 
+  <main id="main">
+
   <!-- Content -->
-  <div class="container mx-auto">
-            <h1 class="text-4xl pt-10 pb-8"><b> </b></h1>
-    <div class="grid grid-cols-2 gap-14 md:gap-20">
+  <div class="container mx-auto max-w-4xl" x-data="{ tab: 'bulbuls' }">
+    <h1 class="text-4xl md:text-5xl font-signika font-bold pt-10 pb-3">Research</h1>
+
+    <div class="flex gap-2 pb-10 border-b border-gray-200 dark:border-neutral-800">
+      <button @click="tab = 'bulbuls'" :class="tab === 'bulbuls' ? 'bg-black text-white dark:bg-white dark:text-black' : 'text-gray-500 dark:text-gray-400 hover:text-black dark:hover:text-white'" class="font-signika text-sm tracking-wide px-4 py-2 rounded-full transition duration-300">BULBULS</button>
+      <button @click="tab = 'tyrannids'" :class="tab === 'tyrannids' ? 'bg-black text-white dark:bg-white dark:text-black' : 'text-gray-500 dark:text-gray-400 hover:text-black dark:hover:text-white'" class="font-signika text-sm tracking-wide px-4 py-2 rounded-full transition duration-300">TYRANNIDS</button>
+      <button @click="tab = 'next'" :class="tab === 'next' ? 'bg-black text-white dark:bg-white dark:text-black' : 'text-gray-500 dark:text-gray-400 hover:text-black dark:hover:text-white'" class="font-signika text-sm tracking-wide px-4 py-2 rounded-full transition duration-300">WHAT'S NEXT</button>
+    </div>
+
+    <div x-show="tab === 'bulbuls'" class="grid grid-cols-2 gap-14 md:gap-20">
       <div class="col-span-2 md:col-span-1">
         <div
           class="bg-white dark:bg-neutral-900 p-5 pb-28 m-6 md:m-12 shadow-lg border border-gray-100 dark:border-neutral-800 hover:rotate-0 transition duration-500 -rotate-6 relative">
@@ -160,15 +174,13 @@
     Presented at Rice University's Biodiversity Symposium &middot; Co-authored manuscript published in the <a href="https://www.tandfonline.com/doi/abs/10.1080/15594491.2025.2533701" target="_blank" rel="noreferrer" class="underline decoration-pine decoration-2 underline-offset-2 hover:text-pine dark:hover:text-pine-light">Wilson Journal of Ornithology</a> &middot; <a href="https://wilsonsociety.org/2026/01/06/guest-post-my-immersion-into-the-world-of-the-red-vented-bulbul/" target="_blank" rel="noreferrer" class="underline decoration-pine decoration-2 underline-offset-2 hover:text-pine dark:hover:text-pine-light">Guest post for the Wilson Ornithological Society</a>
   </p>
   <p class="mt-3">
-    Working on a second paper now looking at the ecological side: diet, reproductive biology, and
-    interspecific interactions. More on <a href="now.html" class="underline decoration-pine decoration-2 underline-offset-2 hover:text-pine dark:hover:text-pine-light">the Now page</a>.
+    More on where this is headed on <a href="now.html" class="underline decoration-pine decoration-2 underline-offset-2 hover:text-pine dark:hover:text-pine-light">the Now page</a>.
   </p>
 
 </section>
-
     </div>
 
-    <div class="grid grid-cols-2 gap-14 md:gap-20 mt-16 md:mt-24">
+    <div x-show="tab === 'tyrannids'" class="grid grid-cols-2 gap-14 md:gap-20">
       <div class="col-span-2 md:col-span-1 order-2 md:order-1">
         <section class="font-normal text-center text-base md:text-start mx-3 my-auto">
           <p class="text-4xl font-serif font-bold mb-2">Tyrant-Flycatcher Wing Morphology</p>
@@ -187,8 +199,10 @@
             After controlling for body mass, primary length barely mattered, but secondary length had a strong
             negative relationship with wing pointedness. So it looks like pointed wings in tyrant-flycatchers
             come mostly from shortened secondaries, not elongated primaries, which matches a similar 2025
-            finding in Yellow Warblers by Pegan et al. Next step is phylogenetically-controlled tests to see
-            how this evolved across the family.
+            finding in Yellow Warblers by Pegan et al.
+          </p>
+          <p class="mt-3">
+            More on where this is headed on <a href="now.html" class="underline decoration-pine decoration-2 underline-offset-2 hover:text-pine dark:hover:text-pine-light">the Now page</a>.
           </p>
         </section>
       </div>
@@ -204,8 +218,39 @@
       </div>
     </div>
 
+    <div x-show="tab === 'next'" class="max-w-2xl mx-auto py-4">
+      <div class="space-y-8">
+
+        <div class="border-l-2 border-pine dark:border-pine-light pl-6">
+          <p class="font-signika text-xs tracking-wide text-gray-500 dark:text-gray-400 mb-1">BULBULS, PART TWO</p>
+          <p class="font-serif text-lg leading-relaxed">
+            Working with Dr. Brooks on the ecological side of the bulbul population: diet, reproductive
+            biology, and interspecific interactions with Houston's native birds.
+          </p>
+        </div>
+
+        <div class="border-l-2 border-pine dark:border-pine-light pl-6">
+          <p class="font-signika text-xs tracking-wide text-gray-500 dark:text-gray-400 mb-1">TYRANNIDS, CONTINUED</p>
+          <p class="font-serif text-lg leading-relaxed">
+            Moving toward phylogenetically-controlled statistical tests and ancestral state reconstruction to
+            see how wing pointedness evolved on a per-clade basis across the family.
+          </p>
+        </div>
+
+        <div class="border-l-2 border-pine dark:border-pine-light pl-6">
+          <p class="font-signika text-xs tracking-wide text-gray-500 dark:text-gray-400 mb-1">LEAP GRANT</p>
+          <p class="font-serif text-lg leading-relaxed">
+            Co-launching a nocturnal flight call monitoring network at Yale, backed by a <a href="https://law.yale.edu/yls-today/news/leap-announces-seven-student-grant-program-recipients-2026" target="_blank" rel="noreferrer" class="underline decoration-pine decoration-2 underline-offset-2 hover:text-pine dark:hover:text-pine-light">LEAP grant</a> with Julien Amsellem and Owen Robertson. Getting help confirming tricky identifications from researchers who run similar stations elsewhere in the country.
+          </p>
+        </div>
+
+      </div>
+    </div>
+
   </div>
   <!-- Footer -->
+  </main>
+
   <footer class="mt-16">
     <div class="max-w-screen-xl py-16 mx-auto">
       <div class="grid grid-cols-1 gap-8 text-center mx-auto">

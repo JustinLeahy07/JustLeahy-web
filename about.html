@@ -15,6 +15,7 @@
   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Justin Leahy - About</title>
+  <meta name="description" content="About Justin Leahy: Yale student, field researcher, and photographer originally from Minnesota by way of Houston." />
   <!-- Favicon -->
   <link rel="icon" href="images/cropped.jpg" type="image/x-icon">
   <link rel="stylesheet" href="output.css" />
@@ -41,7 +42,8 @@
 </head>
 
 <body
-  class="dark:bg-black bg-white h-screen text-black dark:text-white px-5 md:px-20 opacity-0 animate-fade-in transition duration-500">
+  class="dark:bg-black bg-white min-h-screen text-black dark:text-white px-5 md:px-20 opacity-0 animate-fade-in transition duration-500">
+  <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-50 focus:bg-pine focus:text-white focus:px-4 focus:py-2 focus:rounded">Skip to content</a>
   <!-- Navbar -->
    <header class="flex w-full overflow-hidden pt-10 pb-1 topBar">
     <!-- Navbar -->
@@ -111,17 +113,22 @@
                   class="hidden md:block max-w-0 group-hover:max-w-full transition-all duration-500 h-0.5 bg-black dark:bg-white"></span>
               </a>
             </li>
-            <li class="group transition duration-300 mt-2 pt-3 border-t border-gray-200 dark:border-neutral-800 md:mt-0 md:pt-0 md:border-t-0 md:ml-3">
-              <a href="contact.html" class="font-signika text-lg tap-highlight-transparent border border-black dark:border-white rounded-full px-4 py-1.5 inline-block hover:bg-black hover:text-white dark:hover:bg-white dark:hover:text-black transition duration-300">CONTACT</a>
+            <li class="group transition duration-300">
+              <a href="contact.html" class="font-signika text-2xl tap-highlight-transparent">CONTACT
+                <span
+                  class="hidden md:block max-w-0 group-hover:max-w-full transition-all duration-500 h-0.5 bg-black dark:bg-white"></span>
+              </a>
             </li>
           </ul>
         </div>
       </div>
     </nav>
   </header>
+
+  <main id="main">
   <!-- Content -->
   <div class="container mx-auto">
-    <h1 class="text-4xl pt-10 pb-8"><b> </b></h1>
+    <h1 class="text-4xl md:text-5xl font-signika font-bold pt-10 pb-3">About</h1>
     <div class="grid grid-cols-2 gap-14 md:gap-20">
       <div class="col-span-2 md:col-span-1">
         <div
@@ -143,13 +150,16 @@
           <span class="animate-wave">👋</span>
         </p><br>
         <p class="mb-4">
-I spend most of my time outdoors, working with data, or writing. I’m interested in how environments shape human and non-human behavior, especially through birds, public lands, and environmental policy. I grew up between Texas and Minnesota, spending a lot of time in national parks and protected landscapes.</p><br>
-          <p class="mb-4">My work centers around field observation and analysis: independent research on bird populations, citizen-science data, and photography as a way of paying attention to landscapes and place. I’m continuing all of it alongside my studies at Yale.</p>
+Rising sophomore at Yale. Originally from Minnesota, by way of Houston. Fascinated by national parks and the success of urban invaders.</p><br>
+          <p class="mb-4">Also enjoy photography, backpacking, spirited political debate, and thinking about where science and policy collide. Cornell Lab YBE '24 alum.</p>
         <br>
+        <p class="mb-4">Contact: <a href="mailto:justinpleahy7@gmail.com" class="underline decoration-pine decoration-2 underline-offset-2 hover:text-pine dark:hover:text-pine-light">justinpleahy7@gmail.com</a></p>
       </section>
     </div>
   </div>
   <!-- Footer -->
+  </main>
+
   <footer class="mt-16">
     <div class="max-w-screen-xl py-16 mx-auto">
       <div class="grid grid-cols-1 gap-8 text-center mx-auto">
