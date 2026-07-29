@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id= G-MSFNWWEZBY"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-MSFNWWEZBY');
+</script>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Justin Leahy - Now</title>
+  <meta name="description" content="What Justin Leahy is currently working on — field fellowships, ornithology research, and campus policy work." />
+  <!-- Favicon -->
+  <link rel="icon" href="images/cropped.jpg" type="image/x-icon">
+  <link rel="stylesheet" href="output.css" />
+  <link rel="stylesheet" href="styles.css" />
+  <!-- Alpine.js -->
+  <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+  <!-- Start - Fonts -->
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Signika:wght@400;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
+  <!-- End - Fonts -->
+  <!-- Start - Fancybox Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.umd.js"></script>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.css" />
+  <script src="https://code.jquery.com/jquery-3.6.3.min.js"
+    integrity="sha256-pvPw+upLPUjgMXY0G+8O0xUf+/Im1MZjXxxgOcBQBXU=" crossorigin="anonymous"></script>
+  <script async src="https://analytics.umami.is/script.js" data-website-id="d27495e8-9b2c-4e5d-985a-1b7c0adcdc4f"></script>
+</head>
+
+<body
+  class="dark:bg-black bg-white min-h-screen text-black dark:text-white px-5 md:px-20 opacity-0 animate-fade-in transition duration-500">
+  <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-50 focus:bg-pine focus:text-white focus:px-4 focus:py-2 focus:rounded">Skip to content</a>
+  <header class="flex w-full overflow-hidden pt-10 pb-1 topBar">
+    <nav id="nav" x-data="{ open: false }" role="navigation" class="w-full">
+      <div class="container mx-auto flex flex-wrap items-center md:flex-no-wrap">
+        <div class="mr-4 md:mr-8">
+          <a href="index.html" class="text-2xl font-signika font-bold">JUSTIN LEAHY</a>
+        </div>
+        <div class="ml-auto md:hidden flex items-center justify-start">
+          <button onclick="menuToggle()" @click="open = !open"
+            class="tap-highlight-transparent text-black dark:text-white w-5 h-5 relative focus:outline-none"
+            @click="open = !open">
+            <span class="sr-only">Open main menu</span>
+            <div class="block w-5 absolute left-1/2 top-1/2 transform -translate-x-1/2 -translate-y-1/2">
+              <span aria-hidden="true"
+                class="block absolute h-0.5 w-5 bg-current transform transition duration-500 ease-in-out"
+                :class="{'rotate-45': open,' -translate-y-1.5': !open }"></span>
+              <span aria-hidden="true"
+                class="block absolute  h-0.5 w-5 bg-current   transform transition duration-500 ease-in-out"
+                :class="{'opacity-0': open } "></span>
+              <span aria-hidden="true"
+                class="block absolute h-0.5 w-5 bg-current transform  transition duration-500 ease-in-out"
+                :class="{'-rotate-45': open, ' translate-y-1.5': !open}"></span>
+            </div>
+          </button>
+        </div>
+        <div id="menu"
+          class="w-full h-0 transition-all ease-out duration-500 md:transition-none md:w-auto md:flex-grow md:flex md:items-center ">
+          <ul id="ulMenu"
+            class="flex flex-col duration-300 ease-out md:space-x-5 sm:transition-none mt-5 md:flex-row md:items-center md:ml-auto md:mt-0 md:pt-0 md:border-0">
+            <li class="group transition duration-300" id="portfolioBox">
+              <a id="portfolioDropView" href="landscape.html" aria-expanded="false" class="font-signika text-2xl tap-highlight-transparent">PORTFOLIO
+                <span class="hidden md:block max-w-0 group-hover:max-w-full transition-all duration-500 h-0.5 bg-black dark:bg-white"></span>
+              </a>
+              <div id="portfolioDropdown">
+                <a href="landscape.html"  class="">LANDSCAPE
+                  <span class="hidden md:block max-w-0 group-hover:max-w-full transition-all duration-500 h-0.5 bg-black dark:bg-white"></span>
+                </a>
+                <a href="wildlife.html" class="">WILDLIFE
+                  <span class="hidden md:block max-w-0 group-hover:max-w-full transition-all duration-500 h-0.5 bg-black dark:bg-white"></span>
+                </a>
+              </div>
+            </li>
+            <li class="group transition duration-300">
+              <a href="ornithology.html" class="font-signika text-2xl tap-highlight-transparent">RESEARCH
+                <span class="hidden md:block max-w-0 group-hover:max-w-full transition-all duration-500 h-0.5 bg-black dark:bg-white"></span>
+              </a>
+            </li>
+            <li class="group transition duration-300">
+              <a href="now.html" class="font-signika text-2xl tap-highlight-transparent underline decoration-2 underline-offset-4">NOW
+                <span class="hidden md:block max-w-0 group-hover:max-w-full transition-all duration-500 h-0.5 bg-black dark:bg-white"></span>
+              </a>
+            </li>
+            <li class="group transition duration-300">
+              <a href="about.html" class="font-signika text-2xl tap-highlight-transparent">ABOUT
+                <span class="hidden md:block max-w-0 group-hover:max-w-full transition-all duration-500 h-0.5 bg-black dark:bg-white"></span>
+              </a>
+            </li>
+            <li class="group transition duration-300 md:ml-3">
+              <a href="contact.html" class="font-signika text-lg tap-highlight-transparent border border-black dark:border-white rounded-full px-4 py-1.5 inline-block hover:bg-black hover:text-white dark:hover:bg-white dark:hover:text-black transition duration-300">CONTACT</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+  <div class="container mx-auto max-w-3xl">
+    <h1 class="text-4xl md:text-5xl font-signika font-bold pt-10 pb-3">Now</h1>
+    <p class="text-gray-500 dark:text-gray-400 pb-10 font-serif text-lg">What I'm actually spending my time on, updated as it changes. Last updated July 2026.</p>
+
+    <div class="space-y-10 pb-16">
+
+      <div class="border-l-2 border-pine dark:border-pine-light pl-6">
+        <p class="font-signika text-xs tracking-wide text-gray-500 dark:text-gray-400 mb-1">FIELD FELLOWSHIP</p>
+        <h2 class="text-2xl font-serif font-semibold mb-2">Minnesota DNR — Joe Rose '81 Government Service Fellowship</h2>
+        <p class="font-serif text-lg leading-relaxed">
+          Spending summer 2026 with the Minnesota DNR's Threatened &amp; Endangered Species and Scientific and
+          Natural Areas unit in St. Paul. Field work has included marsh surveys, loon monitoring, Blanding's
+          Turtle work, bumblebee surveys, and processing SNA Commissioner's Designation Orders.
+        </p>
+      </div>
+
+      <div class="border-l-2 border-pine dark:border-pine-light pl-6">
+        <p class="font-signika text-xs tracking-wide text-gray-500 dark:text-gray-400 mb-1">LAUNCHING FALL 2026</p>
+        <h2 class="text-2xl font-serif font-semibold mb-2">Nocturnal Flight Call Monitoring Network</h2>
+        <p class="font-serif text-lg leading-relaxed">
+          Co-launching an NFC monitoring network with Julien Amsellem and Owen Robertson, funded by a $2K LEAP
+          grant, going live this fall.
+        </p>
+      </div>
+
+      <div class="border-l-2 border-pine dark:border-pine-light pl-6">
+        <p class="font-signika text-xs tracking-wide text-gray-500 dark:text-gray-400 mb-1">CAMPUS POLICY</p>
+        <h2 class="text-2xl font-serif font-semibold mb-2">YCC Sustainability Policy Director</h2>
+        <p class="font-serif text-lg leading-relaxed">
+          Stepping into the Policy Director role for the Yale College Council's sustainability team after
+          serving as Deputy Director in spring 2026, where the team's glyphosate campaign led to a unanimous
+          public statement sent to Yale's president, dean, and senior trustee. Current work includes outreach
+          to Yale's Sustainability Engagement Manager and building out a policy research document from the
+          team's prior materials.
+        </p>
+      </div>
+
+      <div class="border-l-2 border-pine dark:border-pine-light pl-6">
+        <p class="font-signika text-xs tracking-wide text-gray-500 dark:text-gray-400 mb-1">RESEARCH — PEABODY</p>
+        <h2 class="text-2xl font-serif font-semibold mb-2">Tyrannidae Wing Morphology</h2>
+        <p class="font-serif text-lg leading-relaxed">
+          Ongoing research on wing morphology across the Tyrannidae, using GAMs, PGLS, Cook's Distance, and
+          phylogenetic signal analysis in R, alongside collaborator Chase Brownstein of the Near Lab.
+        </p>
+      </div>
+
+      <div class="border-l-2 border-pine dark:border-pine-light pl-6">
+        <p class="font-signika text-xs tracking-wide text-gray-500 dark:text-gray-400 mb-1">PUBLICATION</p>
+        <h2 class="text-2xl font-serif font-semibold mb-2">The Interior Desk</h2>
+        <p class="font-serif text-lg leading-relaxed">
+          Co-founded with Christopher Pedro — more on this soon.
+        </p>
+      </div>
+
+      <div class="border-l-2 border-pine dark:border-pine-light pl-6">
+        <p class="font-signika text-xs tracking-wide text-gray-500 dark:text-gray-400 mb-1">ONGOING</p>
+        <h2 class="text-2xl font-serif font-semibold mb-2">Texas Invasive Bird Project</h2>
+        <p class="font-serif text-lg leading-relaxed">
+          Continuing to manage Red-vented Bulbul data collation for Dr. Daniel M. Brooks (HMNS), the work
+          behind our co-authored paper in the Wilson Journal of Ornithology and the Rice University
+          Biodiversity Symposium presentation.
+        </p>
+      </div>
+
+    </div>
+  </div>
+  </main>
+
+  <footer class="mt-10">
+    <div class="max-w-screen-xl py-16 mx-auto">
+      <div class="grid grid-cols-1 gap-8 text-center mx-auto">
+        <div>
+          <p class="font-signika"><b>JUSTIN LEAHY</b></p>
+          <p class="mt-4 text-sm text-gray-600 dark:text-gray-300">
+            Houston Heights, Texas
+          </p>
+          <div class="flex mx-auto">
+            <div class="mx-auto space-x-6 flex mt-8 text-gray-600 dark:text-gray-300 items-center">
+              <a class="transition duration-300 hover:opacity-75" href="https://github.com/justinleahy07"
+                target="_blank" rel="noreferrer">
+                <span class="sr-only">Github</span>
+                <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true">
+                  <path
+                    d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z">
+                </svg>
+              </a>
+              <a class="transition duration-300 hover:opacity-75" href="https://ebird.org/profile/MTI5NDEyNw/"
+                target="_blank" rel="noreferrer">
+                <span class="sr-only">eBird</span>
+                <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true">
+                  <image xlink:href="unnamed.png" width="16" height="16" />
+                </svg>
+              </a>
+              <a class="transition duration-300 hover:opacity-75 font-signika text-sm" href="contact.html">CONTACT</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <p class="mt-8 text-xs text-gray-600 dark:text-gray-300 text-center">
+        &copy; <a href="https://www.justleahy.com/about.html">Justin Leahy</a> 2026 | JPL
+      </p>
+    </div>
+  </footer>
+  <script src="fade_in.js"></script>
+  <script src="menu.js"></script>
+</body>
+</html>

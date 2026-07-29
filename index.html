@@ -14,6 +14,7 @@
   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Justin Leahy</title>
+  <meta name="description" content="Justin Leahy — field research, photography, and environmental policy work from Yale, Texas, and Minnesota." />
   <!-- Favicon -->
   <link rel="icon" href="images/cropped.jpg" type="image/x-icon">
   <link rel="stylesheet" href="output.css" />
@@ -23,7 +24,7 @@
   <!-- Start - Fonts -->
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link href="https://fonts.googleapis.com/css2?family=Signika:wght@400;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Signika:wght@400;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
   <!-- End - Fonts -->
   <!-- Start - Fancybox Scripts -->
   <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.umd.js"></script>
@@ -31,14 +32,11 @@
   <script src="https://code.jquery.com/jquery-3.6.3.min.js"
     integrity="sha256-pvPw+upLPUjgMXY0G+8O0xUf+/Im1MZjXxxgOcBQBXU=" crossorigin="anonymous"></script>
   <script async src="https://analytics.umami.is/script.js" data-website-id="d27495e8-9b2c-4e5d-985a-1b7c0adcdc4f"></script>
-
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="icon" href="cropped.jpg" type="image/x-icon">
-  <link rel="stylesheet" href="styles.css"></head>
+</head>
 
 <body
-  class="dark:bg-black bg-white h-screen text-black dark:text-white px-5 md:px-20 opacity-0 animate-fade-in transition duration-500">
+  class="dark:bg-black bg-white min-h-screen text-black dark:text-white px-5 md:px-20 opacity-0 animate-fade-in transition duration-500">
+  <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-50 focus:bg-pine focus:text-white focus:px-4 focus:py-2 focus:rounded">Skip to content</a>
   <!-- Navbar -->
       <header class="flex w-full overflow-hidden pt-10 pb-1 topBar">
     <!-- Navbar -->
@@ -70,11 +68,10 @@
           <ul id="ulMenu"
             class="flex flex-col duration-300 ease-out md:space-x-5 sm:transition-none mt-5 md:flex-row md:items-center md:ml-auto md:mt-0 md:pt-0 md:border-0">
             <li class="group transition duration-300" id="portfolioBox">
-              <a id="portfolioDropView" class="font-signika text-2xl tap-highlight-transparent">PORTFOLIO
+              <a id="portfolioDropView" href="landscape.html" aria-expanded="false" class="font-signika text-2xl tap-highlight-transparent">PORTFOLIO
                 <span class="hidden md:block max-w-0 group-hover:max-w-full transition-all duration-500 h-0.5 bg-black dark:bg-white"></span>
               </a>
               <div id="portfolioDropdown">
-
                 <a href="landscape.html"  class="">LANDSCAPE
                   <span
                     class="hidden md:block max-w-0 group-hover:max-w-full transition-all duration-500 h-0.5 bg-black dark:bg-white"></span>
@@ -83,11 +80,6 @@
                   <span
                     class="hidden md:block max-w-0 group-hover:max-w-full transition-all duration-500 h-0.5 bg-black dark:bg-white"></span>
                 </a>
-                <!-- <a href="portrait.html" class="">PORTRAIT
-                  <span
-                    class="hidden md:block max-w-0 group-hover:max-w-full transition-all duration-500 h-0.5 bg-black dark:bg-white"></span>
-                </a> -->
-
               </div>
             </li>
              <li class="group transition duration-300">
@@ -96,49 +88,80 @@
                   class="hidden md:block max-w-0 group-hover:max-w-full transition-all duration-500 h-0.5 bg-black dark:bg-white"></span>
               </a>
             </li>
-            
-                 <li class="group transition duration-300">
+            <li class="group transition duration-300">
+              <a href="now.html" class="font-signika text-2xl tap-highlight-transparent">NOW
+                <span
+                  class="hidden md:block max-w-0 group-hover:max-w-full transition-all duration-500 h-0.5 bg-black dark:bg-white"></span>
+              </a>
+            </li>
+            <li class="group transition duration-300">
               <a href="about.html" class="font-signika text-2xl tap-highlight-transparent">ABOUT
                 <span
                   class="hidden md:block max-w-0 group-hover:max-w-full transition-all duration-500 h-0.5 bg-black dark:bg-white"></span>
               </a>
+            </li>
+            <li class="group transition duration-300 md:ml-3">
+              <a href="contact.html" class="font-signika text-lg tap-highlight-transparent border border-black dark:border-white rounded-full px-4 py-1.5 inline-block hover:bg-black hover:text-white dark:hover:bg-white dark:hover:text-black transition duration-300">CONTACT</a>
             </li>
           </ul>
         </div>
       </div>
     </nav>
   </header>
+
   <!-- Content -->
+  <main id="main">
   <div class="container mx-auto">
-    <h1 class="text-4xl pt-10 pb-8"><b></b></h1>
-    <div class="grid grid-cols-2 gap-14 md:gap-20">
+    <div class="grid grid-cols-2 gap-14 md:gap-20 pt-6 md:pt-10">
       <div class="col-span-2 md:col-span-1">
         <div
           class="bg-white dark:bg-neutral-900 p-5 pb-28 m-6 md:m-12 shadow-lg border border-gray-100 dark:border-neutral-800 hover:rotate-0 transition duration-500 -rotate-6 relative">
-          <img src="images/justin.jpg" alt=""
+          <img src="images/justin.jpg" alt="Justin Leahy standing outdoors on public lands"
             class="smooth-edges flex flex-col w-full aspect-square object-cover h-auto" />
           <div class="absolute bottom-0 left-0 right-0 text-center">
-            <p class="text-gray-800 dark:text-slate-200 pb-7 h-full text-6xl font-nothingyoucoulddo"></p>
+            <p class="text-gray-800 dark:text-slate-200 pb-7 h-full text-6xl font-nothingyoucoulddo">me</p>
           </div>
         </div>
-
       </div>
       <section class="font-normal text-center text-base md:text-start mx-3 col-span-2 md:col-span-1 my-auto">
-        
-        <p class="hidden md:block text-3xl font-serif font-bold mb-1"> I'm <a href="about.html">Justin Leahy</a>.
-        </p><br>
-        <p class="hidden md:block text-3xl font-serif font-bold mb-1"> I study environments, birds, and public lands. 
-        </p><br>
-        <p class="hidden md:block text-3xl font-serif font-bold mb-1"> I’m currently at Yale.
-        </p><br>
-        <p class="hidden md:block text-3xl font-serif font-bold mb-1">  I work through field research, photography, and independent projects focused on conservation and environmental policy. 
-        </p><br>
+        <p class="text-2xl md:text-3xl font-serif font-medium mb-1">I'm <a href="about.html" class="underline decoration-pine decoration-2 underline-offset-4 hover:text-pine dark:hover:text-pine-light">Justin Leahy</a>.</p>
+        <p class="text-2xl md:text-3xl font-serif font-medium mb-1 mt-3">I study environments, birds, and public lands.</p>
+        <p class="text-2xl md:text-3xl font-serif font-medium mb-1 mt-3">I'm currently at Yale.</p>
+        <p class="text-2xl md:text-3xl font-serif font-medium mb-1 mt-3">I work through field research, photography, and independent projects focused on conservation and environmental policy.</p>
+        <div class="mt-8 flex gap-3 justify-center md:justify-start">
+          <a href="now.html" class="font-signika text-sm tracking-wide border-2 border-pine text-pine dark:text-pine-light dark:border-pine-light rounded-full px-5 py-2.5 inline-block hover:bg-pine hover:text-white dark:hover:bg-pine-light dark:hover:text-black transition duration-300">WHAT I'M WORKING ON</a>
+          <a href="contact.html" class="font-signika text-sm tracking-wide border-2 border-black dark:border-white rounded-full px-5 py-2.5 inline-block hover:bg-black hover:text-white dark:hover:bg-white dark:hover:text-black transition duration-300">GET IN TOUCH</a>
+        </div>
       </section>
     </div>
   </div>
 
+  <!-- Currently -->
+  <div class="container mx-auto mt-20 md:mt-28">
+    <div class="flex items-center gap-4 mb-8 px-3">
+      <h2 class="font-signika text-xl md:text-2xl font-bold whitespace-nowrap">RIGHT NOW</h2>
+      <div class="h-px bg-gray-200 dark:bg-neutral-800 w-full"></div>
+      <a href="now.html" class="font-signika text-xs tracking-wide whitespace-nowrap hover:text-pine dark:hover:text-pine-light transition">FULL LIST &rarr;</a>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-5 px-3 pb-6">
+      <a href="now.html" class="block p-6 border border-gray-200 dark:border-neutral-800 rounded-xl hover:border-pine dark:hover:border-pine-light transition duration-300">
+        <p class="font-signika text-xs tracking-wide text-gray-500 dark:text-gray-400 mb-2">MINNESOTA DNR</p>
+        <p class="font-serif text-lg">Joe Rose '81 Fellowship with the T&amp;E Species/SNAs unit in St. Paul &mdash; marsh, loon, and Blanding's Turtle surveys.</p>
+      </a>
+      <a href="now.html" class="block p-6 border border-gray-200 dark:border-neutral-800 rounded-xl hover:border-pine dark:hover:border-pine-light transition duration-300">
+        <p class="font-signika text-xs tracking-wide text-gray-500 dark:text-gray-400 mb-2">NFC MONITORING NETWORK</p>
+        <p class="font-serif text-lg">Co-launching a nocturnal flight call monitoring network with Julien Amsellem and Owen Robertson this fall, funded by a LEAP grant.</p>
+      </a>
+      <a href="now.html" class="block p-6 border border-gray-200 dark:border-neutral-800 rounded-xl hover:border-pine dark:hover:border-pine-light transition duration-300">
+        <p class="font-signika text-xs tracking-wide text-gray-500 dark:text-gray-400 mb-2">YCC SUSTAINABILITY POLICY</p>
+        <p class="font-serif text-lg">Incoming Policy Director for Yale College Council's sustainability team.</p>
+      </a>
+    </div>
+  </div>
+  </main>
+
   <!-- Footer -->
- <footer>
+ <footer class="mt-20">
     <div class="max-w-screen-xl py-16 mx-auto">
       <div class="grid grid-cols-1 gap-8 text-center mx-auto">
         <div>
@@ -147,7 +170,7 @@
             Houston Heights, Texas
           </p>
           <div class="flex mx-auto">
-            <div class="mx-auto space-x-6 flex mt-8 text-gray-600 dark:text-gray-300">
+            <div class="mx-auto space-x-6 flex mt-8 text-gray-600 dark:text-gray-300 items-center">
               <a class="transition duration-300 hover:opacity-75" href="https://github.com/justinleahy07"
                 target="_blank" rel="noreferrer">
                 <span class="sr-only">Github</span>
@@ -163,12 +186,13 @@
                   <image xlink:href="unnamed.png" width="16" height="16" />
                 </svg>
               </a>
+              <a class="transition duration-300 hover:opacity-75 font-signika text-sm" href="contact.html">CONTACT</a>
             </div>
           </div>
         </div>
       </div>
       <p class="mt-8 text-xs text-gray-600 dark:text-gray-300 text-center">
-        © <a href="https://www.justleahy.com/about.html">Justin Leahy</a> 2026 | JPL
+        &copy; <a href="https://www.justleahy.com/about.html">Justin Leahy</a> 2026 | JPL
       </p>
     </div>
   </footer>

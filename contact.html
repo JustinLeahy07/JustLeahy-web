@@ -1,8 +1,7 @@
 <!DOCTYPE html>
 <html lang="en" class="scroll-smooth">
-
 <head>
-  <!-- Google tag (gtag.js) -->
+<!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id= G-MSFNWWEZBY"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -15,6 +14,7 @@
   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Justin Leahy - Contact</title>
+  <meta name="description" content="Get in touch with Justin Leahy." />
   <!-- Favicon -->
   <link rel="icon" href="images/cropped.jpg" type="image/x-icon">
   <link rel="stylesheet" href="output.css" />
@@ -24,25 +24,20 @@
   <!-- Start - Fonts -->
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link href="https://fonts.googleapis.com/css2?family=Signika:wght@400;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Signika:wght@400;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
   <!-- End - Fonts -->
   <!-- Start - Fancybox Scripts -->
   <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.umd.js"></script>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.css" />
   <script src="https://code.jquery.com/jquery-3.6.3.min.js"
     integrity="sha256-pvPw+upLPUjgMXY0G+8O0xUf+/Im1MZjXxxgOcBQBXU=" crossorigin="anonymous"></script>
-  <script async src="https://analytics.umami.is/script.js"
-    data-website-id="d27495e8-9b2c-4e5d-985a-1b7c0adcdc4f"></script>
-
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="icon" href="cropped.jpg" type="image/x-icon">
-  <link rel="stylesheet" href="styles.css">
+  <script async src="https://analytics.umami.is/script.js" data-website-id="d27495e8-9b2c-4e5d-985a-1b7c0adcdc4f"></script>
 </head>
 
-<body class="dark:bg-black bg-white h-screen text-black dark:text-white px-5 md:px-20 opacity-0 animate-fade-in transition duration-500">
+<body
+  class="dark:bg-black bg-white min-h-screen text-black dark:text-white px-5 md:px-20 opacity-0 animate-fade-in transition duration-500">
+  <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-50 focus:bg-pine focus:text-white focus:px-4 focus:py-2 focus:rounded">Skip to content</a>
   <header class="flex w-full overflow-hidden pt-10 pb-1 topBar">
-    <!-- Navbar -->
     <nav id="nav" x-data="{ open: false }" role="navigation" class="w-full">
       <div class="container mx-auto flex flex-wrap items-center md:flex-no-wrap">
         <div class="mr-4 md:mr-8">
@@ -70,53 +65,36 @@
           class="w-full h-0 transition-all ease-out duration-500 md:transition-none md:w-auto md:flex-grow md:flex md:items-center ">
           <ul id="ulMenu"
             class="flex flex-col duration-300 ease-out md:space-x-5 sm:transition-none mt-5 md:flex-row md:items-center md:ml-auto md:mt-0 md:pt-0 md:border-0">
-           <li class="group transition duration-300">
-              <a href="map.html" class="font-signika text-2xl tap-highlight-transparent">MAP
-                <span
-                  class="hidden md:block max-w-0 group-hover:max-w-full transition-all duration-500 h-0.5 bg-black dark:bg-white"></span>
-              </a>
-            </li>
             <li class="group transition duration-300" id="portfolioBox">
-              <a id="portfolioDropView" class="font-signika text-2xl tap-highlight-transparent">PORTFOLIO
+              <a id="portfolioDropView" href="landscape.html" aria-expanded="false" class="font-signika text-2xl tap-highlight-transparent">PORTFOLIO
                 <span class="hidden md:block max-w-0 group-hover:max-w-full transition-all duration-500 h-0.5 bg-black dark:bg-white"></span>
               </a>
               <div id="portfolioDropdown">
-
                 <a href="landscape.html"  class="">LANDSCAPE
-                  <span
-                    class="hidden md:block max-w-0 group-hover:max-w-full transition-all duration-500 h-0.5 bg-black dark:bg-white"></span>
+                  <span class="hidden md:block max-w-0 group-hover:max-w-full transition-all duration-500 h-0.5 bg-black dark:bg-white"></span>
                 </a>
                 <a href="wildlife.html" class="">WILDLIFE
-                  <span
-                    class="hidden md:block max-w-0 group-hover:max-w-full transition-all duration-500 h-0.5 bg-black dark:bg-white"></span>
+                  <span class="hidden md:block max-w-0 group-hover:max-w-full transition-all duration-500 h-0.5 bg-black dark:bg-white"></span>
                 </a>
-                <!-- <a href="portrait.html" class="">PORTRAIT
-                  <span
-                    class="hidden md:block max-w-0 group-hover:max-w-full transition-all duration-500 h-0.5 bg-black dark:bg-white"></span>
-                </a> -->
-
               </div>
             </li>
-            <li class="group transition duration-300" id="portfolioBox">
-              <a id="portfolioDropView" class="font-signika text-2xl tap-highlight-transparent">WRITING
+            <li class="group transition duration-300">
+              <a href="ornithology.html" class="font-signika text-2xl tap-highlight-transparent">RESEARCH
                 <span class="hidden md:block max-w-0 group-hover:max-w-full transition-all duration-500 h-0.5 bg-black dark:bg-white"></span>
               </a>
-             <div id="portfolioDropdown">
-                <a href="ornithology.html" class="">RESEARCH
-                  <span
-                    class="hidden md:block max-w-0 group-hover:max-w-full transition-all duration-500 h-0.5 bg-black dark:bg-white"></span>
-                </a>
-                <a href="government.html" class="">POLITICS
-                  <span
-                    class="hidden md:block max-w-0 group-hover:max-w-full transition-all duration-500 h-0.5 bg-black dark:bg-white"></span>
-                </a>
-              </div>
             </li>
-                 <li class="group transition duration-300">
-              <a href="about.html" class="font-signika text-2xl tap-highlight-transparent">ABOUT
-                <span
-                  class="hidden md:block max-w-0 group-hover:max-w-full transition-all duration-500 h-0.5 bg-black dark:bg-white"></span>
+            <li class="group transition duration-300">
+              <a href="now.html" class="font-signika text-2xl tap-highlight-transparent">NOW
+                <span class="hidden md:block max-w-0 group-hover:max-w-full transition-all duration-500 h-0.5 bg-black dark:bg-white"></span>
               </a>
+            </li>
+            <li class="group transition duration-300">
+              <a href="about.html" class="font-signika text-2xl tap-highlight-transparent">ABOUT
+                <span class="hidden md:block max-w-0 group-hover:max-w-full transition-all duration-500 h-0.5 bg-black dark:bg-white"></span>
+              </a>
+            </li>
+            <li class="group transition duration-300 md:ml-3">
+              <a href="contact.html" class="font-signika text-lg tap-highlight-transparent border border-black dark:border-white rounded-full px-4 py-1.5 inline-block bg-black text-white dark:bg-white dark:text-black">CONTACT</a>
             </li>
           </ul>
         </div>
@@ -124,27 +102,36 @@
     </nav>
   </header>
 
-  <!-- Content -->
+  <main id="main">
   <div class="container mx-auto">
     <div class="grid grid-cols-2 gap-16">
       <section class="col-span-2 md:col-span-1">
         <div class="max-w-screen-md">
-          <h1 class="text-4xl pt-10 pb-8"><b>CONTACT</b></h1>
+          <h1 class="text-4xl font-signika font-bold pt-10 pb-3">Contact</h1>
+          <p class="text-gray-500 dark:text-gray-400 pb-8 font-serif text-lg">Questions about the research, the photography, or anything else — this goes straight to my inbox.</p>
 
-          <form class="space-y-8" id="contact-form" method="post" action="contact.php" onsubmit="return validateForm()">
+          <form class="space-y-6" id="contact-form" method="POST" action="https://formspree.io/f/xdaqjgrr">
+            <div style="position:absolute; left:-9999px;" aria-hidden="true">
+              <label for="_gotcha">Leave this field empty</label>
+              <input type="text" name="_gotcha" id="_gotcha" tabindex="-1" autocomplete="off">
+            </div>
             <div>
               <label for="email" class="block mb-2 text-sm font-medium text-gray-900 dark:text-gray-300">Your email</label>
-              <input type="email" id="email" name="email" class="shadow-sm bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-primary-500 focus:border-primary-500 block w-full p-2.5 dark:bg-neutral-900 dark:border-neutral-800 dark:placeholder-gray-400 dark:text-white dark:focus:ring-primary-500 dark:focus:border-primary-500 dark:shadow-sm-light" placeholder="example@gmail.com" required />
+              <input type="email" id="email" name="email" class="shadow-sm bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-pine focus:border-pine block w-full p-2.5 dark:bg-neutral-900 dark:border-neutral-800 dark:placeholder-gray-400 dark:text-white" placeholder="you@example.com" required />
+            </div>
+            <div>
+              <label for="name" class="block mb-2 text-sm font-medium text-gray-900 dark:text-gray-300">Your name</label>
+              <input type="text" id="name" name="name" class="shadow-sm bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-pine focus:border-pine block w-full p-2.5 dark:bg-neutral-900 dark:border-neutral-800 dark:placeholder-gray-400 dark:text-white" placeholder="Jane Doe" required />
             </div>
             <div>
               <label for="subject" class="block mb-2 text-sm font-medium text-gray-900 dark:text-gray-300">Subject</label>
-              <input type="text" id="subject" name="subject" class="block p-3 w-full text-sm text-gray-900 bg-gray-50 rounded-lg border border-gray-300 shadow-sm focus:ring-primary-500 focus:border-primary-500 dark:bg-neutral-900 dark:border-neutral-800 dark:placeholder-gray-400 dark:text-white dark:focus:ring-primary-500 dark:focus:border-primary-500 dark:shadow-sm-light" placeholder="Let me know how I can help you" required />
+              <input type="text" id="subject" name="subject" class="block p-3 w-full text-sm text-gray-900 bg-gray-50 rounded-lg border border-gray-300 shadow-sm focus:ring-pine focus:border-pine dark:bg-neutral-900 dark:border-neutral-800 dark:placeholder-gray-400 dark:text-white" placeholder="Let me know how I can help" required />
             </div>
-            <div class="sm:col-span-2">
+            <div>
               <label for="message" class="block mb-2 text-sm font-medium text-gray-900 dark:text-gray-400">Your message</label>
-              <textarea id="message" name="message" rows="6" class="block p-2.5 w-full text-sm text-gray-900 bg-gray-50 rounded-lg shadow-sm border border-gray-300 focus:ring-primary-500 focus:border-primary-500 dark:bg-neutral-900 dark:border-neutral-800 dark:placeholder-gray-400 dark:text-white dark:focus:ring-primary-500 dark:focus:border-primary-500" placeholder="Leave a comment..." required></textarea>
+              <textarea id="message" name="message" rows="6" class="block p-2.5 w-full text-sm text-gray-900 bg-gray-50 rounded-lg shadow-sm border border-gray-300 focus:ring-pine focus:border-pine dark:bg-neutral-900 dark:border-neutral-800 dark:placeholder-gray-400 dark:text-white" placeholder="Leave a message..." required></textarea>
             </div>
-            <button type="submit" class="py-3 px-5 text-sm font-medium text-center bg-black dark:bg-white text-white dark:text-black rounded-lg bg-primary-700 sm:w-fit hover:bg-primary-800 focus:ring-4 focus:outline-none focus:ring-primary-300 dark:bg-primary-600 dark:hover:bg-primary-700 dark:focus:ring-primary-800">
+            <button type="submit" class="py-3 px-6 text-sm font-medium text-center bg-black dark:bg-white text-white dark:text-black rounded-lg sm:w-fit hover:bg-pine dark:hover:bg-pine-light dark:hover:text-white transition duration-300">
               Send message
             </button>
           </form>
@@ -152,13 +139,14 @@
       </section>
       <div class="col-span-2 md:col-span-1 flex relative">
         <div class="bg-black dark:bg-neutral-900 p-5 pb-28 m-6 md:m-12 shadow-lg border border-gray-100 dark:border-neutral-800 hover:rotate-0 transition duration-500 -rotate-6 relative">
-          <img src="images/image.jpg" alt="" class="smooth-edges flex flex-col w-full aspect-square object-cover h-auto" />
+          <img src="images/image.jpg" alt="Justin Leahy in the field" class="smooth-edges flex flex-col w-full aspect-square object-cover h-auto" />
         </div>
       </div>
     </div>
   </div>
-  
-<footer>
+  </main>
+
+  <footer class="mt-10">
     <div class="max-w-screen-xl py-16 mx-auto">
       <div class="grid grid-cols-1 gap-8 text-center mx-auto">
         <div>
@@ -167,7 +155,7 @@
             Houston Heights, Texas
           </p>
           <div class="flex mx-auto">
-            <div class="mx-auto space-x-6 flex mt-8 text-gray-600 dark:text-gray-300">
+            <div class="mx-auto space-x-6 flex mt-8 text-gray-600 dark:text-gray-300 items-center">
               <a class="transition duration-300 hover:opacity-75" href="https://github.com/justinleahy07"
                 target="_blank" rel="noreferrer">
                 <span class="sr-only">Github</span>
@@ -188,37 +176,11 @@
         </div>
       </div>
       <p class="mt-8 text-xs text-gray-600 dark:text-gray-300 text-center">
-        © <a href="https://www.justleahy.com/about.html">Justin Leahy</a> 2024 | JPL
+        &copy; <a href="https://www.justleahy.com/about.html">Justin Leahy</a> 2026 | JPL
       </p>
     </div>
   </footer>
-  <script>
-    function validateForm() {
-      var email = document.getElementById("email").value;
-      var subject = document.getElementById("subject").value;
-      var message = document.getElementById("message").value;
-
-      if (email === "") {
-        alert("Please enter your email.");
-        return false;
-      }
-
-      if (subject === "") {
-        alert("Please enter a subject.");
-        return false;
-      }
-
-      if (message === "") {
-        alert("Please enter a message.");
-        return false;
-      }
-
-      return true; // Return true to allow form submission
-    }
-  </script>
   <script src="fade_in.js"></script>
   <script src="menu.js"></script>
 </body>
-
 </html>
-
