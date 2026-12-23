@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Justin Leahy - Page not found</title>
+  <meta name="robots" content="noindex" />
+  <script>
+    // Pages that used to live at the top level (justleahy.com/acadia.html) were moved into folders.
+    // Send anyone using an old link to the new address.
+    // Paths on this page start with "/" because it can be shown for any address on the site.
+    (function () {
+      var moved = {
+        trips: ["acadia", "arches", "blackcanyon", "blueridge", "canadianrockies", "canyonlands", "chiricahua",
+          "colorado", "craterlake", "evans", "gilacliffs", "glacier", "grosmorne", "highway1", "joshuatree",
+          "lemmon", "mesaverde", "mnnorthwoods", "organpipe", "redrock", "rockymountain", "saguaro", "sandiego",
+          "whitesands"],
+        archive: ["banff", "gallery", "government", "humphrey", "journalism", "landscapes", "mytrips", "portfolio",
+          "portrait", "theplug", "trips"]
+      };
+      var match = location.pathname.match(/^\/([a-z0-9]+)(?:\.html)?$/i);
+      if (!match) return;
+      var page = match[1].toLowerCase();
+      for (var folder in moved) {
+        if (moved[folder].indexOf(page) !== -1) {
+          location.replace("/" + folder + "/" + page + ".html" + location.search + location.hash);
+          return;
+        }
+      }
+    })();
+  </script>
+  <link rel="icon" href="/images/cropped.jpg" type="image/x-icon">
+  <link rel="stylesheet" href="/assets/css/output.css" />
+  <link rel="stylesheet" href="/assets/css/styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Signika:wght@400;700&family=Newsreader:wght@400;500&display=swap" rel="stylesheet">
+</head>
+
+<body class="dark:bg-black bg-white min-h-screen text-black dark:text-white px-5 md:px-20">
+  <main class="py-16 text-center">
+    <a href="/index.html" class="text-2xl font-signika font-bold">JUSTIN LEAHY</a>
+    <h1 class="text-4xl font-serif font-medium mt-16 mb-8">This page isn't here.</h1>
+    <p class="text-lg font-serif mb-8">It may have moved. Try the <a class="underline" href="/index.html">homepage</a>
+      or the <a class="underline" href="/map.html">trip map</a>.</p>
+  </main>
+</body>
+
+</html>
