@@ -1,95 +1,83 @@
 # justleahy.com
 
-The personal website of Justin Leahy: field research, photography, and environmental policy work.
+My website: photos, research, and writing.
 
-**Live site: [justleahy.com](https://justleahy.com)**
+**[justleahy.com](https://justleahy.com)**
 
 <p>
-  <img src="images/cathedral.jpg" width="32%" alt="Red rock formations above green scrub, with a no-parking sign in the foreground" />
-  <img src="images/spoon.jpg" width="32%" alt="Roseate Spoonbill perched on a stump in tall grass" />
-  <img src="images/ropi.jpg" width="32%" alt="Close-up of a Rock Pigeon with an iridescent green and purple neck" />
+  <img src="images/photos/small/landscape/moraine-lake-2.jpg" width="32%" alt="Moraine Lake in Banff National Park" />
+  <img src="images/photos/small/wildlife/northern-cardinal-2.jpg" width="32%" alt="Northern Cardinal" />
+  <img src="images/photos/small/landscape/horseshoe-bend.jpg" width="32%" alt="Horseshoe Bend, Arizona" />
 </p>
 
 ## What's on the site
 
-| Page | What it is |
+| Page | What's there |
 | --- | --- |
-| [Home](https://justleahy.com) | Introduction and current highlights |
-| [Landscape](https://justleahy.com/landscape.html) and [Wildlife](https://justleahy.com/wildlife.html) | Photography portfolio |
-| [Research](https://justleahy.com/ornithology.html) | Ornithology papers and policy research |
-| [Now](https://justleahy.com/now.html) | Current projects and jobs |
-| [About](https://justleahy.com/about.html) and [Contact](https://justleahy.com/contact.html) | Background and how to get in touch |
-| [Map](https://justleahy.com/map.html) | Map of trips, linking to a photo gallery for each place |
+| Home | `index.html` |
+| Photos | `photos.html`: the map and every place, plus `landscape.html` and `wildlife.html` (the life list is at the bottom of that one) |
+| Work | `work.html`: research and writing |
+| About | `about.html` |
+| Contact | `contact.html` |
 
-## How the files are organized
+## Where the files are
 
 ```text
-├── index.html, about.html, …   Main pages
-├── 404.html                    "Not found" page; also forwards old page addresses
-├── trips/                      One photo gallery per place (acadia.html, saguaro.html, …)
-├── images/                     Every photo used on the site
+├── index.html, photos.html, …  Main pages
+├── trips/                      One page for each park or place (acadia.html, zion.html, …)
+├── images/
+│   ├── photos/small/           What the galleries show, in one folder per page
+│   ├── photos/large/           What opens when you click a photo
+│   ├── work/                   Pictures on the Work page
+│   └── about.jpg, justin.jpg   Pictures of me (cropped.jpg is the tab icon)
 ├── assets/
-│   ├── css/                    output.css (Tailwind) and styles.css (custom styles)
-│   ├── js/                     Menu, photo fade-in, and visitor count scripts
-│   ├── icons/                  Small icons, such as the eBird logo
-│   └── fonts/                  Font files (not currently used by any page)
-├── archive/                    Older pages that the main menu no longer links to
-├── docs/                       Notes about the site
-├── CNAME                       Connects the site to justleahy.com; don't move or rename
-└── .github/workflows/          Publishes the site automatically
+│   ├── css/site.css            All the styles
+│   ├── js/places.js            Every pin on the map
+│   ├── js/lifers.js            Life list map and search
+│   ├── js/photos.js            The photo pop-up with the world map
+│   └── fonts/                  Gotham
+├── archive/                    Old pages the menu no longer links to, with their own pictures and styles
+│   └── old-setup/              Leftover setup files from Replit and Tailwind; the site doesn't use them
+├── 404.html                    "Not found" page; also sends old addresses to the right place
+├── CNAME                       Connects the site to justleahy.com; don't move it
+└── .github/workflows/          Publishes the site
 ```
 
-`package.json` and `tailwind.config.js` belong to Tailwind; `.replit` and `replit.nix` belong to Replit.
-They need to stay at the top level.
+A few short pages (`map.html`, `now.html`, `ornithology.html`) only send old links to the new ones.
 
 ## Making changes
 
-The site is plain HTML, CSS, and JavaScript, so there is nothing to install or build.
-
-**Preview it on your computer.** From this folder, run the command below, then open <http://localhost:8000>.
+It's plain HTML, CSS, and JavaScript, so there's nothing to install. To see it on your computer, run this in the folder and open <http://localhost:8000>:
 
 ```bash
 python3 -m http.server 8000
 ```
 
-**Publish it.** Every change to the `main` branch goes live through GitHub Actions. Progress shows in the repository's **Actions** tab.
+Anything that lands on the `main` branch goes live. The **Actions** tab shows progress.
 
-### File paths
+### Adding a photo
 
-Paths depend on where the page is:
+1. Save a copy about 1900 pixels wide in `images/photos/large/<page>/` and one about 800 pixels wide in `images/photos/small/<page>/`, with the same name.
+2. On the page, copy an existing photo's `<a>…</a>` block and change the file names, `width` and `height`, and what the pop-up says:
+   - `data-what`: the species, or leave it empty
+   - `data-where`: the place
+   - `data-when`: the date
+   - `data-pin`: latitude,longitude for the world map
 
-| To link to… | From a main page | From a page in `trips/` or `archive/` |
-| --- | --- | --- |
-| A photo | `images/1aca.jpg` | `../images/1aca.jpg` |
-| A stylesheet | `assets/css/styles.css` | `../assets/css/styles.css` |
-| The homepage | `index.html` | `../index.html` |
+Phone photos carry the exact spot they were taken. Export without location for anything near home.
 
-Capitalization counts: `22a.jpg` and `22a.JPG` are different files once the site is live, even if both work on a Mac.
+### Adding a place
 
-### Adding a trip
-
-1. Add the photos to `images/`, numbered with a short name for the place, like `1aca.jpg`, `2aca.jpg`.
-2. Copy an existing page in `trips/`, rename it, and change the title, heading, and photos.
-3. In `map.html`, add the place to the `pinpoints` list with its coordinates, name, and link, such as `trips/acadia.html`.
-
-### Changing styles
-
-Put custom styles in `assets/css/styles.css`. `output.css` was generated by [Tailwind CSS](https://tailwindcss.com) and holds only the classes in use when it was last built, so a Tailwind class that is new to the site may have no effect until that file is rebuilt.
+1. Copy a page in `trips/`, rename it, and change the title, heading, and photos.
+2. Add the place to `assets/js/places.js`.
+3. Add a tile to `photos.html`.
 
 ## Visitor counts
 
-[GoatCounter](https://www.goatcounter.com) counts visits and shows the top pages and which sites people come from. Every page loads `assets/js/goatcounter.js`, which holds the account name (`SITE_CODE`). The numbers are at `https://SITE_CODE.goatcounter.com`.
+[GoatCounter](https://www.goatcounter.com) shows visits, top pages, and which sites people come from. The account name is set once, in `assets/js/goatcounter.js`.
 
-New pages need this line just before `</head>`, with `../` in front of `assets` for pages in `trips/` or `archive/`:
+## Older versions
 
-```html
-<script async src="assets/js/goatcounter.js"></script>
-```
-
-## Built with
-
-[Tailwind CSS](https://tailwindcss.com), [Alpine.js](https://alpinejs.dev) (mobile menu), [Fancybox](https://fancyapps.com/fancybox/) (photo viewer), the Google Maps JavaScript API, and [GitHub Pages](https://pages.github.com).
-
-## Copyright
+Every earlier version is in this repository's history.
 
 Photos and writing © Justin Leahy.

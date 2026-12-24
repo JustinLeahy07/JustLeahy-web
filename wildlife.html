@@ -1,452 +1,895 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="en">
 
 <head>
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id= G-MSFNWWEZBY"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-MSFNWWEZBY');
-</script>
-  <meta charset="UTF-8" />
-  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Justin Leahy - Wildlife</title>
-  <meta name="description" content="Wildlife photography by Justin Leahy, focused on birds and public lands." />
-  <!-- Favicon -->
-  <link rel="icon" href="images/cropped.jpg" type="image/x-icon">
-  <link rel="stylesheet" href="assets/css/output.css" />
-  <link rel="stylesheet" href="assets/css/styles.css" />
-  <!-- Alpine.js -->
-  <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
-  <!-- Start - Fonts -->
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link href="https://fonts.googleapis.com/css2?family=Signika:wght@400;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
-  <!-- End - Fonts -->
-  <!-- Start - Fancybox Scripts -->
-  <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.umd.js"></script>
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.css" />
-  <script src="https://code.jquery.com/jquery-3.6.3.min.js"
-    integrity="sha256-pvPw+upLPUjgMXY0G+8O0xUf+/Im1MZjXxxgOcBQBXU=" crossorigin="anonymous"></script>
-
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="icon" href="images/cropped.jpg" type="image/x-icon">
-  <link rel="stylesheet" href="assets/css/styles.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Justin Leahy - Birds and Wildlife</title>
+  <meta name="description" content="Bird and wildlife photos by Justin Leahy.">
+  <link rel="icon" href="images/cropped.jpg">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Signika:wght@400;700&amp;display=swap">
+  <link rel="stylesheet" href="assets/css/site.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.css">
   <script async src="assets/js/goatcounter.js"></script>
 </head>
 
-<body
-  class="dark:bg-black bg-white min-h-screen text-black dark:text-white px-5 md:px-20 opacity-0 animate-fade-in transition duration-500">
-  <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-50 focus:bg-pine focus:text-white focus:px-4 focus:py-2 focus:rounded">Skip to content</a>
-  <!-- Navbar -->
-    <header class="flex w-full pt-10 pb-1 topBar">
-    <!-- Navbar -->
-    <nav id="nav" x-data="{ open: false }" role="navigation" class="w-full">
-      <div class="container mx-auto flex flex-wrap items-center md:flex-no-wrap">
-        <div class="mr-4 md:mr-8">
-          <a href="index.html" class="text-2xl font-signika font-bold">JUSTIN LEAHY</a>
-        </div>
-        <div class="ml-auto md:hidden flex items-center justify-start">
-          <button onclick="menuToggle()" @click="open = !open"
-            class="tap-highlight-transparent text-black dark:text-white w-5 h-5 relative focus:outline-none"
-            @click="open = !open">
-            <span class="sr-only">Open main menu</span>
-            <div class="block w-5 absolute left-1/2 top-1/2 transform -translate-x-1/2 -translate-y-1/2">
-              <span aria-hidden="true"
-                class="block absolute h-0.5 w-5 bg-current transform transition duration-500 ease-in-out"
-                :class="{'rotate-45': open,' -translate-y-1.5': !open }"></span>
-              <span aria-hidden="true"
-                class="block absolute  h-0.5 w-5 bg-current   transform transition duration-500 ease-in-out"
-                :class="{'opacity-0': open } "></span>
-              <span aria-hidden="true"
-                class="block absolute h-0.5 w-5 bg-current transform  transition duration-500 ease-in-out"
-                :class="{'-rotate-45': open, ' translate-y-1.5': !open}"></span>
-            </div>
-          </button>
-        </div>
-        <div id="menu"
-          class="w-full max-h-0 overflow-y-auto transition-all ease-out duration-500 md:transition-none md:w-auto md:max-h-none md:overflow-visible md:flex-grow md:flex md:items-center ">
-          <ul id="ulMenu"
-            class="flex flex-col gap-3 md:gap-0 duration-300 ease-out md:space-x-5 sm:transition-none mt-5 md:flex-row md:items-center md:ml-auto md:mt-0 md:pt-0 md:border-0">
-                        <li class="transition duration-300" id="portfolioBox">
-              <a id="portfolioDropView" href="landscape.html" aria-expanded="false" class="font-signika text-2xl tap-highlight-transparent hover:underline underline-offset-4 decoration-2">PORTFOLIO</a>
-              <div id="portfolioDropdown">
-                <a href="landscape.html" class="inline-block hover:underline underline-offset-4 decoration-2">LANDSCAPE</a>
-                <a href="wildlife.html" class="inline-block hover:underline underline-offset-4 decoration-2">WILDLIFE</a>
-              </div>
-            </li>
-             <li class="group transition duration-300">
-              <a href="ornithology.html" class="relative after:content-[''] after:absolute after:left-0 after:-bottom-0.5 after:h-0.5 after:w-0 after:bg-black dark:after:bg-white hover:after:w-full after:transition-all after:duration-500 font-signika text-2xl tap-highlight-transparent">RESEARCH</a>
-            </li>
-            <li class="group transition duration-300">
-              <a href="now.html" class="relative after:content-[''] after:absolute after:left-0 after:-bottom-0.5 after:h-0.5 after:w-0 after:bg-black dark:after:bg-white hover:after:w-full after:transition-all after:duration-500 font-signika text-2xl tap-highlight-transparent">NOW</a>
-            </li>
-                 <li class="group transition duration-300">
-              <a href="about.html" class="relative after:content-[''] after:absolute after:left-0 after:-bottom-0.5 after:h-0.5 after:w-0 after:bg-black dark:after:bg-white hover:after:w-full after:transition-all after:duration-500 font-signika text-2xl tap-highlight-transparent">ABOUT</a>
-            </li>
-            <li class="group transition duration-300">
-              <a href="contact.html" class="relative after:content-[''] after:absolute after:left-0 after:-bottom-0.5 after:h-0.5 after:w-0 after:bg-black dark:after:bg-white hover:after:w-full after:transition-all after:duration-500 font-signika text-2xl tap-highlight-transparent">CONTACT</a>
-            </li>
-          </ul>
-        </div>
-      </div>
-    </nav>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top">
+    <a class="name" href="index.html">JUSTIN LEAHY</a>
+    <button class="burger" aria-expanded="false" aria-label="Menu"><span></span><span></span><span></span></button>
+    <ul class="menu">
+      <li><a href="photos.html" aria-current="page">PHOTOS</a>
+        <ul class="sub">
+          <li><a href="landscape.html">LANDSCAPES</a></li>
+          <li><a href="wildlife.html">BIRDS &amp; WILDLIFE</a></li>
+          <li><a href="photos.html#parks">NATIONAL PARKS</a></li>
+        </ul>
+      </li>
+      <li><a href="work.html">WORK</a></li>
+      <li><a href="about.html">ABOUT</a></li>
+      <li><a href="contact.html">CONTACT</a></li>
+    </ul>
   </header>
 
   <main id="main">
-  </head>
-
-  <body>
-
-    <div class="container mx-auto">
-              <h1 class="text-4xl md:text-5xl font-signika font-bold pt-10 pb-3">Wildlife</h1>
-      <section class="text-neutral-700">
-        <div class="container w-full">
-          <div class="flex flex-wrap w-full">
-            <div class="flex w-full md:w-1/2 flex-wrap">
-              <div class="w-full md:w-1/2 p-1">
-                <div class="overflow-hidden h-full w-full">
-                  <a href="images/spoon.jpg" data-fancybox="gallery">
-                    <img src="images/spoon.jpg" alt="a person standing in front of a rock formation"
-                      class="block h-full w-full object-cover object-center opacity-0 animate-fade-in transition duration-500 transform scale-100 hover:scale-110" />
-                  </a>
-                </div>
-              </div>
-              <div class="w-full md:w-1/2 p-1">
-                <div class="overflow-hidden h-full w-full">
-                  <a href="images/crest.jpg" data-fancybox="gallery">
-                    <img src="images/crest.jpg" alt="a cat laying on top of a sidewalk next to the ocean"
-                      class="block h-full w-full object-cover object-center opacity-0 animate-fade-in transition duration-500 transform scale-100 hover:scale-110" />
-                  </a>
-                </div>
-              </div>
-              <div class="w-full p-1">
-                <div class="overflow-hidden h-full w-full">
-                  <a href="images/cardinal.jpg" data-fancybox="gallery">
-                    <img src="images/cardinal.jpg" alt="a man standing on a beach next to the ocean"
-                      class="block h-full w-full object-cover object-center opacity-0 animate-fade-in transition duration-500 transform scale-100 hover:scale-110" />
-                  </a>
-                </div>
-              </div>
-            </div>
-            <div class="flex w-full md:w-1/2 flex-wrap">
-              <div class="w-full p-1">
-                <div class="overflow-hidden h-full w-full">
-                  <a href="images/goat.jpg" data-fancybox="gallery">
-                    <img src="images/goat.jpg" alt="a snow covered mountain with trees on the side"
-                      class="block h-full w-full object-cover object-center opacity-0 animate-fade-in transition duration-500 transform scale-100 hover:scale-110" />
-                  </a>
-                </div>
-              </div>
-              <div class="w-full md:w-1/2 p-1">
-                <div class="overflow-hidden h-full w-full">
-                  <a href="images/wren.jpg" data-fancybox="gallery">
-                    <img src="images/wren.jpg" alt="a branch of a plant floating in a body of water"
-                      class="block h-full w-full object-cover object-center opacity-0 animate-fade-in transition duration-500 transform scale-100 hover:scale-110" />
-                  </a>
-                </div>
-              </div>
-              <div class="w-full md:w-1/2 p-1">
-                <div class="overflow-hidden h-full w-full">
-                  <a href="images/hum.jpg" data-fancybox="gallery">
-                    <img src="images/hum.jpg" alt="a blue sky with a lot of red and orange clouds"
-                      class="block h-full w-full object-cover object-center opacity-0 animate-fade-in transition duration-500 transform scale-100 hover:scale-110" />
-                  </a>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="flex flex-wrap w-full">
-            <div class="flex w-full md:w-1/2 flex-wrap">
-              <div class="w-full md:w-1/2 p-1">
-                <div class="overflow-hidden h-full w-full">
-                  <a href="images/new.png" data-fancybox="gallery">
-                    <img src="images/new.png" alt="a person standing in front of a rock formation"
-                      class="block h-full w-full object-cover object-center opacity-0 animate-fade-in transition duration-500 transform scale-100 hover:scale-110" />
-                  </a>
-                </div>
-              </div>
-              <div class="w-full md:w-1/2 p-1">
-                <div class="overflow-hidden h-full w-full">
-                  <a href="images/neww.png" data-fancybox="gallery">
-                    <img src="images/neww.png" alt="a cat laying on top of a sidewalk next to the ocean"
-                      class="block h-full w-full object-cover object-center opacity-0 animate-fade-in transition duration-500 transform scale-100 hover:scale-110" />
-                  </a>
-                </div>
-              </div>
-              <div class="w-full p-1">
-                <div class="overflow-hidden h-full w-full">
-                  <a href="images/newww.jpg" data-fancybox="gallery">
-                    <img src="images/newww.jpg" alt="a man standing on a beach next to the ocean"
-                      class="block h-full w-full object-cover object-center opacity-0 animate-fade-in transition duration-500 transform scale-100 hover:scale-110" />
-                  </a>
-                </div>
-              </div>
-            </div>
-            <div class="flex w-full md:w-1/2 flex-wrap">
-              <div class="w-full p-1">
-                <div class="overflow-hidden h-full w-full">
-                  <a href="images/newwww.png" data-fancybox="gallery">
-                    <img src="images/newwww.png" alt="a snow covered mountain with trees on the side"
-                      class="block h-full w-full object-cover object-center opacity-0 animate-fade-in transition duration-500 transform scale-100 hover:scale-110" />
-                  </a>
-                </div>
-              </div>
-              <div class="w-full md:w-1/2 p-1">
-                <div class="overflow-hidden h-full w-full">
-                  <a href="images/newwwww.jpg" data-fancybox="gallery">
-                    <img src="images/newwwww.jpg" alt="a branch of a plant floating in a body of water"
-                      class="block h-full w-full object-cover object-center opacity-0 animate-fade-in transition duration-500 transform scale-100 hover:scale-110" />
-                  </a>
-                </div>
-              </div>
-              <div class="w-full md:w-1/2 p-1">
-                <div class="overflow-hidden h-full w-full">
-                  <a href="images/newwwwww.jpg" data-fancybox="gallery">
-                    <img src="images/newwwwww.jpg" alt="a blue sky with a lot of red and orange clouds"
-                      class="block h-full w-full object-cover object-center opacity-0 animate-fade-in transition duration-500 transform scale-100 hover:scale-110" />
-                  </a>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-
-<section class="text-neutral-700">
-        <div class="container w-full">
-          <div class="flex flex-wrap w-full">
-            <div class="flex w-full md:w-1/2 flex-wrap">
-              <div class="w-full md:w-1/2 p-1">
-                <div class="overflow-hidden h-full w-full">
-                  <a href="images/rockwren.jpg" data-fancybox="gallery">
-                    <img src="images/rockwren.jpg" alt="a person standing in front of a rock formation"
-                      class="block h-full w-full object-cover object-center opacity-0 animate-fade-in transition duration-500 transform scale-100 hover:scale-110" />
-                  </a>
-                </div>
-              </div>
-              <div class="w-full md:w-1/2 p-1">
-                <div class="overflow-hidden h-full w-full">
-                  <a href="images/canadajay.jpg" data-fancybox="gallery">
-                    <img src="images/canadajay.jpg" alt="a cat laying on top of a sidewalk next to the ocean"
-                      class="block h-full w-full object-cover object-center opacity-0 animate-fade-in transition duration-500 transform scale-100 hover:scale-110" />
-                  </a>
-                </div>
-              </div>
-              <div class="w-full p-1">
-                <div class="overflow-hidden h-full w-full">
-                  <a href="images/rvbu.jpg" data-fancybox="gallery">
-                    <img src="images/rvbu.jpg" alt="a man standing on a beach next to the ocean"
-                      class="block h-full w-full object-cover object-center opacity-0 animate-fade-in transition duration-500 transform scale-100 hover:scale-110" />
-                  </a>
-                </div>
-              </div>
-            </div>
-            <div class="flex w-full md:w-1/2 flex-wrap">
-              <div class="w-full p-1">
-                <div class="overflow-hidden h-full w-full">
-                  <a href="images/heermann.jpg" data-fancybox="gallery">
-                    <img src="images/heermann.jpg" alt="a snow covered mountain with trees on the side"
-                      class="block h-full w-full object-cover object-center opacity-0 animate-fade-in transition duration-500 transform scale-100 hover:scale-110" />
-                  </a>
-                </div>
-              </div>
-              <div class="w-full md:w-1/2 p-1">
-                <div class="overflow-hidden h-full w-full">
-                  <a href="images/easternking.jpg" data-fancybox="gallery">
-                    <img src="images/easternking.jpg" alt="a branch of a plant floating in a body of water"
-                      class="block h-full w-full object-cover object-center opacity-0 animate-fade-in transition duration-500 transform scale-100 hover:scale-110" />
-                  </a>
-                </div>
-              </div>
-              <div class="w-full md:w-1/2 p-1">
-                <div class="overflow-hidden h-full w-full">
-                  <a href="images/bittern.jpg" data-fancybox="gallery">
-                    <img src="images/bittern.jpg" alt="a blue sky with a lot of red and orange clouds"
-                      class="block h-full w-full object-cover object-center opacity-0 animate-fade-in transition duration-500 transform scale-100 hover:scale-110" />
-                  </a>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="flex flex-wrap w-full">
-            <div class="flex w-full md:w-1/2 flex-wrap">
-              <div class="w-full md:w-1/2 p-1">
-                <div class="overflow-hidden h-full w-full">
-                  <a href="images/ropi.jpg" data-fancybox="gallery">
-                    <img src="images/ropi.jpg" alt="a person standing in front of a rock formation"
-                      class="block h-full w-full object-cover object-center opacity-0 animate-fade-in transition duration-500 transform scale-100 hover:scale-110" />
-                  </a>
-                </div>
-              </div>
-              <div class="w-full md:w-1/2 p-1">
-                <div class="overflow-hidden h-full w-full">
-                  <a href="images/purple.jpg" data-fancybox="gallery">
-                    <img src="images/purple.jpg" alt="a cat laying on top of a sidewalk next to the ocean"
-                      class="block h-full w-full object-cover object-center opacity-0 animate-fade-in transition duration-500 transform scale-100 hover:scale-110" />
-                  </a>
-                </div>
-              </div>
-              <div class="w-full p-1">
-                <div class="overflow-hidden h-full w-full">
-                  <a href="images/savannah.jpg" data-fancybox="gallery">
-                    <img src="images/savannah.jpg" alt="a man standing on a beach next to the ocean"
-                      class="block h-full w-full object-cover object-center opacity-0 animate-fade-in transition duration-500 transform scale-100 hover:scale-110" />
-                  </a>
-                </div>
-              </div>
-            </div>
-            <div class="flex w-full md:w-1/2 flex-wrap">
-              <div class="w-full p-1">
-                <div class="overflow-hidden h-full w-full">
-                  <a href="images/nomo.jpg" data-fancybox="gallery">
-                    <img src="images/nomo.jpg" alt="a snow covered mountain with trees on the side"
-                      class="block h-full w-full object-cover object-center opacity-0 animate-fade-in transition duration-500 transform scale-100 hover:scale-110" />
-                  </a>
-                </div>
-              </div>
-              <div class="w-full md:w-1/2 p-1">
-                <div class="overflow-hidden h-full w-full">
-                  <a href="images/yellowjunco.jpg" data-fancybox="gallery">
-                    <img src="images/yellowjunco.jpg" alt="a branch of a plant floating in a body of water"
-                      class="block h-full w-full object-cover object-center opacity-0 animate-fade-in transition duration-500 transform scale-100 hover:scale-110" />
-                  </a>
-                </div>
-              </div>
-              <div class="w-full md:w-1/2 p-1">
-                <div class="overflow-hidden h-full w-full">
-                  <a href="images/ring.jpg" data-fancybox="gallery">
-                    <img src="images/ring.jpg" alt="a blue sky with a lot of red and orange clouds"
-                      class="block h-full w-full object-cover object-center opacity-0 animate-fade-in transition duration-500 transform scale-100 hover:scale-110" />
-                  </a>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-
-
-<section class="text-neutral-700">
-        <div class="container w-full">
-          <div class="flex flex-wrap w-full">
-            <div class="flex w-full md:w-1/2 flex-wrap">
-              <div class="w-full md:w-1/2 p-1">
-                <div class="overflow-hidden h-full w-full">
-                  <a href="images/black.jpg" data-fancybox="gallery">
-                    <img src="images/black.jpg" alt="a person standing in front of a rock formation"
-                      class="block h-full w-full object-cover object-center opacity-0 animate-fade-in transition duration-500 transform scale-100 hover:scale-110" />
-                  </a>
-                </div>
-              </div>
-              <div class="w-full md:w-1/2 p-1">
-                <div class="overflow-hidden h-full w-full">
-                  <a href="images/raven.jpg" data-fancybox="gallery">
-                    <img src="images/raven.jpg" alt="a cat laying on top of a sidewalk next to the ocean"
-                      class="block h-full w-full object-cover object-center opacity-0 animate-fade-in transition duration-500 transform scale-100 hover:scale-110" />
-                  </a>
-                </div>
-              </div>
-              <div class="w-full p-1">
-                <div class="overflow-hidden h-full w-full">
-                  <a href="images/tallegret.jpg" data-fancybox="gallery">
-                    <img src="images/tallegret.jpg" alt="a man standing on a beach next to the ocean"
-                      class="block h-full w-full object-cover object-center opacity-0 animate-fade-in transition duration-500 transform scale-100 hover:scale-110" />
-                  </a>
-                </div>
-              </div>
-            </div>
-            <div class="flex w-full md:w-1/2 flex-wrap">
-              <div class="w-full p-1">
-                <div class="overflow-hidden h-full w-full">
-                  <a href="images/rwbl.jpg" data-fancybox="gallery">
-                    <img src="images/rwbl.jpg" alt="a snow covered mountain with trees on the side"
-                      class="block h-full w-full object-cover object-center opacity-0 animate-fade-in transition duration-500 transform scale-100 hover:scale-110" />
-                  </a>
-                </div>
-              </div>
-              <div class="w-full md:w-1/2 p-1">
-                <div class="overflow-hidden h-full w-full">
-                  <a href="images/ospreyyy.jpg" data-fancybox="gallery">
-                    <img src="images/ospreyyy.jpg" alt="a branch of a plant floating in a body of water"
-                      class="block h-full w-full object-cover object-center opacity-0 animate-fade-in transition duration-500 transform scale-100 hover:scale-110" />
-                  </a>
-                </div>
-              </div>
-              <div class="w-full md:w-1/2 p-1">
-                <div class="overflow-hidden h-full w-full">
-                  <a href="images/house.jpg" data-fancybox="gallery">
-                    <img src="images/house.jpg" alt="a blue sky with a lot of red and orange clouds"
-                      class="block h-full w-full object-cover object-center opacity-0 animate-fade-in transition duration-500 transform scale-100 hover:scale-110" />
-                  </a>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-
-      
-      
+    <h1>BIRDS &amp; WILDLIFE</h1>
+    <div class="gallery">
+      <a href="images/photos/large/wildlife/roseate-spoonbill.jpg" data-fancybox="gallery" data-what="Roseate Spoonbill" data-where="High Island, Texas" data-when="March 13, 2022" data-pin="29.565,-94.39">
+        <img src="images/photos/small/wildlife/roseate-spoonbill.jpg" alt="Roseate Spoonbill, High Island, Texas" width="800" height="596">
+      </a>
+      <a href="images/photos/large/wildlife/red-crested-cardinal.jpg" data-fancybox="gallery" data-what="Red-crested Cardinal" data-where="Diamond Head, Oʻahu, Hawaiʻi" data-when="November 22, 2021" data-pin="21.262,-157.806">
+        <img src="images/photos/small/wildlife/red-crested-cardinal.jpg" alt="Red-crested Cardinal, Diamond Head, Oʻahu, Hawaiʻi" width="800" height="594">
+      </a>
+      <a href="images/photos/large/wildlife/northern-cardinal-2.jpg" data-fancybox="gallery" data-what="Northern Cardinal" data-where="Houston, Texas" data-when="February 13, 2021" data-pin="29.76,-95.37">
+        <img src="images/photos/small/wildlife/northern-cardinal-2.jpg" alt="Northern Cardinal, Houston, Texas" width="800" height="600">
+      </a>
+      <a href="images/photos/large/wildlife/mountain-goat.jpg" data-fancybox="gallery" data-what="Mountain Goat" data-where="Mount Evans (Mount Blue Sky), Colorado" data-when="June 14, 2021" data-pin="39.5883,-105.6436">
+        <img src="images/photos/small/wildlife/mountain-goat.jpg" alt="Mountain Goat, Mount Evans (Mount Blue Sky), Colorado" width="800" height="600">
+      </a>
+      <a href="images/photos/large/wildlife/cactus-wren.jpg" data-fancybox="gallery" data-what="Cactus Wren" data-where="Rincon Mountains, Saguaro National Park" data-when="March 16, 2021" data-pin="32.1801,-110.7364">
+        <img src="images/photos/small/wildlife/cactus-wren.jpg" alt="Cactus Wren, Rincon Mountains, Saguaro National Park" width="800" height="600">
+      </a>
+      <a href="images/photos/large/wildlife/broad-tailed-hummingbird.jpg" data-fancybox="gallery" data-what="Broad-tailed Hummingbird" data-where="Rocky Mountain National Park" data-when="June 16, 2021" data-pin="40.3697,-105.6164">
+        <img src="images/photos/small/wildlife/broad-tailed-hummingbird.jpg" alt="Broad-tailed Hummingbird, Rocky Mountain National Park" width="800" height="600">
+      </a>
+      <a href="images/photos/large/wildlife/snowy-plover.jpg" data-fancybox="gallery" data-what="Snowy Plover" data-where="Estero Bay, Florida" data-when="March 15, 2022" data-pin="26.42,-81.9">
+        <img src="images/photos/small/wildlife/snowy-plover.jpg" alt="Snowy Plover, Estero Bay, Florida" width="800" height="586" loading="lazy">
+      </a>
+      <a href="images/photos/large/wildlife/clarks-nutcracker.jpg" data-fancybox="gallery" data-what="Clark&#x27;s Nutcracker" data-where="Grand Mesa, Colorado" data-when="June 23, 2021" data-pin="39.04,-108.0">
+        <img src="images/photos/small/wildlife/clarks-nutcracker.jpg" alt="Clark&#x27;s Nutcracker, Grand Mesa, Colorado" width="800" height="598" loading="lazy">
+      </a>
+      <a href="images/photos/large/wildlife/double-crested-cormorant.jpg" data-fancybox="gallery" data-what="Double-crested Cormorant" data-where="San Diego River, California" data-when="February 25, 2024" data-pin="32.7566,-117.2422">
+        <img src="images/photos/small/wildlife/double-crested-cormorant.jpg" alt="Double-crested Cormorant, San Diego River, California" width="800" height="533" loading="lazy">
+      </a>
+      <a href="images/photos/large/wildlife/osprey.jpg" data-fancybox="gallery" data-what="Osprey" data-where="Estero Bay, Florida" data-when="March 15, 2022" data-pin="26.42,-81.9">
+        <img src="images/photos/small/wildlife/osprey.jpg" alt="Osprey, Estero Bay, Florida" width="800" height="637" loading="lazy">
+      </a>
+      <a href="images/photos/large/wildlife/red-vented-bulbul-2.jpg" data-fancybox="gallery" data-what="Red-vented Bulbul" data-where="Houston, Texas" data-when="December 30, 2020" data-pin="29.76,-95.37">
+        <img src="images/photos/small/wildlife/red-vented-bulbul-2.jpg" alt="Red-vented Bulbul, Houston, Texas" width="800" height="600" loading="lazy">
+      </a>
+      <a href="images/photos/large/wildlife/ridgways-rail.jpg" data-fancybox="gallery" data-what="Ridgway&#x27;s Rail" data-where="Tijuana Slough National Wildlife Refuge, California" data-when="February 25, 2024" data-pin="32.5749,-117.1259">
+        <img src="images/photos/small/wildlife/ridgways-rail.jpg" alt="Ridgway&#x27;s Rail, Tijuana Slough National Wildlife Refuge, California" width="800" height="533" loading="lazy">
+      </a>
+      <a href="images/photos/large/wildlife/rock-wren.jpg" data-fancybox="gallery" data-what="Rock Wren" data-where="Rainbow Forest, Petrified Forest National Park" data-when="June 9, 2023" data-pin="34.8154,-109.8643">
+        <img src="images/photos/small/wildlife/rock-wren.jpg" alt="Rock Wren, Rainbow Forest, Petrified Forest National Park" width="800" height="533" loading="lazy">
+      </a>
+      <a href="images/photos/large/wildlife/canada-jay-2.jpg" data-fancybox="gallery" data-what="Canada Jay" data-where="Maligne Lake, Jasper National Park" data-when="June 24, 2022" data-pin="52.7289,-117.6412">
+        <img src="images/photos/small/wildlife/canada-jay-2.jpg" alt="Canada Jay, Maligne Lake, Jasper National Park" width="800" height="600" loading="lazy">
+      </a>
+      <a href="images/photos/large/wildlife/red-vented-bulbul-3.jpg" data-fancybox="gallery" data-what="Red-vented Bulbul" data-where="Houston, Texas" data-when="August 11, 2023" data-pin="29.76,-95.37">
+        <img src="images/photos/small/wildlife/red-vented-bulbul-3.jpg" alt="Red-vented Bulbul, Houston, Texas" width="800" height="533" loading="lazy">
+      </a>
+      <a href="images/photos/large/wildlife/heermanns-gull.jpg" data-fancybox="gallery" data-what="Heermann&#x27;s Gull" data-where="Venice Beach, California" data-when="November 20, 2021" data-pin="33.978,-118.468">
+        <img src="images/photos/small/wildlife/heermanns-gull.jpg" alt="Heermann&#x27;s Gull, Venice Beach, California" width="800" height="600" loading="lazy">
+      </a>
+      <a href="images/photos/large/wildlife/eastern-kingbird.jpg" data-fancybox="gallery" data-what="Eastern Kingbird" data-where="Anahuac National Wildlife Refuge, Texas" data-when="April 15, 2022" data-pin="29.61,-94.53">
+        <img src="images/photos/small/wildlife/eastern-kingbird.jpg" alt="Eastern Kingbird, Anahuac National Wildlife Refuge, Texas" width="800" height="601" loading="lazy">
+      </a>
+      <a href="images/photos/large/wildlife/american-bittern.jpg" data-fancybox="gallery" data-what="American Bittern" data-where="El Franco Lee Park, Houston, Texas" data-when="April 14, 2024" data-pin="29.5949,-95.2589">
+        <img src="images/photos/small/wildlife/american-bittern.jpg" alt="American Bittern, El Franco Lee Park, Houston, Texas" width="800" height="533" loading="lazy">
+      </a>
+      <a href="images/photos/large/wildlife/rock-pigeon.jpg" data-fancybox="gallery" data-what="Rock Pigeon" data-where="Chula Vista Bayfront Park, California" data-when="February 25, 2024" data-pin="32.6186,-117.1034">
+        <img src="images/photos/small/wildlife/rock-pigeon.jpg" alt="Rock Pigeon, Chula Vista Bayfront Park, California" width="800" height="533" loading="lazy">
+      </a>
+      <a href="images/photos/large/wildlife/purple-martin.jpg" data-fancybox="gallery" data-what="Purple Martin" data-where="John Paul Landing Park, Texas" data-when="June 8, 2022" data-pin="29.94,-95.71">
+        <img src="images/photos/small/wildlife/purple-martin.jpg" alt="Purple Martin, John Paul Landing Park, Texas" width="800" height="604" loading="lazy">
+      </a>
+      <a href="images/photos/large/wildlife/savannah-sparrow.jpg" data-fancybox="gallery" data-what="Savannah Sparrow" data-where="Cape Bonavista, Newfoundland" data-when="June 19, 2024" data-pin="48.7007,-53.0862">
+        <img src="images/photos/small/wildlife/savannah-sparrow.jpg" alt="Savannah Sparrow, Cape Bonavista, Newfoundland" width="800" height="533" loading="lazy">
+      </a>
+      <a href="images/photos/large/wildlife/northern-mockingbird-on-a-statue.jpg" data-fancybox="gallery" data-what="Northern Mockingbird on a statue" data-where="Colonial National Historical Park, Virginia" data-when="June 22, 2023" data-pin="37.243,-76.6995">
+        <img src="images/photos/small/wildlife/northern-mockingbird-on-a-statue.jpg" alt="Northern Mockingbird on a statue, Colonial National Historical Park, Virginia" width="800" height="533" loading="lazy">
+      </a>
+      <a href="images/photos/large/wildlife/yellow-eyed-junco.jpg" data-fancybox="gallery" data-what="Yellow-eyed Junco" data-where="Mount Lemmon, Arizona" data-when="March 18, 2021" data-pin="32.4427,-110.76">
+        <img src="images/photos/small/wildlife/yellow-eyed-junco.jpg" alt="Yellow-eyed Junco, Mount Lemmon, Arizona" width="800" height="600" loading="lazy">
+      </a>
+      <a href="images/photos/large/wildlife/ring-necked-duck-2.jpg" data-fancybox="gallery" data-what="Ring-necked Duck" data-where="Estes Park, Colorado" data-when="June 18, 2021" data-pin="40.377,-105.52">
+        <img src="images/photos/small/wildlife/ring-necked-duck-2.jpg" alt="Ring-necked Duck, Estes Park, Colorado" width="800" height="591" loading="lazy">
+      </a>
+      <a href="images/photos/large/wildlife/black-vulture.jpg" data-fancybox="gallery" data-what="Black Vulture" data-where="High Island, Texas" data-when="March 25, 2024" data-pin="29.565,-94.39">
+        <img src="images/photos/small/wildlife/black-vulture.jpg" alt="Black Vulture, High Island, Texas" width="533" height="800" loading="lazy">
+      </a>
+      <a href="images/photos/large/wildlife/common-raven-2.jpg" data-fancybox="gallery" data-what="Common Raven" data-where="Delicate Arch, Arches National Park" data-when="November 21, 2022" data-pin="38.6749,-109.5874">
+        <img src="images/photos/small/wildlife/common-raven-2.jpg" alt="Common Raven, Delicate Arch, Arches National Park" width="600" height="800" loading="lazy">
+      </a>
+      <a href="images/photos/large/wildlife/great-egret-3.jpg" data-fancybox="gallery" data-what="Great Egret" data-where="High Island, Texas" data-when="March 13, 2022" data-pin="29.565,-94.39">
+        <img src="images/photos/small/wildlife/great-egret-3.jpg" alt="Great Egret, High Island, Texas" width="800" height="598" loading="lazy">
+      </a>
+      <a href="images/photos/large/wildlife/red-winged-blackbird.jpg" data-fancybox="gallery" data-what="Red-winged Blackbird" data-where="Minnesota Valley National Wildlife Refuge, Minnesota" data-when="July 27, 2022" data-pin="44.8306,-93.2437">
+        <img src="images/photos/small/wildlife/red-winged-blackbird.jpg" alt="Red-winged Blackbird, Minnesota Valley National Wildlife Refuge, Minnesota" width="800" height="600" loading="lazy">
+      </a>
+      <a href="images/photos/large/wildlife/osprey-2.jpg" data-fancybox="gallery" data-what="Osprey" data-where="Newfoundland" data-when="June 18, 2024" data-pin="49.5844,-54.701">
+        <img src="images/photos/small/wildlife/osprey-2.jpg" alt="Osprey, Newfoundland" width="800" height="533" loading="lazy">
+      </a>
+      <a href="images/photos/large/wildlife/house-sparrow.jpg" data-fancybox="gallery" data-what="House Sparrow" data-where="Houston, Texas" data-when="January 28, 2021" data-pin="29.76,-95.37">
+        <img src="images/photos/small/wildlife/house-sparrow.jpg" alt="House Sparrow, Houston, Texas" width="800" height="600" loading="lazy">
+      </a>
+      <a href="images/photos/large/wildlife/great-egret-5.jpg" data-fancybox="gallery" data-what="Great Egret" data-where="Ocean City, New Jersey" data-when="April 17, 2026" data-pin="39.2882,-74.5825">
+        <img src="images/photos/small/wildlife/great-egret-5.jpg" alt="Great Egret, Ocean City, New Jersey" width="800" height="533" loading="lazy">
+      </a>
+      <a href="images/photos/large/wildlife/least-tern.jpg" data-fancybox="gallery" data-what="Least Tern" data-where="Fort Myers Beach, Florida" data-when="May 16, 2026" data-pin="26.41,-81.89">
+        <img src="images/photos/small/wildlife/least-tern.jpg" alt="Least Tern, Fort Myers Beach, Florida" width="800" height="533" loading="lazy">
+      </a>
+      <a href="images/photos/large/wildlife/canada-jay-3.jpg" data-fancybox="gallery" data-what="Canada Jay" data-where="Bloomingdale Bog, New York" data-when="February 1, 2026" data-pin="44.4128,-74.1217">
+        <img src="images/photos/small/wildlife/canada-jay-3.jpg" alt="Canada Jay, Bloomingdale Bog, New York" width="800" height="533" loading="lazy">
+      </a>
+      <a href="images/photos/large/wildlife/common-raven-3.jpg" data-fancybox="gallery" data-what="Common Raven" data-where="Potato Harbor, Santa Cruz Island, Channel Islands National Park" data-when="June 28, 2025" data-pin="34.0507,-119.5843">
+        <img src="images/photos/small/wildlife/common-raven-3.jpg" alt="Common Raven, Potato Harbor, Santa Cruz Island, Channel Islands National Park" width="800" height="533" loading="lazy">
+      </a>
+      <a href="images/photos/large/wildlife/rose-breasted-grosbeak.jpg" data-fancybox="gallery" data-what="Rose-breasted Grosbeak" data-where="East Rock Park, New Haven, Connecticut" data-when="April 25, 2026" data-pin="41.3302,-72.9043">
+        <img src="images/photos/small/wildlife/rose-breasted-grosbeak.jpg" alt="Rose-breasted Grosbeak, East Rock Park, New Haven, Connecticut" width="800" height="519" loading="lazy">
+      </a>
+      <a href="images/photos/large/wildlife/ring-necked-duck-3.jpg" data-fancybox="gallery" data-what="Ring-necked Duck" data-where="Hermann Park, Houston, Texas" data-when="October 17, 2025" data-pin="29.7169,-95.3922">
+        <img src="images/photos/small/wildlife/ring-necked-duck-3.jpg" alt="Ring-necked Duck, Hermann Park, Houston, Texas" width="800" height="533" loading="lazy">
+      </a>
+      <a href="images/photos/large/wildlife/black-throated-sparrow.jpg" data-fancybox="gallery" data-what="Black-throated Sparrow" data-where="Christmas Mountains Oasis, Texas" data-when="March 10, 2026" data-pin="29.4918,-103.467">
+        <img src="images/photos/small/wildlife/black-throated-sparrow.jpg" alt="Black-throated Sparrow, Christmas Mountains Oasis, Texas" width="800" height="533" loading="lazy">
+      </a>
+      <a href="images/photos/large/wildlife/snowy-egret-3.jpg" data-fancybox="gallery" data-what="Snowy Egret" data-where="Ocean City, New Jersey" data-when="April 17, 2026" data-pin="39.2882,-74.5825">
+        <img src="images/photos/small/wildlife/snowy-egret-3.jpg" alt="Snowy Egret, Ocean City, New Jersey" width="533" height="800" loading="lazy">
+      </a>
+      <a href="images/photos/large/wildlife/neotropic-cormorant.jpg" data-fancybox="gallery" data-what="Neotropic Cormorant" data-where="Anahuac National Wildlife Refuge, Texas" data-when="February 26, 2023" data-pin="29.6148,-94.5344">
+        <img src="images/photos/small/wildlife/neotropic-cormorant.jpg" alt="Neotropic Cormorant, Anahuac National Wildlife Refuge, Texas" width="800" height="533" loading="lazy">
+      </a>
+      <a href="images/photos/large/wildlife/clarks-grebe.jpg" data-fancybox="gallery" data-what="Clark&#x27;s Grebe" data-where="Henderson Bird Viewing Preserve, Nevada" data-when="May 26, 2026" data-pin="36.075,-115.0021">
+        <img src="images/photos/small/wildlife/clarks-grebe.jpg" alt="Clark&#x27;s Grebe, Henderson Bird Viewing Preserve, Nevada" width="800" height="533" loading="lazy">
+      </a>
+      <a href="images/photos/large/wildlife/white-winged-dove-2.jpg" data-fancybox="gallery" data-what="White-winged Dove" data-where="Rice University, Houston, Texas" data-when="March 17, 2026" data-pin="29.7145,-95.4018">
+        <img src="images/photos/small/wildlife/white-winged-dove-2.jpg" alt="White-winged Dove, Rice University, Houston, Texas" width="800" height="533" loading="lazy">
+      </a>
+      <a href="images/photos/large/wildlife/rock-wren-2.jpg" data-fancybox="gallery" data-what="Rock Wren" data-where="Rainbow Forest, Petrified Forest National Park" data-when="June 9, 2023" data-pin="34.8154,-109.8643">
+        <img src="images/photos/small/wildlife/rock-wren-2.jpg" alt="Rock Wren, Rainbow Forest, Petrified Forest National Park" width="800" height="533" loading="lazy">
+      </a>
+      <a href="images/photos/large/wildlife/california-condor.jpg" data-fancybox="gallery" data-what="California Condor" data-where="Navajo Bridge, Glen Canyon National Recreation Area, Arizona" data-when="June 13, 2023" data-pin="36.8176,-111.6312">
+        <img src="images/photos/small/wildlife/california-condor.jpg" alt="California Condor, Navajo Bridge, Glen Canyon National Recreation Area, Arizona" width="800" height="533" loading="lazy">
+      </a>
+      <a href="images/photos/large/wildlife/piping-plover.jpg" data-fancybox="gallery" data-what="Piping Plover" data-where="Bolivar Flats, Texas" data-when="August 16, 2026" data-pin="29.3711,-94.7287">
+        <img src="images/photos/small/wildlife/piping-plover.jpg" alt="Piping Plover, Bolivar Flats, Texas" width="800" height="533" loading="lazy">
+      </a>
+      <a href="images/photos/large/wildlife/eastern-kingbird-3.jpg" data-fancybox="gallery" data-what="Eastern Kingbird" data-where="Huntsville State Park, Texas" data-when="May 20, 2023" data-pin="30.615,-95.5333">
+        <img src="images/photos/small/wildlife/eastern-kingbird-3.jpg" alt="Eastern Kingbird, Huntsville State Park, Texas" width="800" height="533" loading="lazy">
+      </a>
+      <a href="images/photos/large/wildlife/great-horned-owl.jpg" data-fancybox="gallery" data-what="Great Horned Owl" data-where="Brazos Bend State Park, Texas" data-when="February 25, 2023" data-pin="29.3699,-95.6279">
+        <img src="images/photos/small/wildlife/great-horned-owl.jpg" alt="Great Horned Owl, Brazos Bend State Park, Texas" width="800" height="533" loading="lazy">
+      </a>
+      <a href="images/photos/large/wildlife/american-robin-young.jpg" data-fancybox="gallery" data-what="American Robin (young)" data-where="Old Mackinac Point, Michigan" data-when="June 25, 2026" data-pin="45.7878,-84.7297">
+        <img src="images/photos/small/wildlife/american-robin-young.jpg" alt="American Robin (young), Old Mackinac Point, Michigan" width="800" height="533" loading="lazy">
+      </a>
+      <a href="images/photos/large/wildlife/red-vented-bulbul.jpg" data-fancybox="gallery" data-what="Red-vented Bulbul" data-where="Houston, Texas" data-when="April 7, 2021" data-pin="29.76,-95.37">
+        <img src="images/photos/small/wildlife/red-vented-bulbul.jpg" alt="Red-vented Bulbul, Houston, Texas" width="800" height="600" loading="lazy">
+      </a>
+      <a href="images/photos/large/wildlife/golden-mantled-ground-squirrel.jpg" data-fancybox="gallery" data-what="Golden-mantled Ground Squirrel" data-where="Western Colorado" data-when="June 23, 2021" data-pin="39.05,-108.5">
+        <img src="images/photos/small/wildlife/golden-mantled-ground-squirrel.jpg" alt="Golden-mantled Ground Squirrel, Western Colorado" width="800" height="600" loading="lazy">
+      </a>
+      <a href="images/photos/large/wildlife/common-grackle.jpg" data-fancybox="gallery" data-what="Common Grackle" data-where="Old Mackinac Point, Michigan" data-when="June 25, 2026" data-pin="45.7878,-84.7297">
+        <img src="images/photos/small/wildlife/common-grackle.jpg" alt="Common Grackle, Old Mackinac Point, Michigan" width="800" height="533" loading="lazy">
+      </a>
+      <a href="images/photos/large/wildlife/snowshoe-hare.jpg" data-fancybox="gallery" data-what="Snowshoe Hare" data-where="Rocky Mountain National Park" data-when="June 16, 2021" data-pin="40.36,-105.68">
+        <img src="images/photos/small/wildlife/snowshoe-hare.jpg" alt="Snowshoe Hare, Rocky Mountain National Park" width="800" height="600" loading="lazy">
+      </a>
+      <a href="images/photos/large/wildlife/wilsons-plover.jpg" data-fancybox="gallery" data-what="Wilson&#x27;s Plover" data-where="Estero Bay, Florida" data-when="March 18, 2022" data-pin="26.42,-81.9">
+        <img src="images/photos/small/wildlife/wilsons-plover.jpg" alt="Wilson&#x27;s Plover, Estero Bay, Florida" width="800" height="600" loading="lazy">
+      </a>
+      <a href="images/photos/large/wildlife/forsters-tern.jpg" data-fancybox="gallery" data-what="Forster&#x27;s Tern" data-where="Edwin B. Forsythe National Wildlife Refuge, New Jersey" data-when="April 17, 2026" data-pin="39.465,-74.4478">
+        <img src="images/photos/small/wildlife/forsters-tern.jpg" alt="Forster&#x27;s Tern, Edwin B. Forsythe National Wildlife Refuge, New Jersey" width="800" height="533" loading="lazy">
+      </a>
+      <a href="images/photos/large/wildlife/northern-mockingbird.jpg" data-fancybox="gallery" data-what="Northern Mockingbird" data-where="Houston, Texas" data-when="February 22, 2021" data-pin="29.76,-95.37">
+        <img src="images/photos/small/wildlife/northern-mockingbird.jpg" alt="Northern Mockingbird, Houston, Texas" width="800" height="600" loading="lazy">
+      </a>
+      <a href="images/photos/large/wildlife/california-towhee.jpg" data-fancybox="gallery" data-what="California Towhee" data-where="Tijuana River Valley, California" data-when="February 25, 2024" data-pin="32.5447,-117.0798">
+        <img src="images/photos/small/wildlife/california-towhee.jpg" alt="California Towhee, Tijuana River Valley, California" width="800" height="533" loading="lazy">
+      </a>
+      <a href="images/photos/large/wildlife/roseate-spoonbill-and-blue-winged-teal.jpg" data-fancybox="gallery" data-what="Roseate Spoonbill and Blue-winged Teal" data-where="Anahuac National Wildlife Refuge, Texas" data-when="March 15, 2026" data-pin="29.61,-94.53">
+        <img src="images/photos/small/wildlife/roseate-spoonbill-and-blue-winged-teal.jpg" alt="Roseate Spoonbill and Blue-winged Teal, Anahuac National Wildlife Refuge, Texas" width="800" height="533" loading="lazy">
+      </a>
+      <a href="images/photos/large/wildlife/blue-jay.jpg" data-fancybox="gallery" data-what="Blue Jay" data-where="Houston, Texas" data-when="March 23, 2021" data-pin="29.76,-95.37">
+        <img src="images/photos/small/wildlife/blue-jay.jpg" alt="Blue Jay, Houston, Texas" width="800" height="600" loading="lazy">
+      </a>
+      <a href="images/photos/large/wildlife/brown-pelican.jpg" data-fancybox="gallery" data-what="Brown Pelican" data-where="Bolivar Flats, Texas" data-when="December 20, 2022" data-pin="29.3711,-94.7287">
+        <img src="images/photos/small/wildlife/brown-pelican.jpg" alt="Brown Pelican, Bolivar Flats, Texas" width="800" height="600" loading="lazy">
+      </a>
+      <a href="images/photos/large/wildlife/white-winged-crossbill.jpg" data-fancybox="gallery" data-what="White-winged Crossbill" data-where="Sand Pond Brook, New York" data-when="January 31, 2026" data-pin="43.9515,-73.9095">
+        <img src="images/photos/small/wildlife/white-winged-crossbill.jpg" alt="White-winged Crossbill, Sand Pond Brook, New York" width="800" height="533" loading="lazy">
+      </a>
+      <a href="images/photos/large/wildlife/great-egret-4.jpg" data-fancybox="gallery" data-what="Great Egret" data-where="Ocean City, New Jersey" data-when="April 17, 2026" data-pin="39.288,-74.582">
+        <img src="images/photos/small/wildlife/great-egret-4.jpg" alt="Great Egret, Ocean City, New Jersey" width="800" height="533" loading="lazy">
+      </a>
+      <a href="images/photos/large/wildlife/yellow-bellied-marmot.jpg" data-fancybox="gallery" data-what="Yellow-bellied Marmot" data-where="Western Colorado" data-when="June 23, 2021" data-pin="39.05,-108.5">
+        <img src="images/photos/small/wildlife/yellow-bellied-marmot.jpg" alt="Yellow-bellied Marmot, Western Colorado" width="800" height="600" loading="lazy">
+      </a>
+      <a href="images/photos/large/wildlife/eastern-meadowlark.jpg" data-fancybox="gallery" data-what="Eastern Meadowlark" data-where="Brazoria National Wildlife Refuge, Texas" data-when="May 30, 2022" data-pin="29.06,-95.27">
+        <img src="images/photos/small/wildlife/eastern-meadowlark.jpg" alt="Eastern Meadowlark, Brazoria National Wildlife Refuge, Texas" width="800" height="600" loading="lazy">
+      </a>
+      <a href="images/photos/large/wildlife/limpkin.jpg" data-fancybox="gallery" data-what="Limpkin" data-where="Cullinan Park, Sugar Land, Texas" data-when="March 16, 2025" data-pin="29.6355,-95.6603">
+        <img src="images/photos/small/wildlife/limpkin.jpg" alt="Limpkin, Cullinan Park, Sugar Land, Texas" width="800" height="533" loading="lazy">
+      </a>
+      <a href="images/photos/large/wildlife/american-alligator.jpg" data-fancybox="gallery" data-what="American Alligator" data-where="Anahuac National Wildlife Refuge, Texas" data-when="March 15, 2026" data-pin="29.61,-94.53">
+        <img src="images/photos/small/wildlife/american-alligator.jpg" alt="American Alligator, Anahuac National Wildlife Refuge, Texas" width="800" height="533" loading="lazy">
+      </a>
+      <a href="images/photos/large/wildlife/white-winged-dove.jpg" data-fancybox="gallery" data-what="White-winged Dove" data-where="Houston, Texas" data-when="March 22, 2021" data-pin="29.76,-95.37">
+        <img src="images/photos/small/wildlife/white-winged-dove.jpg" alt="White-winged Dove, Houston, Texas" width="800" height="600" loading="lazy">
+      </a>
+      <a href="images/photos/large/wildlife/moose-2.jpg" data-fancybox="gallery" data-what="Moose" data-where="Isle Royale National Park" data-when="July 1, 2026" data-pin="48.05,-88.8">
+        <img src="images/photos/small/wildlife/moose-2.jpg" alt="Moose, Isle Royale National Park" width="800" height="533" loading="lazy">
+      </a>
+      <a href="images/photos/large/wildlife/nine-banded-armadillo.jpg" data-fancybox="gallery" data-what="Nine-banded Armadillo" data-where="Bayou Teche National Wildlife Refuge, Louisiana" data-when="November 26, 2023" data-pin="29.7402,-91.453">
+        <img src="images/photos/small/wildlife/nine-banded-armadillo.jpg" alt="Nine-banded Armadillo, Bayou Teche National Wildlife Refuge, Louisiana" width="800" height="533" loading="lazy">
+      </a>
+      <a href="images/photos/large/wildlife/white-ibis.jpg" data-fancybox="gallery" data-what="White Ibis" data-where="Brazos Bend State Park, Texas" data-when="February 25, 2023" data-pin="29.3699,-95.6279">
+        <img src="images/photos/small/wildlife/white-ibis.jpg" alt="White Ibis, Brazos Bend State Park, Texas" width="800" height="533" loading="lazy">
+      </a>
+      <a href="images/photos/large/wildlife/bighorn-sheep.jpg" data-fancybox="gallery" data-what="Bighorn Sheep" data-where="Western Colorado" data-when="June 23, 2021" data-pin="39.05,-108.5">
+        <img src="images/photos/small/wildlife/bighorn-sheep.jpg" alt="Bighorn Sheep, Western Colorado" width="800" height="600" loading="lazy">
+      </a>
+      <a href="images/photos/large/wildlife/glossy-ibis.jpg" data-fancybox="gallery" data-what="Glossy Ibis" data-where="Ocean City, New Jersey" data-when="April 17, 2026" data-pin="39.288,-74.582">
+        <img src="images/photos/small/wildlife/glossy-ibis.jpg" alt="Glossy Ibis, Ocean City, New Jersey" width="533" height="800" loading="lazy">
+      </a>
+      <a href="images/photos/large/wildlife/phainopepla.jpg" data-fancybox="gallery" data-what="Phainopepla" data-where="Organ Pipe Cactus National Monument, Arizona" data-when="March 19, 2021" data-pin="31.9539,-112.7996">
+        <img src="images/photos/small/wildlife/phainopepla.jpg" alt="Phainopepla, Organ Pipe Cactus National Monument, Arizona" width="800" height="600" loading="lazy">
+      </a>
+      <a href="images/photos/large/wildlife/california-quail.jpg" data-fancybox="gallery" data-what="California Quail" data-where="Point Reyes, California" data-when="June 19, 2019" data-pin="38.19,-122.954">
+        <img src="images/photos/small/wildlife/california-quail.jpg" alt="California Quail, Point Reyes, California" width="800" height="600" loading="lazy">
+      </a>
+      <a href="images/photos/large/wildlife/common-loon-2.jpg" data-fancybox="gallery" data-what="Common Loon" data-where="Highland Trail, Pukaskwa National Park" data-when="June 23, 2026" data-pin="48.5877,-86.2974">
+        <img src="images/photos/small/wildlife/common-loon-2.jpg" alt="Common Loon, Highland Trail, Pukaskwa National Park" width="800" height="533" loading="lazy">
+      </a>
+      <a href="images/photos/large/wildlife/bald-eagle.jpg" data-fancybox="gallery" data-what="Bald Eagle" data-where="Itasca County, Minnesota" data-when="July 17, 2021" data-pin="47.4,-93.3">
+        <img src="images/photos/small/wildlife/bald-eagle.jpg" alt="Bald Eagle, Itasca County, Minnesota" width="600" height="800" loading="lazy">
+      </a>
+      <a href="images/photos/large/wildlife/american-avocet.jpg" data-fancybox="gallery" data-what="American Avocet" data-where="Bolivar Flats, Texas" data-when="December 20, 2022" data-pin="29.3873,-94.7278">
+        <img src="images/photos/small/wildlife/american-avocet.jpg" alt="American Avocet, Bolivar Flats, Texas" width="800" height="600" loading="lazy">
+      </a>
+      <a href="images/photos/large/wildlife/ruddy-turnstone.jpg" data-fancybox="gallery" data-what="Ruddy Turnstone" data-where="Kaloko-Honokōhau National Historical Park, Hawaiʻi" data-when="November 23, 2021" data-pin="19.6772,-156.026">
+        <img src="images/photos/small/wildlife/ruddy-turnstone.jpg" alt="Ruddy Turnstone, Kaloko-Honokōhau National Historical Park, Hawaiʻi" width="800" height="600" loading="lazy">
+      </a>
+      <a href="images/photos/large/wildlife/turkey-vulture.jpg" data-fancybox="gallery" data-what="Turkey Vulture" data-where="Higbee Beach, Cape May, New Jersey" data-when="April 17, 2026" data-pin="38.961,-74.961">
+        <img src="images/photos/small/wildlife/turkey-vulture.jpg" alt="Turkey Vulture, Higbee Beach, Cape May, New Jersey" width="800" height="533" loading="lazy">
+      </a>
+      <a href="images/photos/large/wildlife/cottontail-rabbit.jpg" data-fancybox="gallery" data-what="Cottontail rabbit" data-where="South Rim, Black Canyon of the Gunnison National Park" data-when="June 21, 2021" data-pin="38.5811,-107.7153">
+        <img src="images/photos/small/wildlife/cottontail-rabbit.jpg" alt="Cottontail rabbit, South Rim, Black Canyon of the Gunnison National Park" width="800" height="600" loading="lazy">
+      </a>
+      <a href="images/photos/large/wildlife/humpback-whale.jpg" data-fancybox="gallery" data-what="Humpback Whale" data-where="St. Anthony, Newfoundland" data-when="June 24, 2024" data-pin="51.345,-55.5531">
+        <img src="images/photos/small/wildlife/humpback-whale.jpg" alt="Humpback Whale, St. Anthony, Newfoundland" width="800" height="533" loading="lazy">
+      </a>
+      <a href="images/photos/large/wildlife/snowy-egret.jpg" data-fancybox="gallery" data-what="Snowy Egret" data-where="San Diego, California" data-when="February 24, 2024" data-pin="32.76,-117.24">
+        <img src="images/photos/small/wildlife/snowy-egret.jpg" alt="Snowy Egret, San Diego, California" width="800" height="533" loading="lazy">
+      </a>
     </div>
+    <details class="life" id="life-list">
+      <summary>Life list (580 species)</summary>
+      <p style="margin-bottom: 1rem">Every bird species I've seen and where I saw it first.</p>
+      <div class="map" id="lifers"></div>
+      <label id="find">Find a bird <input type="search" autocomplete="off"></label>
+      <table>
+        <thead><tr><th></th><th>Species</th><th>First seen</th><th>Where</th></tr></thead>
+        <tbody>
+        <tr><td>580</td><td>Barnacle Goose</td><td>December 7, 2026</td><td>North Farms Reservoir, Connecticut</td></tr>
+        <tr><td>579</td><td>Fork-tailed Flycatcher</td><td>December 5, 2026</td><td>Mt. Loretto Unique Area, New York</td></tr>
+        <tr><td>578</td><td>Tundra Bean-Goose</td><td>December 5, 2026</td><td>Beaver Lake, New York</td></tr>
+        <tr><td>577</td><td>Groove-billed Ani</td><td>November 25, 2026</td><td>Baytown Nature Center, Texas</td></tr>
+        <tr><td>576</td><td>Nelson&#x27;s Sparrow</td><td>October 29, 2026</td><td>Sandy Point, Connecticut</td></tr>
+        <tr><td>575</td><td>Leach&#x27;s Storm-Petrel</td><td>September 26, 2026</td><td>East Haven Town Beach, Connecticut</td></tr>
+        <tr><td>574</td><td>Bicknell&#x27;s Thrush</td><td>September 5, 2026</td><td>White Mt. National Forest, Valley Way Trail, Randolph/Low/Burbank&#x27;s Grant, New Hampshire</td></tr>
+        <tr><td>573</td><td>Roseate Tern</td><td>August 31, 2026</td><td>Hammonasset Beach State Park, Connecticut</td></tr>
+        <tr><td>572</td><td>Scopoli&#x27;s Shearwater</td><td>August 25, 2026</td><td>Southeast of Block Island, Rhode Island</td></tr>
+        <tr><td>571</td><td>Cory&#x27;s Shearwater</td><td>August 25, 2026</td><td>Southeast of Block Island, Rhode Island</td></tr>
+        <tr><td>570</td><td>Manx Shearwater</td><td>August 25, 2026</td><td>Block Island-Point Judith Ferry, Rhode Island</td></tr>
+        <tr><td>569</td><td>Wilson&#x27;s Storm-Petrel</td><td>August 25, 2026</td><td>Block Island-Point Judith Ferry, Rhode Island</td></tr>
+        <tr><td>568</td><td>Saltmarsh Sparrow</td><td>August 18, 2026</td><td>Sandy Point, Connecticut</td></tr>
+        <tr><td>567</td><td>Henslow&#x27;s Sparrow</td><td>July 26, 2026</td><td>Warrick County, Indiana</td></tr>
+        <tr><td>566</td><td>Bell&#x27;s Vireo</td><td>July 26, 2026</td><td>Warrick County, Indiana</td></tr>
+        <tr><td>565</td><td>Kirtland&#x27;s Warbler</td><td>June 25, 2026</td><td>Chippewa County, Michigan</td></tr>
+        <tr><td>564</td><td>Common Poorwill</td><td>May 28, 2026</td><td>Great Basin National Park, Lehman Caves Visitor Center and Mountain View Nature Trail, Nevada</td></tr>
+        <tr><td>563</td><td>Short-tailed Hawk</td><td>May 17, 2026</td><td>Gordon River Greenway Park, Florida</td></tr>
+        <tr><td>562</td><td>Gray Kingbird</td><td>May 16, 2026</td><td>Lee County, Florida</td></tr>
+        <tr><td>561</td><td>Ruff</td><td>April 28, 2026</td><td>Guilford,  Shell Beach, Connecticut</td></tr>
+        <tr><td>560</td><td>King Eider</td><td>April 28, 2026</td><td>Circle Beach- West Madison/Guilford, Connecticut</td></tr>
+        <tr><td>559</td><td>Chuck-will&#x27;s-widow</td><td>April 17, 2026</td><td>Cape May County, New Jersey</td></tr>
+        <tr><td>558</td><td>Swallow-tailed Kite</td><td>April 5, 2026</td><td>Harns Marsh, Florida</td></tr>
+        <tr><td>557</td><td>Gray-headed Swamphen</td><td>April 5, 2026</td><td>Harns Marsh, Florida</td></tr>
+        <tr><td>556</td><td>Florida Scrub-Jay</td><td>April 5, 2026</td><td>Lee County, Florida</td></tr>
+        <tr><td>555</td><td>American Woodcock</td><td>March 28, 2026</td><td>Silver Sands State Park, Connecticut</td></tr>
+        <tr><td>554</td><td>Lucifer Hummingbird</td><td>March 10, 2026</td><td>Brewster County, Texas</td></tr>
+        <tr><td>553</td><td>Bohemian Waxwing</td><td>January 31, 2026</td><td>Cemetery Rd., wetlands, New York</td></tr>
+        <tr><td>552</td><td>Purple Sandpiper</td><td>January 19, 2026</td><td>Sandy Point, Connecticut</td></tr>
+        <tr><td>551</td><td>Clay-colored Sparrow</td><td>January 15, 2026</td><td>Sandy Point, Connecticut</td></tr>
+        <tr><td>550</td><td>Lapland Longspur</td><td>December 6, 2025</td><td>Hammonasset Beach State Park, Connecticut</td></tr>
+        <tr><td>549</td><td>Snow Bunting</td><td>November 16, 2025</td><td>Sandy Point, Connecticut</td></tr>
+        <tr><td>548</td><td>Great Cormorant</td><td>November 5, 2025</td><td>New Haven County, Connecticut</td></tr>
+        <tr><td>547</td><td>Long-tailed Duck</td><td>November 5, 2025</td><td>New Haven County, Connecticut</td></tr>
+        <tr><td>546</td><td>Sooty Grouse</td><td>August 8, 2025</td><td>Yosemite National Park, Glacier Pt., California</td></tr>
+        <tr><td>545</td><td>Western Screech-Owl</td><td>August 2, 2025</td><td>Fresno County, California</td></tr>
+        <tr><td>544</td><td>Mountain Quail</td><td>August 1, 2025</td><td>Kings Canyon National Park, Bubbs Creek Trail, California</td></tr>
+        <tr><td>543</td><td>Yellow-billed Magpie</td><td>July 29, 2025</td><td>San Benito County, California</td></tr>
+        <tr><td>542</td><td>Pigeon Guillemot</td><td>June 28, 2025</td><td>Santa Cruz Island, Potato Harbor Trail, California</td></tr>
+        <tr><td>541</td><td>Island Scrub-Jay</td><td>June 28, 2025</td><td>Santa Cruz Island, Scorpion Canyon Campgrounds, California</td></tr>
+        <tr><td>540</td><td>Sooty Shearwater</td><td>June 28, 2025</td><td>Santa Barbara Channel, east channel, California</td></tr>
+        <tr><td>539</td><td>Pink-footed Shearwater</td><td>June 28, 2025</td><td>Santa Barbara Channel, east channel, California</td></tr>
+        <tr><td>538</td><td>Yellow-chevroned Parakeet</td><td>June 26, 2025</td><td>UCLA, Botanical Garden, California</td></tr>
+        <tr><td>537</td><td>Black-capped Vireo</td><td>May 26, 2025</td><td>Government Canyon State Natural Area, Texas</td></tr>
+        <tr><td>536</td><td>Golden-cheeked Warbler</td><td>May 25, 2025</td><td>Gillespie County, Texas</td></tr>
+        <tr><td>535</td><td>Rusty Blackbird</td><td>April 22, 2025</td><td>Maltby Lakes, Connecticut</td></tr>
+        <tr><td>534</td><td>Golden-crowned Sparrow</td><td>October 15, 2024</td><td>Charleston Slough/Coast Casey Forebay, California</td></tr>
+        <tr><td>533</td><td>Least Bittern</td><td>June 29, 2024</td><td>Montezuma National Wildlife Refuge, Wildlife Drive, New York</td></tr>
+        <tr><td>532</td><td>Great Shearwater</td><td>June 25, 2024</td><td>Cabot Strait, PAB - North Sydney, Offshore sightings, Newfoundland</td></tr>
+        <tr><td>531</td><td>Pink-footed Goose</td><td>June 21, 2024</td><td>MUN, Burton&#x27;s Pond, Newfoundland</td></tr>
+        <tr><td>530</td><td>Black-legged Kittiwake</td><td>June 19, 2024</td><td>Elliston, Puffin Island, Newfoundland</td></tr>
+        <tr><td>529</td><td>Razorbill</td><td>June 19, 2024</td><td>Bonavista, Cape Bonavista, Newfoundland</td></tr>
+        <tr><td>528</td><td>Atlantic Puffin</td><td>June 19, 2024</td><td>Bonavista, Cape Bonavista, Newfoundland</td></tr>
+        <tr><td>527</td><td>Yellow-bellied Flycatcher</td><td>June 13, 2024</td><td>Cape Breton Highlands National Park, Skyline Trail, Nova Scotia</td></tr>
+        <tr><td>526</td><td>White-winged Scoter</td><td>June 13, 2024</td><td>Victoria, Nova Scotia</td></tr>
+        <tr><td>525</td><td>Northern Gannet</td><td>June 11, 2024</td><td>Peggy&#x27;s Cove, Nova Scotia</td></tr>
+        <tr><td>524</td><td>Black Guillemot</td><td>June 10, 2024</td><td>Point Prim, Nova Scotia</td></tr>
+        <tr><td>523</td><td>Red Knot</td><td>May 4, 2024</td><td>Bolivar Flats Shorebird Sanctuary, Rettilon Rd, Texas</td></tr>
+        <tr><td>522</td><td>Seaside Sparrow</td><td>May 4, 2024</td><td>Yacht Basin Rd., Bolivar, Texas</td></tr>
+        <tr><td>521</td><td>Bay-breasted Warbler</td><td>May 4, 2024</td><td>High Island, Smith Oaks Sanctuary, Texas</td></tr>
+        <tr><td>520</td><td>Philadelphia Vireo</td><td>May 4, 2024</td><td>High Island, Smith Oaks Sanctuary, Texas</td></tr>
+        <tr><td>519</td><td>Cerulean Warbler</td><td>April 21, 2024</td><td>Houston, Texas</td></tr>
+        <tr><td>518</td><td>Blue-winged Warbler</td><td>March 25, 2024</td><td>High Island, Smith Oaks Sanctuary, Texas</td></tr>
+        <tr><td>517</td><td>Burrowing Parakeet</td><td>February 25, 2024</td><td>San Diego County, California</td></tr>
+        <tr><td>516</td><td>Rufous-crowned Sparrow</td><td>February 25, 2024</td><td>Tijuana River Valley, ranger station, California</td></tr>
+        <tr><td>515</td><td>California Gnatcatcher</td><td>February 25, 2024</td><td>Tijuana River Valley, ranger station, California</td></tr>
+        <tr><td>514</td><td>Thick-billed Kingbird</td><td>February 25, 2024</td><td>Tijuana River Valley, Smuggler&#x27;s Gulch, California</td></tr>
+        <tr><td>513</td><td>Ridgway&#x27;s Rail</td><td>February 25, 2024</td><td>Tijuana Slough National Wildlife Refuge, Visitor Center/North McCoy Trail, California</td></tr>
+        <tr><td>512</td><td>Cocos Booby</td><td>February 24, 2024</td><td>Lower Nine Mile Bank, California</td></tr>
+        <tr><td>511</td><td>Black-vented Shearwater</td><td>February 24, 2024</td><td>Off Mission Bay, California</td></tr>
+        <tr><td>510</td><td>Scripps&#x27;s Murrelet</td><td>February 24, 2024</td><td>Off Mission Bay, California</td></tr>
+        <tr><td>509</td><td>Common Murre</td><td>February 24, 2024</td><td>Off Mission Bay, California</td></tr>
+        <tr><td>508</td><td>Cassin&#x27;s Auklet</td><td>February 24, 2024</td><td>Off Mission Bay, California</td></tr>
+        <tr><td>507</td><td>Rhinoceros Auklet</td><td>February 24, 2024</td><td>Off Mission Bay, California</td></tr>
+        <tr><td>506</td><td>Parasitic Jaeger</td><td>February 24, 2024</td><td>Off Mission Bay, California</td></tr>
+        <tr><td>505</td><td>Surfbird</td><td>February 24, 2024</td><td>Mission Bay, entrance channel, California</td></tr>
+        <tr><td>504</td><td>Western Grebe</td><td>February 23, 2024</td><td>San Diego River mouth, California</td></tr>
+        <tr><td>503</td><td>Horned Grebe</td><td>February 23, 2024</td><td>San Diego River mouth, California</td></tr>
+        <tr><td>502</td><td>Grasshopper Sparrow</td><td>February 18, 2024</td><td>Houston, Texas</td></tr>
+        <tr><td>501</td><td>American Bittern</td><td>July 14, 2023</td><td>Crooked Lake, Minnesota</td></tr>
+        <tr><td>500</td><td>Northern Bobwhite</td><td>June 27, 2023</td><td>Mitchell County, North Carolina</td></tr>
+        <tr><td>499</td><td>Alder Flycatcher</td><td>June 24, 2023</td><td>Blue Ridge Pkwy, Graveyard Fields, North Carolina</td></tr>
+        <tr><td>498</td><td>Red-crowned Amazon</td><td>June 15, 2023</td><td>Los Angeles County, California</td></tr>
+        <tr><td>497</td><td>California Thrasher</td><td>June 15, 2023</td><td>Los Angeles County, California</td></tr>
+        <tr><td>496</td><td>Oak Titmouse</td><td>June 15, 2023</td><td>Pomona College, California</td></tr>
+        <tr><td>495</td><td>Allen&#x27;s Hummingbird</td><td>June 15, 2023</td><td>Pomona College, California</td></tr>
+        <tr><td>494</td><td>Grace&#x27;s Warbler</td><td>June 12, 2023</td><td>Coconino County, Arizona</td></tr>
+        <tr><td>493</td><td>Virginia&#x27;s Warbler</td><td>June 10, 2023</td><td>Canyon de Chelly National Monument, Inner Canyons, Arizona</td></tr>
+        <tr><td>492</td><td>Brown-crested Flycatcher</td><td>June 8, 2023</td><td>Maricopa County, Arizona</td></tr>
+        <tr><td>491</td><td>Sagebrush Sparrow</td><td>March 19, 2023</td><td>El Malpais National Monument, New Mexico</td></tr>
+        <tr><td>490</td><td>Pinyon Jay</td><td>March 15, 2023</td><td>Capulin, New Mexico</td></tr>
+        <tr><td>489</td><td>Barred Owl</td><td>February 25, 2023</td><td>Brazos Bend State Park, Texas</td></tr>
+        <tr><td>488</td><td>Wilson&#x27;s Snipe</td><td>February 25, 2023</td><td>Brazos Bend State Park, Texas</td></tr>
+        <tr><td>487</td><td>Pomarine Jaeger</td><td>December 20, 2022</td><td>Bolivar Flats Shorebird Sanctuary, Texas</td></tr>
+        <tr><td>486</td><td>Black Scoter</td><td>December 20, 2022</td><td>Bolivar Flats Shorebird Sanctuary, Texas</td></tr>
+        <tr><td>485</td><td>LeConte&#x27;s Sparrow</td><td>December 20, 2022</td><td>Bolivar Flats Shorebird Sanctuary, Texas</td></tr>
+        <tr><td>484</td><td>Lesser Black-backed Gull</td><td>December 20, 2022</td><td>Bolivar Flats Shorebird Sanctuary, Texas</td></tr>
+        <tr><td>483</td><td>Virginia Rail</td><td>October 5, 2022</td><td>Brazoria County, Texas</td></tr>
+        <tr><td>482</td><td>Canada Warbler</td><td>July 13, 2022</td><td>Cascade River State Park, Minnesota</td></tr>
+        <tr><td>481</td><td>Mourning Warbler</td><td>July 12, 2022</td><td>Cook County, Minnesota</td></tr>
+        <tr><td>480</td><td>Sage Thrasher</td><td>July 1, 2022</td><td>Sanders County, Montana</td></tr>
+        <tr><td>479</td><td>Bobolink</td><td>July 1, 2022</td><td>Flathead County, Montana</td></tr>
+        <tr><td>478</td><td>Gray Partridge</td><td>June 29, 2022</td><td>Del Bonita to about Halfway to Milk River, Alberta</td></tr>
+        <tr><td>477</td><td>American Wigeon</td><td>June 29, 2022</td><td>Waterton Lakes National Park, Buffalo Paddock, Alberta</td></tr>
+        <tr><td>476</td><td>Northern Pygmy-Owl</td><td>June 27, 2022</td><td>Waterton Lakes National Park, Waterton, Alberta</td></tr>
+        <tr><td>475</td><td>Blackpoll Warbler</td><td>June 24, 2022</td><td>Jasper National Park, Maligne Lake, Alberta</td></tr>
+        <tr><td>474</td><td>Boreal Chickadee</td><td>June 24, 2022</td><td>Jasper National Park, Maligne Lake, Alberta</td></tr>
+        <tr><td>473</td><td>Red-necked Grebe</td><td>June 23, 2022</td><td>Jasper National Park, Lake Annette, Alberta</td></tr>
+        <tr><td>472</td><td>White-winged Crossbill</td><td>June 19, 2022</td><td>Yoho National Park, Wapta Falls Trail, British Columbia</td></tr>
+        <tr><td>471</td><td>Fox Sparrow</td><td>June 18, 2022</td><td>Banff National Park, Moraine Lake, Alberta</td></tr>
+        <tr><td>470</td><td>Hammond&#x27;s Flycatcher</td><td>June 17, 2022</td><td>Banff National Park, Johnston Canyon, Alberta</td></tr>
+        <tr><td>469</td><td>Townsend&#x27;s Warbler</td><td>June 16, 2022</td><td>Banff National Park, Sulphur Mountain Gondola Summit, Alberta</td></tr>
+        <tr><td>468</td><td>Pine Grosbeak</td><td>June 16, 2022</td><td>Banff National Park, Sulphur Mountain Gondola Summit, Alberta</td></tr>
+        <tr><td>467</td><td>American Goshawk</td><td>June 16, 2022</td><td>Banff National Park, Sulphur Mountain Gondola Summit, Alberta</td></tr>
+        <tr><td>466</td><td>Purple Finch</td><td>June 16, 2022</td><td>Banff, Alberta</td></tr>
+        <tr><td>465</td><td>Dusky Flycatcher</td><td>June 16, 2022</td><td>Banff National Park, Gondola Area, Alberta</td></tr>
+        <tr><td>464</td><td>Willow Flycatcher</td><td>June 15, 2022</td><td>East Kootenay, British Columbia</td></tr>
+        <tr><td>463</td><td>Vaux&#x27;s Swift</td><td>June 15, 2022</td><td>Spokane County, Washington</td></tr>
+        <tr><td>462</td><td>Red Crossbill</td><td>June 15, 2022</td><td>Spokane County, Washington</td></tr>
+        <tr><td>461</td><td>Red-cockaded Woodpecker</td><td>June 13, 2022</td><td>W.G. Jones State Forest, Texas</td></tr>
+        <tr><td>460</td><td>White-rumped Sandpiper</td><td>May 30, 2022</td><td>Brazoria National Wildlife Refuge, Texas</td></tr>
+        <tr><td>459</td><td>Red-throated Loon</td><td>April 30, 2022</td><td>Upper New York Bay, Brooklyn, New York</td></tr>
+        <tr><td>458</td><td>American Black Duck</td><td>April 30, 2022</td><td>The Battery, Manhattan, New York</td></tr>
+        <tr><td>457</td><td>Purple Gallinule</td><td>April 15, 2022</td><td>Anahuac National Wildlife Refuge, Texas</td></tr>
+        <tr><td>456</td><td>Pectoral Sandpiper</td><td>April 15, 2022</td><td>Chambers County, Texas</td></tr>
+        <tr><td>455</td><td>Buff-breasted Sandpiper</td><td>April 15, 2022</td><td>Chambers County, Texas</td></tr>
+        <tr><td>454</td><td>Stilt Sandpiper</td><td>April 15, 2022</td><td>Chambers County, Texas</td></tr>
+        <tr><td>453</td><td>Upland Sandpiper</td><td>April 15, 2022</td><td>Chambers County, Texas</td></tr>
+        <tr><td>452</td><td>Painted Bunting</td><td>April 15, 2022</td><td>High Island, Smith Oaks Sanctuary, Texas</td></tr>
+        <tr><td>451</td><td>Scarlet Tanager</td><td>April 15, 2022</td><td>High Island, Smith Oaks Sanctuary, Texas</td></tr>
+        <tr><td>450</td><td>Kentucky Warbler</td><td>April 15, 2022</td><td>High Island, Smith Oaks Sanctuary, Texas</td></tr>
+        <tr><td>449</td><td>Swainson&#x27;s Warbler</td><td>April 15, 2022</td><td>High Island, Smith Oaks Sanctuary, Texas</td></tr>
+        <tr><td>448</td><td>Northern Waterthrush</td><td>April 15, 2022</td><td>High Island, Smith Oaks Sanctuary, Texas</td></tr>
+        <tr><td>447</td><td>Orchard Oriole</td><td>April 15, 2022</td><td>High Island, Smith Oaks Sanctuary, Texas</td></tr>
+        <tr><td>446</td><td>Gray-cheeked Thrush</td><td>April 15, 2022</td><td>High Island, Smith Oaks Sanctuary, Texas</td></tr>
+        <tr><td>445</td><td>Yellow-throated Vireo</td><td>April 15, 2022</td><td>High Island, Smith Oaks Sanctuary, Texas</td></tr>
+        <tr><td>444</td><td>Black-billed Cuckoo</td><td>April 15, 2022</td><td>High Island, Smith Oaks Sanctuary, Texas</td></tr>
+        <tr><td>443</td><td>Prairie Warbler</td><td>March 16, 2022</td><td>Lovers Key State Park, Florida</td></tr>
+        <tr><td>442</td><td>Magnificent Frigatebird</td><td>March 16, 2022</td><td>Lovers Key State Park, Florida</td></tr>
+        <tr><td>441</td><td>Fulvous Whistling-Duck</td><td>March 13, 2022</td><td>Anahuac National Wildlife Refuge, Texas</td></tr>
+        <tr><td>440</td><td>American Golden-Plover</td><td>March 13, 2022</td><td>Fort Travis Seashore Park, Texas</td></tr>
+        <tr><td>439</td><td>Least Sandpiper</td><td>March 13, 2022</td><td>Bolivar Flats Shorebird Sanctuary, Texas</td></tr>
+        <tr><td>438</td><td>Piping Plover</td><td>March 13, 2022</td><td>Bolivar Flats Shorebird Sanctuary, Texas</td></tr>
+        <tr><td>437</td><td>Yellow-throated Warbler</td><td>March 13, 2022</td><td>High Island, Smith Oaks Sanctuary, Texas</td></tr>
+        <tr><td>436</td><td>Prothonotary Warbler</td><td>March 13, 2022</td><td>High Island, Smith Oaks Sanctuary, Texas</td></tr>
+        <tr><td>435</td><td>Louisiana Waterthrush</td><td>March 13, 2022</td><td>High Island, Smith Oaks Sanctuary, Texas</td></tr>
+        <tr><td>434</td><td>Short-eared Owl</td><td>March 13, 2022</td><td>High Island, Smith Oaks Sanctuary, Texas</td></tr>
+        <tr><td>433</td><td>Sora</td><td>March 13, 2022</td><td>High Island, Smith Oaks Sanctuary, Texas</td></tr>
+        <tr><td>432</td><td>Bufflehead</td><td>February 20, 2022</td><td>Texas City Bay Street Pk, Texas</td></tr>
+        <tr><td>431</td><td>Iceland Gull</td><td>February 20, 2022</td><td>Bayshore Park, Texas</td></tr>
+        <tr><td>430</td><td>Winter Wren</td><td>December 27, 2021</td><td>Countryside Park, Minnesota</td></tr>
+        <tr><td>429</td><td>American Tree Sparrow</td><td>December 20, 2021</td><td>Minnesota Valley National Wildlife Refuge, Old Cedar Ave. Bridge, Minnesota</td></tr>
+        <tr><td>428</td><td>Rough-legged Hawk</td><td>December 20, 2021</td><td>Minnesota Valley National Wildlife Refuge, Old Cedar Ave. Bridge, Minnesota</td></tr>
+        <tr><td>427</td><td>Merlin</td><td>December 20, 2021</td><td>Countryside Park, Minnesota</td></tr>
+        <tr><td>426</td><td>Chestnut Munia</td><td>November 26, 2021</td><td>Iolani Palace, Hawaiʻi</td></tr>
+        <tr><td>425</td><td>Rose-ringed Parakeet</td><td>November 26, 2021</td><td>Iolani Palace, Hawaiʻi</td></tr>
+        <tr><td>424</td><td>Chinese Hwamei</td><td>November 25, 2021</td><td>Hawaii County, Hawaiʻi</td></tr>
+        <tr><td>423</td><td>Red Avadavat</td><td>November 25, 2021</td><td>Onomea Bay, Falls, rainforest, and road, Hawaiʻi</td></tr>
+        <tr><td>422</td><td>Iiwi</td><td>November 24, 2021</td><td>Hawai&#x27;i Volcanoes National Park, Hawaiʻi</td></tr>
+        <tr><td>421</td><td>Apapane</td><td>November 24, 2021</td><td>Hawai&#x27;i Volcanoes National Park, Hawaiʻi</td></tr>
+        <tr><td>420</td><td>Hawaiian Goose</td><td>November 24, 2021</td><td>Hawai&#x27;i Volcanoes National Park, Hawaiʻi</td></tr>
+        <tr><td>419</td><td>Lavender Waxbill</td><td>November 23, 2021</td><td>Hawaii County, Hawaiʻi</td></tr>
+        <tr><td>418</td><td>African Silverbill</td><td>November 23, 2021</td><td>Kaloko-Honokōhau National Historical Park, ʻAimakapā Pond, Hawaiʻi</td></tr>
+        <tr><td>417</td><td>Yellow-billed Cardinal</td><td>November 23, 2021</td><td>Kona International Airport, Hawaiʻi</td></tr>
+        <tr><td>416</td><td>Saffron Finch</td><td>November 22, 2021</td><td>Diamond Head Crater Park, Hawaiʻi</td></tr>
+        <tr><td>415</td><td>Yellow-fronted Canary</td><td>November 22, 2021</td><td>Diamond Head Crater Park, Hawaiʻi</td></tr>
+        <tr><td>414</td><td>White-rumped Shama</td><td>November 22, 2021</td><td>Diamond Head Crater Park, Hawaiʻi</td></tr>
+        <tr><td>413</td><td>Red-billed Leiothrix</td><td>November 22, 2021</td><td>Diamond Head Crater Park, Hawaiʻi</td></tr>
+        <tr><td>412</td><td>Japanese Bush Warbler</td><td>November 22, 2021</td><td>Diamond Head Crater Park, Hawaiʻi</td></tr>
+        <tr><td>411</td><td>Red-whiskered Bulbul</td><td>November 22, 2021</td><td>Kapiolani Park, Hawaiʻi</td></tr>
+        <tr><td>410</td><td>Common Waxbill</td><td>November 21, 2021</td><td>Waikiki, Hawaiʻi</td></tr>
+        <tr><td>409</td><td>Java Sparrow</td><td>November 21, 2021</td><td>Waikiki, Hawaiʻi</td></tr>
+        <tr><td>408</td><td>Common Myna</td><td>November 21, 2021</td><td>Waikiki, Hawaiʻi</td></tr>
+        <tr><td>407</td><td>Warbling White-eye</td><td>November 21, 2021</td><td>Waikiki, Hawaiʻi</td></tr>
+        <tr><td>406</td><td>Pacific Golden-Plover</td><td>November 21, 2021</td><td>Waikiki, Hawaiʻi</td></tr>
+        <tr><td>405</td><td>Zebra Dove</td><td>November 21, 2021</td><td>Waikiki, Hawaiʻi</td></tr>
+        <tr><td>404</td><td>Spotted Dove</td><td>November 21, 2021</td><td>Waikiki, Hawaiʻi</td></tr>
+        <tr><td>403</td><td>Red-crested Cardinal</td><td>November 21, 2021</td><td>Waikiki, Hawaiʻi</td></tr>
+        <tr><td>402</td><td>Blue-billed White-Tern</td><td>November 21, 2021</td><td>Waikiki, Hawaiʻi</td></tr>
+        <tr><td>401</td><td>Pacific Loon</td><td>November 20, 2021</td><td>Ballona Wetlands Ecological Reserve, California</td></tr>
+        <tr><td>400</td><td>Eared Grebe</td><td>November 20, 2021</td><td>Ballona Wetlands Ecological Reserve, California</td></tr>
+        <tr><td>399</td><td>Elegant Tern</td><td>November 20, 2021</td><td>Ballona Wetlands Ecological Reserve, California</td></tr>
+        <tr><td>398</td><td>Brown Booby</td><td>October 17, 2021</td><td>Baytown Nature Center, Texas</td></tr>
+        <tr><td>397</td><td>Yellow-billed Cuckoo</td><td>September 6, 2021</td><td>Stephen F. Austin State Park, Texas</td></tr>
+        <tr><td>396</td><td>Cape May Warbler</td><td>July 1, 2021</td><td>Crooked Lake, Minnesota</td></tr>
+        <tr><td>395</td><td>Black-backed Woodpecker</td><td>July 1, 2021</td><td>Crooked Lake, Minnesota</td></tr>
+        <tr><td>394</td><td>Bushtit</td><td>June 23, 2021</td><td>Colorado National Monument, Colorado</td></tr>
+        <tr><td>393</td><td>Plumbeous Vireo</td><td>June 21, 2021</td><td>Black Canyon of the Gunnison National Park, South Rim, Colorado</td></tr>
+        <tr><td>392</td><td>American Three-toed Woodpecker</td><td>June 19, 2021</td><td>Rocky Mountain National Park, Coyote Valley Trail, Colorado</td></tr>
+        <tr><td>391</td><td>Black-headed Grosbeak</td><td>June 18, 2021</td><td>Larimer County, Colorado</td></tr>
+        <tr><td>390</td><td>MacGillivray&#x27;s Warbler</td><td>June 18, 2021</td><td>Cowpoke Corral Horseride up mountain, Colorado</td></tr>
+        <tr><td>389</td><td>Band-tailed Pigeon</td><td>June 18, 2021</td><td>Larimer County, Colorado</td></tr>
+        <tr><td>388</td><td>Brown-capped Rosy-Finch</td><td>June 17, 2021</td><td>Rocky Mountain National Park, Trail Ridge Rd, Lava Cliffs, Colorado</td></tr>
+        <tr><td>387</td><td>Western Marsh Wren</td><td>June 17, 2021</td><td>Rocky Mountain National Park, Moraine Park, Colorado</td></tr>
+        <tr><td>386</td><td>American Dipper</td><td>June 14, 2021</td><td>Mt. Blue Sky, Summit Lake, Colorado</td></tr>
+        <tr><td>385</td><td>Yellow-breasted Chat</td><td>June 11, 2021</td><td>Duke Lake+Golden Bike Park Confluence/area, Colorado</td></tr>
+        <tr><td>384</td><td>Western Warbling Vireo</td><td>June 11, 2021</td><td>Duke Lake+Golden Bike Park Confluence/area, Colorado</td></tr>
+        <tr><td>383</td><td>Budgerigar</td><td>May 30, 2021</td><td>Houston, Texas</td></tr>
+        <tr><td>382</td><td>Muscovy Duck</td><td>May 2, 2021</td><td>Hermann Park, Texas</td></tr>
+        <tr><td>381</td><td>Magnolia Warbler</td><td>April 28, 2021</td><td>Houston, Texas</td></tr>
+        <tr><td>380</td><td>Egyptian Goose</td><td>April 27, 2021</td><td>Houston, Texas</td></tr>
+        <tr><td>379</td><td>Acadian Flycatcher</td><td>April 26, 2021</td><td>Houston, Texas</td></tr>
+        <tr><td>378</td><td>American Barn Owl</td><td>April 21, 2021</td><td>SpringSpirit, Texas</td></tr>
+        <tr><td>377</td><td>Blue Grosbeak</td><td>April 18, 2021</td><td>Houston, Texas</td></tr>
+        <tr><td>376</td><td>Chestnut-sided Warbler</td><td>April 18, 2021</td><td>Houston, Texas</td></tr>
+        <tr><td>375</td><td>Western Kingbird</td><td>April 18, 2021</td><td>Houston, Texas</td></tr>
+        <tr><td>374</td><td>Swainson&#x27;s Hawk</td><td>April 18, 2021</td><td>Houston, Texas</td></tr>
+        <tr><td>373</td><td>Worm-eating Warbler</td><td>April 15, 2021</td><td>Houston, Texas</td></tr>
+        <tr><td>372</td><td>Common Nighthawk</td><td>April 13, 2021</td><td>Houston, Texas</td></tr>
+        <tr><td>371</td><td>Mississippi Kite</td><td>April 10, 2021</td><td>Houston, Texas</td></tr>
+        <tr><td>370</td><td>Tennessee Warbler</td><td>April 10, 2021</td><td>Houston, Texas</td></tr>
+        <tr><td>369</td><td>Black-throated Green Warbler</td><td>April 8, 2021</td><td>Houston, Texas</td></tr>
+        <tr><td>368</td><td>Greater Scaup</td><td>April 4, 2021</td><td>Pelican Island, Texas</td></tr>
+        <tr><td>367</td><td>Bank Swallow</td><td>April 4, 2021</td><td>Driving to Galveston, Galveston County, Texas</td></tr>
+        <tr><td>366</td><td>Least Tern</td><td>April 4, 2021</td><td>Driving to Galveston, Galveston County, Texas</td></tr>
+        <tr><td>365</td><td>Saltmarsh Willet</td><td>April 4, 2021</td><td>Driving to Galveston, Galveston County, Texas</td></tr>
+        <tr><td>364</td><td>Northern Parula</td><td>March 28, 2021</td><td>Baytown Nature Center, Texas</td></tr>
+        <tr><td>363</td><td>Eastern Bluebird</td><td>March 28, 2021</td><td>Baytown Nature Center, Texas</td></tr>
+        <tr><td>362</td><td>Clapper Rail</td><td>March 28, 2021</td><td>Baytown Nature Center, Texas</td></tr>
+        <tr><td>361</td><td>Broad-winged Hawk</td><td>March 27, 2021</td><td>Houston, Texas</td></tr>
+        <tr><td>360</td><td>Hooded Warbler</td><td>March 22, 2021</td><td>Houston, Texas</td></tr>
+        <tr><td>359</td><td>Mexican Duck</td><td>March 21, 2021</td><td>Dona Ana County, New Mexico</td></tr>
+        <tr><td>358</td><td>Olive Warbler</td><td>March 20, 2021</td><td>Chiricahua National Park, Arizona</td></tr>
+        <tr><td>357</td><td>Juniper Titmouse</td><td>March 20, 2021</td><td>Chiricahua National Park, Arizona</td></tr>
+        <tr><td>356</td><td>Mexican Chickadee</td><td>March 20, 2021</td><td>Chiricahua National Park, Arizona</td></tr>
+        <tr><td>355</td><td>Hutton&#x27;s Vireo</td><td>March 20, 2021</td><td>Chiricahua National Park, Arizona</td></tr>
+        <tr><td>354</td><td>Arizona Woodpecker</td><td>March 20, 2021</td><td>Chiricahua National Park, Arizona</td></tr>
+        <tr><td>353</td><td>Bullock&#x27;s Oriole</td><td>March 20, 2021</td><td>Pima County, Arizona</td></tr>
+        <tr><td>352</td><td>Rufous Hummingbird</td><td>March 20, 2021</td><td>Pima County, Arizona</td></tr>
+        <tr><td>351</td><td>Crissal Thrasher</td><td>March 19, 2021</td><td>Organ Pipe Cactus National Monument, Arizona</td></tr>
+        <tr><td>350</td><td>Bendire&#x27;s Thrasher</td><td>March 19, 2021</td><td>Organ Pipe Cactus National Monument, Arizona</td></tr>
+        <tr><td>349</td><td>Rock Wren</td><td>March 19, 2021</td><td>Organ Pipe Cactus National Monument, Arizona</td></tr>
+        <tr><td>348</td><td>Scott&#x27;s Oriole</td><td>March 19, 2021</td><td>Pima County, Arizona</td></tr>
+        <tr><td>347</td><td>Cassin&#x27;s Kingbird</td><td>March 19, 2021</td><td>Pima County, Arizona</td></tr>
+        <tr><td>346</td><td>Ash-throated Flycatcher</td><td>March 19, 2021</td><td>Pima County, Arizona</td></tr>
+        <tr><td>345</td><td>Zone-tailed Hawk</td><td>March 19, 2021</td><td>Pima County, Arizona</td></tr>
+        <tr><td>344</td><td>Painted Whitestart</td><td>March 18, 2021</td><td>Mt. Lemmon, Summerhaven, Arizona</td></tr>
+        <tr><td>343</td><td>Pygmy Nuthatch</td><td>March 18, 2021</td><td>Mt. Lemmon, Summerhaven, Arizona</td></tr>
+        <tr><td>342</td><td>Cassin&#x27;s Vireo</td><td>March 18, 2021</td><td>Mt. Lemmon, Summerhaven, Arizona</td></tr>
+        <tr><td>341</td><td>Red-naped Sapsucker</td><td>March 18, 2021</td><td>Mt. Lemmon, Summerhaven, Arizona</td></tr>
+        <tr><td>340</td><td>Yellow-eyed Junco</td><td>March 18, 2021</td><td>Mt. Lemmon, San Pedro Vista, Arizona</td></tr>
+        <tr><td>339</td><td>Hooded Oriole</td><td>March 17, 2021</td><td>Saguaro National Park, West, Tucson Mountains Unit, Arizona</td></tr>
+        <tr><td>338</td><td>Canyon Wren</td><td>March 17, 2021</td><td>Saguaro National Park, West, Tucson Mountains Unit, Arizona</td></tr>
+        <tr><td>337</td><td>Costa&#x27;s Hummingbird</td><td>March 17, 2021</td><td>Pima County, Arizona</td></tr>
+        <tr><td>336</td><td>Lark Sparrow</td><td>March 16, 2021</td><td>Saguaro National Park, East, Cactus Forest Dr Loop, Arizona</td></tr>
+        <tr><td>335</td><td>Black-throated Sparrow</td><td>March 16, 2021</td><td>Saguaro National Park, East, Cactus Forest Dr Loop, Arizona</td></tr>
+        <tr><td>334</td><td>Black-chinned Sparrow</td><td>March 16, 2021</td><td>Saguaro National Park, East, Cactus Forest Dr Loop, Arizona</td></tr>
+        <tr><td>333</td><td>Rufous-winged Sparrow</td><td>March 16, 2021</td><td>Saguaro National Park, East, Cactus Forest Dr Loop, Arizona</td></tr>
+        <tr><td>332</td><td>Gilded Flicker</td><td>March 16, 2021</td><td>Saguaro National Park, East, Rincon Mountain Visitor Center, Arizona</td></tr>
+        <tr><td>331</td><td>Abert&#x27;s Towhee</td><td>March 16, 2021</td><td>Pima County, Arizona</td></tr>
+        <tr><td>330</td><td>Black-tailed Gnatcatcher</td><td>March 16, 2021</td><td>Pima County, Arizona</td></tr>
+        <tr><td>329</td><td>Gila Woodpecker</td><td>March 16, 2021</td><td>Pima County, Arizona</td></tr>
+        <tr><td>328</td><td>Broad-billed Hummingbird</td><td>March 16, 2021</td><td>Pima County, Arizona</td></tr>
+        <tr><td>327</td><td>Black-chinned Hummingbird</td><td>March 16, 2021</td><td>Pima County, Arizona</td></tr>
+        <tr><td>326</td><td>Townsend&#x27;s Solitaire</td><td>March 15, 2021</td><td>Gila Cliff Dwellings National Monument, New Mexico</td></tr>
+        <tr><td>325</td><td>Western Bluebird</td><td>March 15, 2021</td><td>Gila Cliff Dwellings National Monument, New Mexico</td></tr>
+        <tr><td>324</td><td>Ruddy Duck</td><td>March 15, 2021</td><td>Gila National Forest, Lake Roberts, New Mexico</td></tr>
+        <tr><td>323</td><td>Lucy&#x27;s Warbler</td><td>March 15, 2021</td><td>Mimbres Cultural Heritage Site, New Mexico</td></tr>
+        <tr><td>322</td><td>Bridled Titmouse</td><td>March 15, 2021</td><td>Mimbres Cultural Heritage Site, New Mexico</td></tr>
+        <tr><td>321</td><td>Common Black Hawk</td><td>March 15, 2021</td><td>Mimbres Cultural Heritage Site, New Mexico</td></tr>
+        <tr><td>320</td><td>Canyon Towhee</td><td>March 15, 2021</td><td>Deming, New Mexico</td></tr>
+        <tr><td>319</td><td>Curve-billed Thrasher</td><td>March 15, 2021</td><td>Deming, New Mexico</td></tr>
+        <tr><td>318</td><td>Brewer&#x27;s Sparrow</td><td>March 14, 2021</td><td>White Sands National Park, Visitor Center, New Mexico</td></tr>
+        <tr><td>317</td><td>Chihuahuan Meadowlark</td><td>March 13, 2021</td><td>E Second St and Pecos River Crossing, New Mexico</td></tr>
+        <tr><td>316</td><td>Vesper Sparrow</td><td>March 13, 2021</td><td>Yoakum County, Texas</td></tr>
+        <tr><td>315</td><td>Chestnut-collared Longspur</td><td>March 13, 2021</td><td>Yoakum County, Texas</td></tr>
+        <tr><td>314</td><td>Lark Bunting</td><td>March 13, 2021</td><td>Brownfield, TX, Texas</td></tr>
+        <tr><td>313</td><td>Thick-billed Longspur</td><td>March 13, 2021</td><td>Brownfield, TX, Texas</td></tr>
+        <tr><td>312</td><td>Horned Lark</td><td>March 13, 2021</td><td>Brownfield, TX, Texas</td></tr>
+        <tr><td>311</td><td>Ferruginous Hawk</td><td>March 13, 2021</td><td>Brownfield, TX, Texas</td></tr>
+        <tr><td>310</td><td>Prairie Falcon</td><td>March 13, 2021</td><td>US-87 Lamesa, Texas</td></tr>
+        <tr><td>309</td><td>Bewick&#x27;s Wren</td><td>March 13, 2021</td><td>Llano, Texas</td></tr>
+        <tr><td>308</td><td>White-eyed Vireo</td><td>March 8, 2021</td><td>Houston, Texas</td></tr>
+        <tr><td>307</td><td>Mitred Parakeet</td><td>March 3, 2021</td><td>Houston, Texas</td></tr>
+        <tr><td>306</td><td>American Pipit</td><td>February 24, 2021</td><td>Houston, Texas</td></tr>
+        <tr><td>305</td><td>Spotted Sandpiper</td><td>February 23, 2021</td><td>Houston, Texas</td></tr>
+        <tr><td>304</td><td>Field Sparrow</td><td>February 23, 2021</td><td>Houston, Texas</td></tr>
+        <tr><td>303</td><td>Brown Thrasher</td><td>January 25, 2021</td><td>Houston, Texas</td></tr>
+        <tr><td>302</td><td>King Rail</td><td>January 18, 2021</td><td>Sheldon Lake State Park, Texas</td></tr>
+        <tr><td>301</td><td>Greater White-fronted Goose</td><td>January 18, 2021</td><td>Sheldon Lake State Park, Texas</td></tr>
+        <tr><td>300</td><td>Tufted Titmouse</td><td>January 1, 2021</td><td>Houston, Texas</td></tr>
+        <tr><td>299</td><td>Scaly-breasted Munia</td><td>December 29, 2020</td><td>Houston, Texas</td></tr>
+        <tr><td>298</td><td>Blue-headed Vireo</td><td>December 20, 2020</td><td>Houston, Texas</td></tr>
+        <tr><td>297</td><td>Brown-headed Nuthatch</td><td>December 7, 2020</td><td>Old Time Christmas Tree Farm, Texas</td></tr>
+        <tr><td>296</td><td>Canvasback</td><td>December 7, 2020</td><td>Old Time Christmas Tree Farm, Texas</td></tr>
+        <tr><td>295</td><td>Pyrrhuloxia</td><td>November 29, 2020</td><td>Palo Alto Battlefield National Historical Park, Texas</td></tr>
+        <tr><td>294</td><td>Eastern Meadowlark</td><td>November 29, 2020</td><td>Palo Alto Battlefield National Historical Park, Texas</td></tr>
+        <tr><td>293</td><td>Lincoln&#x27;s Sparrow</td><td>November 29, 2020</td><td>Palo Alto Battlefield National Historical Park, Texas</td></tr>
+        <tr><td>292</td><td>Olive Sparrow</td><td>November 29, 2020</td><td>Palo Alto Battlefield National Historical Park, Texas</td></tr>
+        <tr><td>291</td><td>Cassin&#x27;s Sparrow</td><td>November 29, 2020</td><td>Palo Alto Battlefield National Historical Park, Texas</td></tr>
+        <tr><td>290</td><td>Sedge Wren</td><td>November 29, 2020</td><td>Palo Alto Battlefield National Historical Park, Texas</td></tr>
+        <tr><td>289</td><td>White-tailed Hawk</td><td>November 29, 2020</td><td>Palo Alto Battlefield National Historical Park, Texas</td></tr>
+        <tr><td>288</td><td>Marbled Godwit</td><td>November 29, 2020</td><td>Laguna Atascosa National Wildlife Refuge, Bahia Grande Unit, Texas</td></tr>
+        <tr><td>287</td><td>Aplomado Falcon</td><td>November 29, 2020</td><td>South Padre Is., Queen Isabella causeway east end, Texas</td></tr>
+        <tr><td>286</td><td>Franklin&#x27;s Gull</td><td>November 28, 2020</td><td>Long Island Village area, Texas</td></tr>
+        <tr><td>285</td><td>Black-throated Gray Warbler</td><td>November 28, 2020</td><td>Bentsen-Rio Grande Valley State Park, Texas</td></tr>
+        <tr><td>284</td><td>Nashville Warbler</td><td>November 28, 2020</td><td>Bentsen-Rio Grande Valley State Park, Texas</td></tr>
+        <tr><td>283</td><td>Altamira Oriole</td><td>November 28, 2020</td><td>Bentsen-Rio Grande Valley State Park, Texas</td></tr>
+        <tr><td>282</td><td>Clay-colored Thrush</td><td>November 28, 2020</td><td>Bentsen-Rio Grande Valley State Park, Texas</td></tr>
+        <tr><td>281</td><td>Long-billed Thrasher</td><td>November 28, 2020</td><td>Bentsen-Rio Grande Valley State Park, Texas</td></tr>
+        <tr><td>280</td><td>Verdin</td><td>November 28, 2020</td><td>Bentsen-Rio Grande Valley State Park, Texas</td></tr>
+        <tr><td>279</td><td>Vermilion Flycatcher</td><td>November 28, 2020</td><td>Bentsen-Rio Grande Valley State Park, Texas</td></tr>
+        <tr><td>278</td><td>Black Phoebe</td><td>November 28, 2020</td><td>Bentsen-Rio Grande Valley State Park, Texas</td></tr>
+        <tr><td>277</td><td>Green Parakeet</td><td>November 28, 2020</td><td>Bentsen-Rio Grande Valley State Park, Texas</td></tr>
+        <tr><td>276</td><td>Ladder-backed Woodpecker</td><td>November 28, 2020</td><td>Bentsen-Rio Grande Valley State Park, Texas</td></tr>
+        <tr><td>275</td><td>Buff-bellied Hummingbird</td><td>November 28, 2020</td><td>Bentsen-Rio Grande Valley State Park, Texas</td></tr>
+        <tr><td>274</td><td>Common Ground Dove</td><td>November 28, 2020</td><td>Bentsen-Rio Grande Valley State Park, Texas</td></tr>
+        <tr><td>273</td><td>Inca Dove</td><td>November 28, 2020</td><td>Bentsen-Rio Grande Valley State Park, Texas</td></tr>
+        <tr><td>272</td><td>Green-winged Teal</td><td>November 28, 2020</td><td>Bentsen-Rio Grande Valley State Park, Texas</td></tr>
+        <tr><td>271</td><td>Gadwall</td><td>November 28, 2020</td><td>Bentsen-Rio Grande Valley State Park, Texas</td></tr>
+        <tr><td>270</td><td>Northern Shoveler</td><td>November 28, 2020</td><td>Bentsen-Rio Grande Valley State Park, Texas</td></tr>
+        <tr><td>269</td><td>Cinnamon Teal</td><td>November 28, 2020</td><td>Bentsen-Rio Grande Valley State Park, Texas</td></tr>
+        <tr><td>268</td><td>Least Grebe</td><td>November 28, 2020</td><td>TX48, Bahia Grande - Brownsville ship channel Canal area, Texas</td></tr>
+        <tr><td>267</td><td>Long-billed Curlew</td><td>November 28, 2020</td><td>TX48, Bahia Grande - Brownsville ship channel Canal area, Texas</td></tr>
+        <tr><td>266</td><td>Green Jay</td><td>November 28, 2020</td><td>Bentsen-Rio Grande Valley State Park, Texas</td></tr>
+        <tr><td>265</td><td>Couch&#x27;s Kingbird</td><td>November 28, 2020</td><td>Bentsen-Rio Grande Valley State Park, Texas</td></tr>
+        <tr><td>264</td><td>Plain Chachalaca</td><td>November 28, 2020</td><td>Bentsen-Rio Grande Valley State Park, Texas</td></tr>
+        <tr><td>263</td><td>Green Kingfisher</td><td>November 27, 2020</td><td>South Padre Is., Isla Blanca Park, Texas</td></tr>
+        <tr><td>262</td><td>Black Skimmer</td><td>November 27, 2020</td><td>Long Island Village area, Texas</td></tr>
+        <tr><td>261</td><td>Long-billed Dowitcher</td><td>November 27, 2020</td><td>Long Island Village area, Texas</td></tr>
+        <tr><td>260</td><td>Hudsonian Whimbrel</td><td>November 27, 2020</td><td>Long Island Village area, Texas</td></tr>
+        <tr><td>259</td><td>Great Kiskadee</td><td>November 26, 2020</td><td>Long Island Village area, Texas</td></tr>
+        <tr><td>258</td><td>Dunlin</td><td>November 26, 2020</td><td>Long Island Village area, Texas</td></tr>
+        <tr><td>257</td><td>Lesser Yellowlegs</td><td>November 26, 2020</td><td>Long Island Village area, Texas</td></tr>
+        <tr><td>256</td><td>Mangrove Yellow Warbler</td><td>November 26, 2020</td><td>Long Island Village area, Texas</td></tr>
+        <tr><td>255</td><td>Bronzed Cowbird</td><td>November 26, 2020</td><td>Long Island Village area, Texas</td></tr>
+        <tr><td>254</td><td>Gull-billed Tern</td><td>November 26, 2020</td><td>Long Island Village area, Texas</td></tr>
+        <tr><td>253</td><td>Chihuahuan Raven</td><td>November 26, 2020</td><td>Long Island Village area, Texas</td></tr>
+        <tr><td>252</td><td>Tropical Kingbird</td><td>November 26, 2020</td><td>Long Island Village area, Texas</td></tr>
+        <tr><td>251</td><td>Golden-fronted Woodpecker</td><td>November 26, 2020</td><td>Long Island Village area, Texas</td></tr>
+        <tr><td>250</td><td>White-tipped Dove</td><td>November 26, 2020</td><td>Long Island Village area, Texas</td></tr>
+        <tr><td>249</td><td>Harris&#x27;s Hawk</td><td>November 25, 2020</td><td>Orphanage Road Ponds, Texas</td></tr>
+        <tr><td>248</td><td>Sharp-shinned Hawk</td><td>October 8, 2020</td><td>Houston, Texas</td></tr>
+        <tr><td>247</td><td>Golden-crowned Kinglet</td><td>July 31, 2020</td><td>Voyageurs National Park, Ellsworth Rock Gardens, Minnesota</td></tr>
+        <tr><td>246</td><td>Spruce Grouse</td><td>July 26, 2020</td><td>Voyageurs National Park, Sullivan Bay Trail, Minnesota</td></tr>
+        <tr><td>245</td><td>Blackburnian Warbler</td><td>July 23, 2020</td><td>Voyageurs National Park, Anderson Bay, Minnesota</td></tr>
+        <tr><td>244</td><td>Hermit Thrush</td><td>July 22, 2020</td><td>Voyageurs National Park, Dryweed Island, Minnesota</td></tr>
+        <tr><td>243</td><td>Common Goldeneye</td><td>July 20, 2020</td><td>Crooked Lake, Minnesota</td></tr>
+        <tr><td>242</td><td>Pine Warbler</td><td>July 19, 2020</td><td>Crooked Lake, Minnesota</td></tr>
+        <tr><td>241</td><td>White-throated Sparrow</td><td>July 15, 2020</td><td>Aitkin, Minnesota</td></tr>
+        <tr><td>240</td><td>Yellow-bellied Sapsucker</td><td>July 5, 2020</td><td>Lake Rebecca Park Reserve, Minnesota</td></tr>
+        <tr><td>239</td><td>Eastern Marsh Wren</td><td>July 3, 2020</td><td>Wood Lake Nature Center, Minnesota</td></tr>
+        <tr><td>238</td><td>Swamp Sparrow</td><td>June 28, 2020</td><td>Wood Lake Nature Center, Minnesota</td></tr>
+        <tr><td>237</td><td>Eastern Warbling Vireo</td><td>June 28, 2020</td><td>Wood Lake Nature Center, Minnesota</td></tr>
+        <tr><td>236</td><td>Wood Thrush</td><td>June 24, 2020</td><td>Wood Lake Nature Center, Minnesota</td></tr>
+        <tr><td>235</td><td>Blue-gray Gnatcatcher</td><td>June 24, 2020</td><td>Hennepin County, Minnesota</td></tr>
+        <tr><td>234</td><td>Northern Yellow Warbler</td><td>June 23, 2020</td><td>Hennepin County, Minnesota</td></tr>
+        <tr><td>233</td><td>Red Junglefowl</td><td>April 18, 2020</td><td>Houston, Texas</td></tr>
+        <tr><td>232</td><td>Indigo Bunting</td><td>April 16, 2020</td><td>Houston, Texas</td></tr>
+        <tr><td>231</td><td>Cedar Waxwing</td><td>April 16, 2020</td><td>Houston, Texas</td></tr>
+        <tr><td>230</td><td>Great Crested Flycatcher</td><td>April 5, 2020</td><td>Houston, Texas</td></tr>
+        <tr><td>229</td><td>Eastern Towhee</td><td>March 16, 2020</td><td>Houston Arboretum and Nature Center, Texas</td></tr>
+        <tr><td>228</td><td>Red-vented Bulbul</td><td>March 13, 2020</td><td>Houston, Texas</td></tr>
+        <tr><td>227</td><td>Crested Caracara</td><td>January 19, 2020</td><td>Wimberley Fwy, Hays Co., Texas</td></tr>
+        <tr><td>226</td><td>Say&#x27;s Phoebe</td><td>November 28, 2019</td><td>Joshua Tree National Park, Oasis of Mara Nature Trail, California</td></tr>
+        <tr><td>225</td><td>Phainopepla</td><td>November 24, 2019</td><td>Red Rock Canyon National Conservation Area, Red Spring, Nevada</td></tr>
+        <tr><td>224</td><td>Gambel&#x27;s Quail</td><td>November 24, 2019</td><td>Red Rock Canyon National Conservation Area, Red Spring, Nevada</td></tr>
+        <tr><td>223</td><td>Western Meadowlark</td><td>June 28, 2019</td><td>Lower Klamath National Wildlife Refuge, California</td></tr>
+        <tr><td>222</td><td>White-tailed Kite</td><td>June 28, 2019</td><td>Lower Klamath National Wildlife Refuge, California</td></tr>
+        <tr><td>221</td><td>White-faced Ibis</td><td>June 28, 2019</td><td>Lower Klamath National Wildlife Refuge, California</td></tr>
+        <tr><td>220</td><td>Clark&#x27;s Grebe</td><td>June 28, 2019</td><td>Lower Klamath National Wildlife Refuge, California</td></tr>
+        <tr><td>219</td><td>Greater Yellowlegs</td><td>June 28, 2019</td><td>Lower Klamath National Wildlife Refuge, California</td></tr>
+        <tr><td>218</td><td>Prairie Willet</td><td>June 28, 2019</td><td>Lower Klamath National Wildlife Refuge, California</td></tr>
+        <tr><td>217</td><td>Wilson&#x27;s Phalarope</td><td>June 28, 2019</td><td>Lower Klamath National Wildlife Refuge, California</td></tr>
+        <tr><td>216</td><td>American Avocet</td><td>June 28, 2019</td><td>Lower Klamath National Wildlife Refuge, California</td></tr>
+        <tr><td>215</td><td>White-throated Swift</td><td>June 28, 2019</td><td>Lower Klamath National Wildlife Refuge, California</td></tr>
+        <tr><td>214</td><td>Lesser Scaup</td><td>June 28, 2019</td><td>Lower Klamath National Wildlife Refuge, California</td></tr>
+        <tr><td>213</td><td>Snow Goose</td><td>June 28, 2019</td><td>Lower Klamath National Wildlife Refuge, California</td></tr>
+        <tr><td>212</td><td>Cassin&#x27;s Finch</td><td>June 27, 2019</td><td>Crater Lake National Park, Rim Village, Oregon</td></tr>
+        <tr><td>211</td><td>Clark&#x27;s Nutcracker</td><td>June 27, 2019</td><td>Crater Lake National Park, Rim Village, Oregon</td></tr>
+        <tr><td>210</td><td>Brown Creeper</td><td>June 26, 2019</td><td>Jedediah Smith Redwoods State Park, Stout Grove, California</td></tr>
+        <tr><td>209</td><td>Black Oystercatcher</td><td>June 25, 2019</td><td>Crescent City Harbor, Battery Point Lighthouse &amp; Jetty, California</td></tr>
+        <tr><td>208</td><td>Swainson&#x27;s Thrush</td><td>June 24, 2019</td><td>Redwood National Park, Thomas H. Kuchel Visitor Center, California</td></tr>
+        <tr><td>207</td><td>Lazuli Bunting</td><td>June 23, 2019</td><td>Fort Ross State Historic Park, California</td></tr>
+        <tr><td>206</td><td>Black Tern</td><td>June 23, 2019</td><td>MacKerricher State Park, California</td></tr>
+        <tr><td>205</td><td>Black Turnstone</td><td>June 23, 2019</td><td>MacKerricher State Park, California</td></tr>
+        <tr><td>204</td><td>Brant</td><td>June 22, 2019</td><td>Bodega Head - offshore species and the bluff ONLY, California</td></tr>
+        <tr><td>203</td><td>Pelagic Cormorant</td><td>June 22, 2019</td><td>Bodega Head - offshore species and the bluff ONLY, California</td></tr>
+        <tr><td>202</td><td>Northern Harrier</td><td>June 19, 2019</td><td>Pt. Reyes, Lighthouse, California</td></tr>
+        <tr><td>201</td><td>Wilson&#x27;s Warbler</td><td>June 19, 2019</td><td>Pt. Reyes, Earthquake Trail, California</td></tr>
+        <tr><td>200</td><td>California Towhee</td><td>June 19, 2019</td><td>Pt. Reyes, Pierce Pt. Ranch, California</td></tr>
+        <tr><td>199</td><td>Savannah Sparrow</td><td>June 19, 2019</td><td>Pt. Reyes, Pierce Pt. Ranch, California</td></tr>
+        <tr><td>198</td><td>Cliff Swallow</td><td>June 19, 2019</td><td>Pt. Reyes, Pierce Pt. Ranch, California</td></tr>
+        <tr><td>197</td><td>California Scrub-Jay</td><td>June 19, 2019</td><td>Pt. Reyes, Pierce Pt. Ranch, California</td></tr>
+        <tr><td>196</td><td>Brandt&#x27;s Cormorant</td><td>June 18, 2019</td><td>Sutro Heights, Baths / Land&#x27;s End, California</td></tr>
+        <tr><td>195</td><td>California Quail</td><td>June 18, 2019</td><td>Marin Headlands, California</td></tr>
+        <tr><td>194</td><td>Surf Scoter</td><td>June 17, 2019</td><td>Presidio - Fort Point National Historic Site, California</td></tr>
+        <tr><td>193</td><td>Wrentit</td><td>June 17, 2019</td><td>Presidio, Battery East, California</td></tr>
+        <tr><td>192</td><td>Heermann&#x27;s Gull</td><td>June 17, 2019</td><td>Hyde Street Pier, California</td></tr>
+        <tr><td>191</td><td>Black-necked Stilt</td><td>June 17, 2019</td><td>Hyde Street Pier, California</td></tr>
+        <tr><td>190</td><td>Nuttall&#x27;s Woodpecker</td><td>June 16, 2019</td><td>Bernal Hill, California</td></tr>
+        <tr><td>189</td><td>Anna&#x27;s Hummingbird</td><td>June 16, 2019</td><td>Bernal Hill, California</td></tr>
+        <tr><td>188</td><td>Caspian Tern</td><td>March 13, 2019</td><td>Everglades National Park, Sandfly Island, Florida</td></tr>
+        <tr><td>187</td><td>Red-breasted Merganser</td><td>March 13, 2019</td><td>Everglades National Park, Sandfly Island, Florida</td></tr>
+        <tr><td>186</td><td>Black-and-white Warbler</td><td>March 13, 2019</td><td>Big Cypress National Preserve, Kirby Storter Roadside Park &amp; Boardwalk, Florida</td></tr>
+        <tr><td>185</td><td>Purple Martin</td><td>March 13, 2019</td><td>Big Cypress National Preserve, Oasis Visitor Center, Florida</td></tr>
+        <tr><td>184</td><td>Boat-tailed Grackle</td><td>January 4, 2019</td><td>Woldenberg Park and Jackson Square, Louisiana</td></tr>
+        <tr><td>183</td><td>Western Wood-Pewee</td><td>June 25, 2018</td><td>Stehekin, Golden West/Lake Shore Trail, Washington</td></tr>
+        <tr><td>182</td><td>Canada Jay</td><td>June 21, 2018</td><td>Olympic National Park, Hurricane Ridge, Washington</td></tr>
+        <tr><td>181</td><td>Olive-sided Flycatcher</td><td>June 20, 2018</td><td>Fort Flagler State Park, Washington</td></tr>
+        <tr><td>180</td><td>Glaucous-winged Gull</td><td>June 20, 2018</td><td>Fort Flagler State Park, Washington</td></tr>
+        <tr><td>179</td><td>Pacific Wren</td><td>June 19, 2018</td><td>Olympic National Park, Hall of Mosses, Washington</td></tr>
+        <tr><td>178</td><td>Western Flycatcher</td><td>June 19, 2018</td><td>Olympic National Park, Hall of Mosses, Washington</td></tr>
+        <tr><td>177</td><td>Scissor-tailed Flycatcher</td><td>April 18, 2018</td><td>Camp Olympia, Texas</td></tr>
+        <tr><td>176</td><td>Black-crowned Night Heron</td><td>April 18, 2018</td><td>Camp Olympia, Texas</td></tr>
+        <tr><td>175</td><td>Neotropic Cormorant</td><td>April 18, 2018</td><td>Camp Olympia, Texas</td></tr>
+        <tr><td>174</td><td>American Oystercatcher</td><td>March 10, 2018</td><td>Fort Myers Beach, Florida</td></tr>
+        <tr><td>173</td><td>Woodhouse&#x27;s Scrub-Jay</td><td>November 26, 2017</td><td>Grand Canyon National Park, Yavapai Point, Arizona</td></tr>
+        <tr><td>172</td><td>California Condor</td><td>November 19, 2017</td><td>Zion National Park, Utah</td></tr>
+        <tr><td>171</td><td>Dickcissel</td><td>July 1, 2017</td><td>Eagleville, MO I-35 Rest Stop, Missouri</td></tr>
+        <tr><td>170</td><td>Pine Siskin</td><td>June 23, 2017</td><td>Flathead County, Montana</td></tr>
+        <tr><td>169</td><td>Harlequin Duck</td><td>June 23, 2017</td><td>Glacier National Park, Lake McDonald Lodge, Montana</td></tr>
+        <tr><td>168</td><td>Varied Thrush</td><td>June 22, 2017</td><td>West Glacier/Many Glacier, Montana</td></tr>
+        <tr><td>167</td><td>Chestnut-backed Chickadee</td><td>June 22, 2017</td><td>West Glacier/Many Glacier, Montana</td></tr>
+        <tr><td>166</td><td>Yellow-rumped Warbler</td><td>June 18, 2017</td><td>Flathead County, Montana</td></tr>
+        <tr><td>165</td><td>Yellow-headed Blackbird</td><td>June 17, 2017</td><td>Wadsworth Park, Montana</td></tr>
+        <tr><td>164</td><td>Black-billed Magpie</td><td>June 17, 2017</td><td>Wadsworth Park, Montana</td></tr>
+        <tr><td>163</td><td>Spotted Towhee</td><td>June 16, 2017</td><td>Yellowstone National Park, Norris Geyser Basin, Wyoming</td></tr>
+        <tr><td>162</td><td>Ruby-crowned Kinglet</td><td>June 16, 2017</td><td>Yellowstone National Park, Norris Geyser Basin, Wyoming</td></tr>
+        <tr><td>161</td><td>Williamson&#x27;s Sapsucker</td><td>June 16, 2017</td><td>Yellowstone National Park, Firehole River Picnic Area, Wyoming</td></tr>
+        <tr><td>160</td><td>Western Tanager</td><td>June 14, 2017</td><td>Yellowstone National Park, Mammoth Hot Springs area, Wyoming</td></tr>
+        <tr><td>159</td><td>Mountain Bluebird</td><td>June 14, 2017</td><td>Yellowstone National Park, Mammoth Hot Springs area, Wyoming</td></tr>
+        <tr><td>158</td><td>Barrow&#x27;s Goldeneye</td><td>June 14, 2017</td><td>Yellowstone Lake, Wyoming</td></tr>
+        <tr><td>157</td><td>Violet-green Swallow</td><td>June 11, 2017</td><td>Snake River Float, Wyoming</td></tr>
+        <tr><td>156</td><td>Golden Eagle</td><td>June 11, 2017</td><td>Snake River Float, Wyoming</td></tr>
+        <tr><td>155</td><td>Greater Sage-Grouse</td><td>June 11, 2017</td><td>Grand Teton National Park, Wyoming</td></tr>
+        <tr><td>154</td><td>Common Merganser</td><td>June 11, 2017</td><td>Snake River Float, Wyoming</td></tr>
+        <tr><td>153</td><td>Green-tailed Towhee</td><td>June 10, 2017</td><td>Bear Lake Overlook Rest Area, Utah</td></tr>
+        <tr><td>152</td><td>Broad-tailed Hummingbird</td><td>June 10, 2017</td><td>Bear Lake Overlook Rest Area, Utah</td></tr>
+        <tr><td>151</td><td>Calliope Hummingbird</td><td>June 10, 2017</td><td>Bear Lake Overlook Rest Area, Utah</td></tr>
+        <tr><td>150</td><td>Ruffed Grouse</td><td>June 10, 2017</td><td>Bear Lake Overlook Rest Area, Utah</td></tr>
+        <tr><td>149</td><td>American White Pelican</td><td>June 7, 2017</td><td>Great Salt Lake Desert, Utah</td></tr>
+        <tr><td>148</td><td>Elf Owl</td><td>March 20, 2017</td><td>Jeff Davis County, Texas</td></tr>
+        <tr><td>147</td><td>Greater Roadrunner</td><td>March 19, 2017</td><td>Fort Davis National Historic Site, Texas</td></tr>
+        <tr><td>146</td><td>Cave Swallow</td><td>March 18, 2017</td><td>Carlsbad Caverns National Park, New Mexico</td></tr>
+        <tr><td>145</td><td>Cactus Wren</td><td>March 15, 2017</td><td>Big Bend National Park, Chisos Basin Loop area, Texas</td></tr>
+        <tr><td>144</td><td>Mexican Jay</td><td>March 15, 2017</td><td>Big Bend National Park, Chisos Basin Loop area, Texas</td></tr>
+        <tr><td>143</td><td>Gray Hawk</td><td>March 13, 2017</td><td>Terlingua, Texas</td></tr>
+        <tr><td>142</td><td>Scaled Quail</td><td>March 13, 2017</td><td>Terlingua, Texas</td></tr>
+        <tr><td>141</td><td>Tree Swallow</td><td>July 3, 2016</td><td>Castle Rock Lake, Wisconsin</td></tr>
+        <tr><td>140</td><td>Eastern Kingbird</td><td>July 3, 2016</td><td>Castle Rock Lake, Wisconsin</td></tr>
+        <tr><td>139</td><td>Eastern Wood-Pewee</td><td>July 3, 2016</td><td>Castle Rock Lake, Wisconsin</td></tr>
+        <tr><td>138</td><td>Trumpeter Swan</td><td>July 3, 2016</td><td>Castle Rock Lake, Wisconsin</td></tr>
+        <tr><td>137</td><td>Rose-breasted Grosbeak</td><td>June 30, 2016</td><td>Crooked Lake, Minnesota</td></tr>
+        <tr><td>136</td><td>Black-throated Blue Warbler</td><td>June 19, 2016</td><td>Rupert VT, Vermont</td></tr>
+        <tr><td>135</td><td>Common Eider</td><td>June 13, 2016</td><td>Cape Neddick Light, Maine</td></tr>
+        <tr><td>134</td><td>Mute Swan</td><td>June 12, 2016</td><td>Charles River Esplanade, Massachusetts</td></tr>
+        <tr><td>133</td><td>Indian Peafowl</td><td>March 20, 2016</td><td>Houston, Texas</td></tr>
+        <tr><td>132</td><td>Eastern Screech-Owl</td><td>March 15, 2016</td><td>Lovers Key State Park, Florida</td></tr>
+        <tr><td>131</td><td>Red-shouldered Hawk</td><td>March 12, 2016</td><td>Lee County, Florida</td></tr>
+        <tr><td>130</td><td>Reddish Egret</td><td>March 12, 2016</td><td>Lee County, Florida</td></tr>
+        <tr><td>129</td><td>Common Tern</td><td>November 27, 2015</td><td>Race Point, Massachusetts</td></tr>
+        <tr><td>128</td><td>Bonaparte&#x27;s Gull</td><td>November 25, 2015</td><td>Pilgrim Memorial State Park, Massachusetts</td></tr>
+        <tr><td>127</td><td>Great Black-backed Gull</td><td>November 23, 2015</td><td>Charles River Esplanade, Massachusetts</td></tr>
+        <tr><td>126</td><td>Ring-necked Pheasant</td><td>June 26, 2015</td><td>Crooked Lake, Minnesota</td></tr>
+        <tr><td>125</td><td>Hooded Merganser</td><td>October 18, 2014</td><td>Hermann Park, Texas</td></tr>
+        <tr><td>124</td><td>Northern Pintail</td><td>October 18, 2014</td><td>Hermann Park, Texas</td></tr>
+        <tr><td>123</td><td>Wood Duck</td><td>October 18, 2014</td><td>Hermann Park, Texas</td></tr>
+        <tr><td>122</td><td>Dark-eyed Junco</td><td>October 3, 2014</td><td>Yosemite Valley, California</td></tr>
+        <tr><td>121</td><td>Mountain Chickadee</td><td>October 3, 2014</td><td>Yosemite Valley, California</td></tr>
+        <tr><td>120</td><td>Steller&#x27;s Jay</td><td>October 3, 2014</td><td>Yosemite Valley, California</td></tr>
+        <tr><td>119</td><td>White-headed Woodpecker</td><td>October 3, 2014</td><td>Yosemite Valley, California</td></tr>
+        <tr><td>118</td><td>Acorn Woodpecker</td><td>October 3, 2014</td><td>Yosemite Valley, California</td></tr>
+        <tr><td>117</td><td>California Gull</td><td>October 2, 2014</td><td>Jenner Overlook, California</td></tr>
+        <tr><td>116</td><td>Western Gull</td><td>October 2, 2014</td><td>Jenner Overlook, California</td></tr>
+        <tr><td>115</td><td>Redhead</td><td>August 16, 2014</td><td>Hermann Park, Texas</td></tr>
+        <tr><td>114</td><td>Blue-winged Teal</td><td>August 16, 2014</td><td>Hermann Park, Texas</td></tr>
+        <tr><td>113</td><td>Black-bellied Whistling-Duck</td><td>August 16, 2014</td><td>Hermann Park, Texas</td></tr>
+        <tr><td>112</td><td>Summer Tanager</td><td>August 5, 2014</td><td>Palestine, Texas</td></tr>
+        <tr><td>111</td><td>Peregrine Falcon</td><td>August 4, 2014</td><td>I-35 Des Moines, Iowa, Iowa</td></tr>
+        <tr><td>110</td><td>Golden-winged Warbler</td><td>July 23, 2014</td><td>Crooked Lake, Minnesota</td></tr>
+        <tr><td>109</td><td>Belted Kingfisher</td><td>July 20, 2014</td><td>Crooked Lake, Minnesota</td></tr>
+        <tr><td>108</td><td>Common Raven</td><td>July 18, 2014</td><td>Duluth, Canal Park, Minnesota</td></tr>
+        <tr><td>107</td><td>American Herring Gull</td><td>July 18, 2014</td><td>Duluth, Canal Park, Minnesota</td></tr>
+        <tr><td>106</td><td>Ruby-throated Hummingbird</td><td>July 12, 2014</td><td>Hennepin County, Minnesota</td></tr>
+        <tr><td>105</td><td>American Redstart</td><td>July 9, 2014</td><td>Minnesota Valley National Wildlife Refuge, Old Cedar Ave. Bridge, Minnesota</td></tr>
+        <tr><td>104</td><td>Common Yellowthroat</td><td>July 9, 2014</td><td>Minnesota Valley National Wildlife Refuge, Old Cedar Ave. Bridge, Minnesota</td></tr>
+        <tr><td>103</td><td>Gray Catbird</td><td>July 9, 2014</td><td>Minnesota Valley National Wildlife Refuge, Old Cedar Ave. Bridge, Minnesota</td></tr>
+        <tr><td>102</td><td>Cooper&#x27;s Hawk</td><td>July 9, 2014</td><td>Minnesota Valley National Wildlife Refuge, Old Cedar Ave. Bridge, Minnesota</td></tr>
+        <tr><td>101</td><td>Green Heron</td><td>July 9, 2014</td><td>Minnesota Valley National Wildlife Refuge, Old Cedar Ave. Bridge, Minnesota</td></tr>
+        <tr><td>100</td><td>Semipalmated Sandpiper</td><td>July 9, 2014</td><td>Minnesota Valley National Wildlife Refuge, Bass Ponds, Minnesota</td></tr>
+        <tr><td>99</td><td>Barn Swallow</td><td>June 23, 2014</td><td>Pipestone National Monument, Minnesota</td></tr>
+        <tr><td>98</td><td>Red-headed Woodpecker</td><td>June 1, 2014</td><td>Houston, Texas</td></tr>
+        <tr><td>97</td><td>Monk Parakeet</td><td>March 20, 2014</td><td>Harpoon Harry&#x27;s Oceanfront, Florida</td></tr>
+        <tr><td>96</td><td>Fish Crow</td><td>March 20, 2014</td><td>J. N. Ding Darling National Wildlife Refuge, Florida</td></tr>
+        <tr><td>95</td><td>Loggerhead Shrike</td><td>March 20, 2014</td><td>J. N. Ding Darling National Wildlife Refuge, Florida</td></tr>
+        <tr><td>94</td><td>Burrowing Owl</td><td>March 20, 2014</td><td>Cape Coral Public Library, Florida</td></tr>
+        <tr><td>93</td><td>Snail Kite</td><td>March 20, 2014</td><td>J. N. Ding Darling National Wildlife Refuge, Florida</td></tr>
+        <tr><td>92</td><td>Black Vulture</td><td>March 20, 2014</td><td>J. N. Ding Darling National Wildlife Refuge, Florida</td></tr>
+        <tr><td>91</td><td>Western Cattle-Egret</td><td>March 20, 2014</td><td>J. N. Ding Darling National Wildlife Refuge, Florida</td></tr>
+        <tr><td>90</td><td>Tricolored Heron</td><td>March 20, 2014</td><td>J. N. Ding Darling National Wildlife Refuge, Florida</td></tr>
+        <tr><td>89</td><td>Glossy Ibis</td><td>March 20, 2014</td><td>J. N. Ding Darling National Wildlife Refuge, Florida</td></tr>
+        <tr><td>88</td><td>Wood Stork</td><td>March 20, 2014</td><td>J. N. Ding Darling National Wildlife Refuge, Florida</td></tr>
+        <tr><td>87</td><td>Solitary Sandpiper</td><td>March 20, 2014</td><td>J. N. Ding Darling National Wildlife Refuge, Florida</td></tr>
+        <tr><td>86</td><td>Sandhill Crane</td><td>March 20, 2014</td><td>J. N. Ding Darling National Wildlife Refuge, Florida</td></tr>
+        <tr><td>85</td><td>Limpkin</td><td>March 20, 2014</td><td>J. N. Ding Darling National Wildlife Refuge, Florida</td></tr>
+        <tr><td>84</td><td>Ring-necked Duck</td><td>March 20, 2014</td><td>J. N. Ding Darling National Wildlife Refuge, Florida</td></tr>
+        <tr><td>83</td><td>Mottled Duck</td><td>March 20, 2014</td><td>J. N. Ding Darling National Wildlife Refuge, Florida</td></tr>
+        <tr><td>82</td><td>Western Sandpiper</td><td>March 18, 2014</td><td>Lovers Key State Park, Florida</td></tr>
+        <tr><td>81</td><td>Short-billed Dowitcher</td><td>March 18, 2014</td><td>Lovers Key State Park, Florida</td></tr>
+        <tr><td>80</td><td>Wilson&#x27;s Plover</td><td>March 18, 2014</td><td>Lovers Key State Park, Florida</td></tr>
+        <tr><td>79</td><td>Semipalmated Plover</td><td>March 18, 2014</td><td>Lovers Key State Park, Florida</td></tr>
+        <tr><td>78</td><td>Black-bellied Plover</td><td>March 18, 2014</td><td>Lovers Key State Park, Florida</td></tr>
+        <tr><td>77</td><td>Snowy Egret</td><td>March 13, 2014</td><td>Lee County, Florida</td></tr>
+        <tr><td>76</td><td>Little Blue Heron</td><td>March 13, 2014</td><td>Lee County, Florida</td></tr>
+        <tr><td>75</td><td>Double-crested Cormorant</td><td>March 13, 2014</td><td>Lee County, Florida</td></tr>
+        <tr><td>74</td><td>Royal Tern</td><td>March 13, 2014</td><td>Lee County, Florida</td></tr>
+        <tr><td>73</td><td>Sandwich Tern</td><td>March 13, 2014</td><td>Lee County, Florida</td></tr>
+        <tr><td>72</td><td>Forster&#x27;s Tern</td><td>March 13, 2014</td><td>Lee County, Florida</td></tr>
+        <tr><td>71</td><td>Sanderling</td><td>March 13, 2014</td><td>Lee County, Florida</td></tr>
+        <tr><td>70</td><td>Ruddy Turnstone</td><td>March 13, 2014</td><td>Lee County, Florida</td></tr>
+        <tr><td>69</td><td>Snowy Plover</td><td>March 13, 2014</td><td>Lee County, Florida</td></tr>
+        <tr><td>68</td><td>Killdeer</td><td>March 13, 2014</td><td>Lee County, Florida</td></tr>
+        <tr><td>67</td><td>Orange-crowned Warbler</td><td>January 20, 2014</td><td>Fredericksburg, Texas</td></tr>
+        <tr><td>66</td><td>White-crowned Sparrow</td><td>January 20, 2014</td><td>Fredericksburg, Texas</td></tr>
+        <tr><td>65</td><td>Lesser Goldfinch</td><td>January 20, 2014</td><td>Fredericksburg, Texas</td></tr>
+        <tr><td>64</td><td>Carolina Chickadee</td><td>January 20, 2014</td><td>Fredericksburg, Texas</td></tr>
+        <tr><td>63</td><td>Carolina Wren</td><td>January 19, 2014</td><td>Fredericksburg, Texas</td></tr>
+        <tr><td>62</td><td>Black-crested Titmouse</td><td>January 19, 2014</td><td>Fredericksburg, Texas</td></tr>
+        <tr><td>61</td><td>Hairy Woodpecker</td><td>January 6, 2014</td><td>Hennepin County, Minnesota</td></tr>
+        <tr><td>60</td><td>Pileated Woodpecker</td><td>December 31, 2013</td><td>Hennepin County, Minnesota</td></tr>
+        <tr><td>59</td><td>Evening Grosbeak</td><td>December 23, 2013</td><td>Hennepin, Minnesota</td></tr>
+        <tr><td>58</td><td>Northern Rough-winged Swallow</td><td>November 3, 2013</td><td>Brazos Bend State Park, Texas</td></tr>
+        <tr><td>57</td><td>Great Egret</td><td>November 3, 2013</td><td>Brazos Bend State Park, Texas</td></tr>
+        <tr><td>56</td><td>Anhinga</td><td>November 3, 2013</td><td>Brazos Bend State Park, Texas</td></tr>
+        <tr><td>55</td><td>Pied-billed Grebe</td><td>November 3, 2013</td><td>Brazos Bend State Park, Texas</td></tr>
+        <tr><td>54</td><td>American Coot</td><td>November 3, 2013</td><td>Brazos Bend State Park, Texas</td></tr>
+        <tr><td>53</td><td>Common Gallinule</td><td>November 3, 2013</td><td>Brazos Bend State Park, Texas</td></tr>
+        <tr><td>52</td><td>Red-bellied Woodpecker</td><td>October 29, 2013</td><td>Houston, Texas</td></tr>
+        <tr><td>51</td><td>Great Horned Owl</td><td>October 29, 2013</td><td>Houston, Texas</td></tr>
+        <tr><td>50</td><td>Baltimore Oriole</td><td>July 15, 2013</td><td>Hennepin County, Minnesota</td></tr>
+        <tr><td>49</td><td>Red-tailed Hawk</td><td>July 15, 2013</td><td>Hennepin County, Minnesota</td></tr>
+        <tr><td>48</td><td>Brown-headed Cowbird</td><td>July 9, 2013</td><td>Wood Lake Nature Center, Minnesota</td></tr>
+        <tr><td>47</td><td>Red-winged Blackbird</td><td>July 9, 2013</td><td>Wood Lake Nature Center, Minnesota</td></tr>
+        <tr><td>46</td><td>Chipping Sparrow</td><td>July 9, 2013</td><td>Wood Lake Nature Center, Minnesota</td></tr>
+        <tr><td>45</td><td>Chimney Swift</td><td>July 9, 2013</td><td>Wood Lake Nature Center, Minnesota</td></tr>
+        <tr><td>44</td><td>Canada Goose</td><td>July 7, 2013</td><td>Duluth, Canal Park, Minnesota</td></tr>
+        <tr><td>43</td><td>Ovenbird</td><td>July 3, 2013</td><td>Crooked Lake, Minnesota</td></tr>
+        <tr><td>42</td><td>Song Sparrow</td><td>July 3, 2013</td><td>Crooked Lake, Minnesota</td></tr>
+        <tr><td>41</td><td>Veery</td><td>July 3, 2013</td><td>Crooked Lake, Minnesota</td></tr>
+        <tr><td>40</td><td>Red-breasted Nuthatch</td><td>July 3, 2013</td><td>Crooked Lake, Minnesota</td></tr>
+        <tr><td>39</td><td>White-breasted Nuthatch</td><td>July 3, 2013</td><td>Crooked Lake, Minnesota</td></tr>
+        <tr><td>38</td><td>Red-eyed Vireo</td><td>July 3, 2013</td><td>Crooked Lake, Minnesota</td></tr>
+        <tr><td>37</td><td>Eastern Phoebe</td><td>July 3, 2013</td><td>Crooked Lake, Minnesota</td></tr>
+        <tr><td>36</td><td>Least Flycatcher</td><td>July 3, 2013</td><td>Crooked Lake, Minnesota</td></tr>
+        <tr><td>35</td><td>Northern Flicker</td><td>July 3, 2013</td><td>Crooked Lake, Minnesota</td></tr>
+        <tr><td>34</td><td>Bald Eagle</td><td>July 3, 2013</td><td>Crooked Lake, Minnesota</td></tr>
+        <tr><td>33</td><td>American Kestrel</td><td>June 30, 2013</td><td>Crooked Lake, Minnesota</td></tr>
+        <tr><td>32</td><td>Yellow-crowned Night Heron</td><td>May 27, 2013</td><td>Houston Arboretum and Nature Center, Texas</td></tr>
+        <tr><td>31</td><td>House Finch</td><td>May 1, 2013</td><td>Houston, Texas</td></tr>
+        <tr><td>30</td><td>Eurasian Collared-Dove</td><td>May 1, 2013</td><td>Houston, Texas</td></tr>
+        <tr><td>29</td><td>Great-tailed Grackle</td><td>April 27, 2013</td><td>Houston, Texas</td></tr>
+        <tr><td>28</td><td>Common Grackle</td><td>April 27, 2013</td><td>Houston, Texas</td></tr>
+        <tr><td>27</td><td>Brewer&#x27;s Blackbird</td><td>April 27, 2013</td><td>Houston, Texas</td></tr>
+        <tr><td>26</td><td>House Sparrow</td><td>April 27, 2013</td><td>Houston, Texas</td></tr>
+        <tr><td>25</td><td>Northern House Wren</td><td>April 27, 2013</td><td>Houston, Texas</td></tr>
+        <tr><td>24</td><td>Mourning Dove</td><td>April 24, 2013</td><td>Houston, Texas</td></tr>
+        <tr><td>23</td><td>White-winged Dove</td><td>April 24, 2013</td><td>Houston, Texas</td></tr>
+        <tr><td>22</td><td>Rock Pigeon</td><td>April 24, 2013</td><td>Houston, Texas</td></tr>
+        <tr><td>21</td><td>Roseate Spoonbill</td><td>April 20, 2013</td><td>Surfside Beach &amp; Jetty, Texas</td></tr>
+        <tr><td>20</td><td>European Starling</td><td>March 18, 2013</td><td>Houston, Texas</td></tr>
+        <tr><td>19</td><td>Palm Warbler</td><td>March 12, 2013</td><td>Lee County, Florida</td></tr>
+        <tr><td>18</td><td>Osprey</td><td>March 12, 2013</td><td>Lee County, Florida</td></tr>
+        <tr><td>17</td><td>Turkey Vulture</td><td>March 12, 2013</td><td>Lee County, Florida</td></tr>
+        <tr><td>16</td><td>White Ibis</td><td>March 12, 2013</td><td>Lee County, Florida</td></tr>
+        <tr><td>15</td><td>Great Blue Heron</td><td>March 9, 2013</td><td>Dauphin Island, Ferry Terminal, Alabama</td></tr>
+        <tr><td>14</td><td>Northern Cardinal</td><td>January 21, 2013</td><td>San Jacinto Battleground and Battleship Texas Area, Texas</td></tr>
+        <tr><td>13</td><td>Northern Mockingbird</td><td>January 21, 2013</td><td>San Jacinto Battleground and Battleship Texas Area, Texas</td></tr>
+        <tr><td>12</td><td>Blue Jay</td><td>November 23, 2012</td><td>Houston, Texas</td></tr>
+        <tr><td>11</td><td>Common Loon</td><td>July 26, 2012</td><td>Crooked Lake, Minnesota</td></tr>
+        <tr><td>10</td><td>Mallard</td><td>July 26, 2012</td><td>Crooked Lake, Minnesota</td></tr>
+        <tr><td>9</td><td>American Goldfinch</td><td>July 14, 2012</td><td>Hennepin County, Minnesota</td></tr>
+        <tr><td>8</td><td>American Robin</td><td>July 14, 2012</td><td>Hennepin County, Minnesota</td></tr>
+        <tr><td>7</td><td>Black-capped Chickadee</td><td>July 14, 2012</td><td>Hennepin County, Minnesota</td></tr>
+        <tr><td>6</td><td>American Crow</td><td>July 14, 2012</td><td>Hennepin County, Minnesota</td></tr>
+        <tr><td>5</td><td>Downy Woodpecker</td><td>July 14, 2012</td><td>Hennepin County, Minnesota</td></tr>
+        <tr><td>4</td><td>Wild Turkey</td><td>July 12, 2012</td><td>Normandale Park, Minnesota</td></tr>
+        <tr><td>3</td><td>Brown Pelican</td><td>January 16, 2012</td><td>Smith Point, James H. Robbins Park, Texas</td></tr>
+        <tr><td>2</td><td>Ring-billed Gull</td><td>January 16, 2012</td><td>Smith Point, James H. Robbins Park, Texas</td></tr>
+        <tr><td>1</td><td>Laughing Gull</td><td>January 16, 2012</td><td>Crystal Beach area, Bolivar, Texas</td></tr>
+        </tbody>
+      </table>
+    </details>
   </main>
 
-  <footer class="mt-16">
-    <div class="max-w-screen-xl py-16 mx-auto">
-      <div class="grid grid-cols-1 gap-8 text-center mx-auto">
-        <div>
-          <p class="font-signika"><b>JUSTIN LEAHY</b></p>
-          <p class="mt-4 text-sm text-gray-600 dark:text-gray-300">
-            Houston Heights, Texas
-          </p>
-          <div class="flex mx-auto">
-            <div class="mx-auto space-x-6 flex mt-8 text-gray-600 dark:text-gray-300 items-center">
-              <a class="transition duration-300 hover:opacity-75" href="https://github.com/justinleahy07"
-                target="_blank" rel="noreferrer">
-                <span class="sr-only">Github</span>
-                <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true">
+  <footer>
+    <p><b>JUSTIN LEAHY</b></p>
+    <div class="icons">
+      <a href="https://github.com/justinleahy07" target="_blank" rel="noreferrer" aria-label="GitHub"><svg fill="currentColor" viewBox="0 0 16 16" aria-hidden="true">
                   <path
                     d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z">
-                </svg>
-              </a>
-              <a class="transition duration-300 hover:opacity-75" href="https://ebird.org/profile/MTI5NDEyNw/"
-                target="_blank" rel="noreferrer">
-                <span class="sr-only">eBird</span>
-                <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true">
+                </svg></a>
+      <a href="https://ebird.org/profile/MTI5NDEyNw/" target="_blank" rel="noreferrer" aria-label="eBird"><svg fill="currentColor" viewBox="0 0 16 16" aria-hidden="true">
                   <image xlink:href="assets/icons/ebird.png" width="16" height="16" />
-                </svg>
-              </a>
-              <a class="transition duration-300 hover:opacity-75" href="https://www.instagram.com/outsidewithjustin"
-                target="_blank" rel="noreferrer">
-                <span class="sr-only">Instagram</span>
-                <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true">
+                </svg></a>
+      <a href="https://www.instagram.com/outsidewithjustin" target="_blank" rel="noreferrer" aria-label="Instagram"><svg fill="currentColor" viewBox="0 0 16 16" aria-hidden="true">
                   <path d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.917 3.917 0 0 0-1.417.923A3.927 3.927 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.916 3.916 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.926 3.926 0 0 0-.923-1.417A3.911 3.911 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 7.998 0h.003zm-.717 1.442h.718c2.136 0 2.389.007 3.232.046.78.035 1.204.166 1.486.275.373.145.64.319.92.599.28.28.453.546.598.92.11.281.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.47 2.47 0 0 1-.599.919c-.28.28-.546.453-.92.598-.28.11-.704.24-1.485.276-.843.038-1.096.047-3.232.047s-2.39-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.478 2.478 0 0 1-.92-.598 2.48 2.48 0 0 1-.6-.92c-.109-.281-.24-.705-.275-1.485-.038-.843-.046-1.096-.046-3.233 0-2.136.008-2.388.046-3.231.036-.78.166-1.204.276-1.486.145-.373.319-.64.599-.92.28-.28.546-.453.92-.598.282-.11.705-.24 1.485-.276.738-.034 1.024-.044 2.515-.045v.002zm4.988 1.328a.96.96 0 1 0 0 1.92.96.96 0 0 0 0-1.92zm-4.27 1.122a4.109 4.109 0 1 0 0 8.217 4.109 4.109 0 0 0 0-8.217zm0 1.441a2.667 2.667 0 1 1 0 5.334 2.667 2.667 0 0 1 0-5.334z"/>
-                </svg>
-              </a>
-            </div>
-          </div>
-        </div>
-      </div>
-      <p class="mt-8 text-xs text-gray-600 dark:text-gray-300 text-center">
-        © <a href="https://www.justleahy.com/about.html">Justin Leahy</a> 2026 | JPL
-      </p>
+                </svg></a>
     </div>
+    <p class="small">&copy; Justin Leahy 2027</p>
   </footer>
-
-    <!-- Script for the LightBox -->
-    <script>
-      Fancybox.bind("[data-fancybox]", {});
-    </script>
-    <script src="assets/js/fade_in.js"></script>
-    <script src="assets/js/menu.js"></script>
-  </body>
+  <script src="assets/js/site.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.umd.js"></script>
+  <script src="assets/js/photos.js"></script>
+  <script src="assets/js/lifers.js" data-maps="https://maps.googleapis.com/maps/api/js?key=AIzaSyAQSLLXw_qWo67DaC26G1caMljQ6QE5IVk&amp;callback=initMap"></script>
+</body>
 
 </html>
