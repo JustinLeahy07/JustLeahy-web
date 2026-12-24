@@ -142,9 +142,20 @@ section.group h2 { padding-bottom: 1.25rem; }
 .entry p { margin-bottom: 1rem; }
 .entry ul { list-style: none; }
 @media (min-width: 768px) { .entry { grid-template-columns: 20rem 1fr; gap: 3rem; max-width: 66rem; } }
-.list { list-style: none; max-width: 50rem; }
-.list li { padding: 0.55rem 0; }
-.list span { color: var(--soft); display: block; font-size: 0.95rem; }
+
+/* The three photos at the top of the Work page. Clicking one shows that part. */
+.parts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; padding-bottom: 3.5rem; }
+.parts .tile { font-size: 1.5rem; line-height: 1.25; }
+.parts .tile img { aspect-ratio: 2 / 1; transition: transform 0.5s, opacity 0.3s; }
+.parts .tile b { display: inline-block; padding-bottom: 0.15rem; border-bottom: 3px solid transparent; }
+.parts .tile:hover b { text-decoration: none; }
+.parts .tile[aria-current] b { border-color: currentColor; }
+.parts.on .tile:not([aria-current]):not(:hover):not(:focus-visible) img { opacity: 0.45; }
+@media (max-width: 767px) {
+  .parts { padding-bottom: 2.25rem; }
+  .parts .tile { font-size: 1.05rem; }
+  .parts .tile img { aspect-ratio: 1; }
+}
 
 /* ---------- Contact form ---------- */
 
