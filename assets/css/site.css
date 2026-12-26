@@ -98,6 +98,7 @@ h2 { font-size: 1.6rem; }
 
 .gallery { position: relative; columns: 3; column-gap: 8px; }
 .gallery a { display: block; margin-bottom: 8px; overflow: hidden; break-inside: avoid; background: var(--line); }
+.gallery.one { columns: 1; }
 .gallery img { width: 100%; height: auto; transition: transform 0.5s; }
 .gallery a:hover img, .tile:hover img { transform: scale(1.06); }
 @media (max-width: 1023px) { .gallery { columns: 2; } }

@@ -7,7 +7,7 @@ const PLACES = [
   {"name": "Banff National Park", "lat": 51.4, "lng": -115.95, "years": "2022", "park": true, "page": "banff"},
   {"name": "Big Bend National Park", "lat": 29.25, "lng": -103.25, "years": "2017, 2026", "park": true, "page": "bigbend"},
   {"name": "Black Canyon of the Gunnison National Park", "lat": 38.57, "lng": -107.72, "years": "2021", "park": true, "page": "blackcanyon"},
-  {"name": "Bryce Canyon National Park", "lat": 37.59, "lng": -112.19, "years": "2017", "park": true},
+  {"name": "Bryce Canyon National Park", "lat": 37.59, "lng": -112.19, "years": "2017", "park": true, "page": "brycecanyon"},
   {"name": "Canyonlands National Park", "lat": 38.33, "lng": -109.88, "years": "2022", "park": true, "page": "canyonlands"},
   {"name": "Cape Breton Highlands National Park", "lat": 46.75, "lng": -60.7, "years": "2024", "park": true, "page": "capebreton"},
   {"name": "Capitol Reef National Park", "lat": 38.2, "lng": -111.17, "years": "2017", "park": true},
